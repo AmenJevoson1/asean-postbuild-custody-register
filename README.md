@@ -6,7 +6,7 @@
 - **Live Observatory Interface**: `docs/index.html` (GitHub Pages ready: `https://amenjevoson1.github.io/asean-postbuild-custody-register/`)
 - **Last Verified Date**: `2026-12-23`
 - **Licensing**: Dual license (`CC-BY-4.0` for register cards, datasets, and documentation; `Apache-2.0` for static web interface and validation scripts)
-- **Software Heritage Archival (ISO/IEC 18670)**: `[MINT_SWHID_AFTER_PUBLIC_PUSH_VIA_ARCHIVE_SOFTWAREHERITAGE_ORG]`
+- **Software Heritage Archival (ISO/IEC 18670)**: `[swh:1:snp:014918fed670b3300d95791e63d53c49fd8f9e33_VIA_ARCHIVE_SOFTWAREHERITAGE_ORG]`
 
 ---
 

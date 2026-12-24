@@ -36,5 +36,5 @@ keywords:
   - open verification
 identifiers:
   - type: other
-    value: "PENDING_SWHID_MINTING_AT_ARCHIVE_SOFTWAREHERITAGE_ORG"
+    value: "swh:1:snp:014918fed670b3300d95791e63d53c49fd8f9e33_AT_ARCHIVE_SOFTWAREHERITAGE_ORG"
     description: "Software Heritage Persistent Identifier (ISO/IEC 18670 SWHID) to be populated upon public repository archival"
