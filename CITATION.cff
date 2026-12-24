@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you cite this public register, its record cards, or its static observatory interface, please use the metadata below."
+title: "ASEAN Post-Build Custody & Silence Register"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-23"
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+authors:
+  - family-names: Jevoson
+    given-names: Amen
+    orcid: "https://orcid.org/0009-0004-3188-8230"
+    affiliation: "Independent Researcher"
+repository-code: "https://github.com/AmenJevoson1/asean-postbuild-custody-register"
+url: "https://amenjevoson1.github.io/asean-postbuild-custody-register/"
+abstract: >-
+  An independent, zero-privilege public open-verification register tracking post-completion
+  infrastructure custody states, documentary silence windows, statutory public-private versus
+  public-to-public boundaries, and additive OC4IDS 0.9 extension mappings across Southeast Asia.
+  The register strictly separates Tier 1 verified public procurement records (Philippines New Clark
+  City 2019-2026 sequence, Republic Act No. 11966 private-PPP boundary, and co-located 1,620-hectare
+  Pax Silica Declared-Unbound record) from Tier 2 documented statutory milestones scheduled for
+  tender-level coding in Fall 2027 (Singapore, Indonesia, Vietnam, and the ASEAN Cross-Border
+  Watchlist). Zero unverified monetary figures are recorded.
+keywords:
+  - ASEAN
+  - infrastructure governance
+  - post-completion custody
+  - documentary silence
+  - OC4IDS
+  - Open Contracting
+  - public procurement
+  - fiscal re-internalization
+  - New Clark City
+  - open verification
+identifiers:
+  - type: other
+    value: "PENDING_SWHID_MINTING_AT_ARCHIVE_SOFTWAREHERITAGE_ORG"
+    description: "Software Heritage Persistent Identifier (ISO/IEC 18670 SWHID) to be populated upon public repository archival"

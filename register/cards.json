@@ -1,0 +1,603 @@
+{
+  "register_metadata": {
+    "title": "ASEAN Post-Build Custody & Silence Register",
+    "subtitle": "Public Open-Verification Observatory for Post-Completion Infrastructure Custody, Documentary Silence, and OC4IDS 0.9 Alignment",
+    "maintainer": "Amen Jevoson",
+    "role": "Independent Researcher",
+    "orcid": "0009-0004-3188-8230",
+    "orcid_url": "https://orcid.org/0009-0004-3188-8230",
+    "external_affiliation": "",
+    "last_verified_date": "2026-12-23",
+    "data_license": "CC-BY-4.0",
+    "code_license": "Apache-2.0",
+    "oc4ids_compatibility": "0.9",
+    "core_oc4ids_coverage_note": "Core OC4IDS 0.9 already models project completion (completion/endDate, completion/finalValue, completion/finalScope), tracks maintenance and decommissioning statuses, and links discrete upkeep procurements via contractingProcesses. This register maps three additive, optional project-level objects (postCompletionCustody, documentarySilenceWindows, structuralOMVariance) without modifying core OC4IDS semantics.",
+    "non_legal_disclaimer": "This register is an independent, reproducible academic and open-data observatory compiled solely from zero-privilege public records (procurement portals, statutory gazettes, agency releases, and archived public notices). It does not constitute legal, financial, or audit advice and does not allege misconduct, impropriety, or unlawful conduct by any public authority, official, or counterparty. Documented errata, archival updates, and peer verification records from public agencies, Supreme Audit Institutions, and researchers are actively welcomed.",
+    "record_count": 8,
+    "tier_summary": {
+      "tier_1_count": 4,
+      "tier_1_label": "Verified public procurement record (2019-2026; contracts, tenders, and silent windows)",
+      "tier_2_count": 4,
+      "tier_2_label": "Documented statutory milestone only (tender-level coding in Fall 2027)"
+    },
+    "ncc_baseline_metrics": {
+      "verified_annual_windows": [
+        "2021",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "uncoded_non_interpolated_years": {
+        "2020": "Explicitly uncoded post-Games transition year; excluded from annual DSR denominator without interpolation.",
+        "2022": "Explicitly uncoded continuous-contract rollover window covered under the 2021 18-month maintenance contract; excluded from annual DSR denominator without interpolation."
+      },
+      "n_verified": 5,
+      "portal_silent_years": [
+        "2023",
+        "2025"
+      ],
+      "dsr_conservative": 0.4,
+      "dsr_strict": 0.6,
+      "unclosed_custody_ratio": 1.0,
+      "portal_silent_definition": "no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles"
+    }
+  },
+  "cards": [
+    {
+      "record_id": "ASEAN-PBC-2026-001",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "tier_code": "Tier 1",
+      "observation_window": "2019-12 to 2026",
+      "asset_or_instrument": "New Clark City 2019 SEA Games Sports Precinct (Athletics Stadium and Aquatics Center, Capas, Tarlac)",
+      "evidentiary_tier": "Verified public procurement record (2019-2026; contracts, tenders, and silent windows)",
+      "custody_state": "Interim-Unclosed",
+      "summary": "Tracks the verified 2019-2026 public procurement sequence and inter-agency custody interface for the New Clark City Athletics Stadium and Aquatics Center in Capas, Tarlac. After the December 2019 30th SEA Games organizing committee dissolved, the Bases Conversion and Development Authority (BCDA) retained landholding while maintenance proceeded through short-term contracts, two silent annual windows, a December 2025 BCDA-PSC Joint Technical Working Group (JTWG) memorandum, and a 15-month maintenance tender in 2026.",
+      "statutory_or_portal_sources": [
+        {
+          "authority": "Bases Conversion and Development Authority (BCDA)",
+          "portal_or_gazette": "BCDA Bids and Awards Portal and Official Releases",
+          "document_scope": "Post-Games venue stewardship (Dec 2019), 2021 18-month maintenance contract, Dec 2023 and Dec 2025 official BCDA failed-bidding notices (incl. Oct 2025 tender BG2025-269), Dec 2025 BCDA-PSC JTWG memorandum, and a 15-month maintenance tender in 2026.",
+          "official_url": "https://bcda.gov.ph",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist IDs WB-PHL-01, WB-PHL-02, WB-PHL-05, WB-PHL-07, WB-PHL-08)"
+        },
+        {
+          "authority": "Philippine Government Electronic Procurement System (PhilGEPS)",
+          "portal_or_gazette": "PhilGEPS Award Notices and Bid Opportunities",
+          "document_scope": "Public contract award and solicitation ledger covering 2021, 2023, 2025, and 2026 verified annual O&M windows (2020, 2022 rollover, and 2024 interim uncoded).",
+          "official_url": "https://notices.philgeps.gov.ph",
+          "wayback_status": "Pending pre-release Wayback Machine capture"
+        },
+        {
+          "authority": "Philippine Sports Commission (PSC)",
+          "portal_or_gazette": "BCDA-PSC Joint Technical Working Group (JTWG) Public Record",
+          "document_scope": "December 2025 inter-agency memorandum forming the BCDA-PSC JTWG without closed permanent operating transfer or recurring budget closure.",
+          "official_url": "https://psc.gov.ph",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist ID WB-PHL-07)"
+        }
+      ],
+      "timeline_events": [
+        {
+          "period": "2019-12",
+          "classification": "VERIFIED_COMPLETION_MILESTONE / Interim-Unclosed",
+          "note": "Athletics Stadium and Aquatics Center completed for the December 2019 30th SEA Games in Capas, Tarlac; organizing committee dissolved post-Games while BCDA retained landholding without closed permanent operating transfer."
+        },
+        {
+          "period": "2020",
+          "classification": "UNCODED (Excluded from DSR denominator)",
+          "note": "Explicitly uncoded post-Games transition year; excluded rather than interpolated."
+        },
+        {
+          "period": "2021",
+          "classification": "VERIFIED_CONTRACT_AWARD / Interim-Unclosed",
+          "note": "Verified Dec 2021 18-month O&M contract award (Jan 2022-Jun 2023) for New Clark City sports venues, sustaining short-term upkeep without closed permanent handover."
+        },
+        {
+          "period": "2022",
+          "classification": "UNCODED / CONTINUOUS-CONTRACT ROLLOVER (Excluded from DSR denominator)",
+          "note": "Explicitly uncoded calendar year reflecting continuous-contract coverage carried over from the 2021 18-month maintenance contract; never interpolated as portal-silent."
+        },
+        {
+          "period": "2023",
+          "classification": "NO_VERIFIABLE_COMPLETED_AWARD / Portal-Silent",
+          "note": "Public portals in 2023 display no verifiable completed multi-year O&M contract awards; official BCDA filings document a Dec 18, 2023 failure of bidding (no bids received on specialized aquatics tender), leaving 2023 Portal-Silent."
+        },
+        {
+          "period": "2024",
+          "classification": "VERIFIED_CONTRACT_AWARD / Interim-Unclosed",
+          "note": "Explicitly uncoded interim calendar year pending primary completed-award verification on public portals; excluded from DSR denominator without interpolation."
+        },
+        {
+          "period": "2025",
+          "classification": "NO_VERIFIABLE_COMPLETED_AWARD / Portal-Silent",
+          "note": "Public portals in 2025 display no verifiable completed multi-year O&M contract awards; official BCDA filings document a Dec 2025 bidder disqualification during preliminary evaluation of the Oct 2025 O&M tender (Project ID BG2025-269), leaving 2025 Portal-Silent."
+        },
+        {
+          "period": "2025-12",
+          "classification": "VERIFIED_INTERAGENCY_MEMORANDUM / Interim-Unclosed",
+          "note": "December 2025 memorandum forming the BCDA-PSC Joint Technical Working Group (JTWG) without closed permanent operating transfer or recurring multi-year budget closure."
+        },
+        {
+          "period": "2026",
+          "classification": "VERIFIED_TENDER_SOLICITATION / Interim-Unclosed",
+          "note": "Public procurement filings record a Feb 2026 re-advertised 15-month maintenance tender (Project ID BG2026-236), classified strictly as an open tender solicitation rather than a completed contract award."
+        }
+      ],
+      "observed_boundary_gap": "When the temporary 30th SEA Games organizing committee dissolved after December 2019, physical asset stewardship stayed on BCDA-held land without a closed public-to-public (P2P) operating transfer or dedicated multi-year recurring operating appropriation. Over 2021-2026, short-term upkeep contracts (2021 18-month contract; 2024 uncoded 2024 interim window pending primary award verification and 15-month contract), an open 15-month maintenance tender in 2026, and a non-binding December 2025 BCDA-PSC JTWG memorandum kept the precinct in an unclosed custody state (Unclosed-Custody Ratio: 5/5 = 1.00 across verified annual windows). No unverified monetary values are recorded.",
+      "oc4ids_mapped_objects": {
+        "core_oc4ids_alignment": "Maps alongside existing OC4IDS 0.9 completion (completion/endDate: 2019-12), projectStatus (maintenance), parties, and contractingProcesses without modifying core fields.",
+        "additive_objects": [
+          "postCompletionCustody (custodyStatus: impasse / interimStewardship; deliveryAuthorityStatus: dissolved; landholdingAuthority: BCDA; designatedSuccessor: PSC; coordinationMechanisms: BCDA-PSC JTWG)",
+          "documentarySilenceWindows (4 verified annual windows: 2021, 2023, 2025, 2026; 2020, 2022 rollover, and 2024 interim uncoded; separates completedContractAward from maintenanceTender)",
+          "structuralOMVariance (assessmentStatus: preliminaryUnverified; escrowTriggerStatus: absent; budgetCeilingStatus: unappropriated; monetary amounts strictly null pending official audit)"
+        ]
+      },
+      "dsr_metrics": {
+        "applicability": "computed",
+        "n_verified": 5,
+        "dsr_conservative": 0.4,
+        "dsr_strict": 0.6,
+        "unclosed_custody_ratio": 1.0,
+        "note": "Computed across 4 verified annual O&M windows (2021, 2023, 2025, 2026). Calendar years 2020 (uncoded), 2022 (uncoded continuous-contract rollover from the Dec 2021 18-month award), and 2024 (uncoded interim year pending primary award verification) remain outside N_verified. Milestone rows (2019-12, 2025-12) remain outside annual DSR denominators."
+      },
+      "falsification_or_update_trigger": "Reclassify to Audited-Closed if BCDA and PSC (or a designated statutory public operator) publish an executed permanent custody transfer deed backed by a recurring multi-year operating budget line item verified in the General Appropriations Act and Commission on Audit (COA) annual reports; update 2026 from VERIFIED_TENDER_SOLICITATION to VERIFIED_CONTRACT_AWARD if an official Notice of Award and executed contract for the 2026 15-month maintenance tender appear on PhilGEPS or BCDA portals.",
+      "errata_verification_status": "Tier 1 baseline verified from public procurement and agency records (2019-2026); open for documented agency, COA, or peer errata and Wayback Machine timestamp attachment.",
+      "linked_ledger_ids": [
+        "NCC-2019-12",
+        "NCC-2021",
+        "NCC-2023",
+        "NCC-2024",
+        "NCC-2025",
+        "NCC-2025-12",
+        "NCC-2026",
+        "ASEAN-PHL-01"
+      ],
+      "last_verified_date": "2026-12-23",
+      "non_legal_disclaimer": "Academic and open-data record compiled solely from public filings; does not constitute legal advice or allege misconduct. Documented errata from agencies, auditors, and researchers are welcomed."
+    },
+    {
+      "record_id": "ASEAN-PBC-2026-002",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "tier_code": "Tier 1",
+      "observation_window": "2023 and 2025 (within 2019-2026 panel)",
+      "asset_or_instrument": "New Clark City Sports Precinct Portal-Silent Annual Windows (2023 and 2025 Observability Record)",
+      "evidentiary_tier": "Verified public procurement record (2019-2026; contracts, tenders, and silent windows)",
+      "custody_state": "Portal-Silent",
+      "summary": "Isolates the two verified Portal-Silent operating years (2023 and 2025) on public procurement portals for the New Clark City Athletics Stadium and Aquatics Center. Treats portal absence as an explicit observability category rather than missing data and records both conservative (0.40) and strict completed-award (0.60) Documentary Silence Ratio (DSR) bounds.",
+      "statutory_or_portal_sources": [
+        {
+          "authority": "Philippine Government Electronic Procurement System (PhilGEPS)",
+          "portal_or_gazette": "PhilGEPS 2023 and 2025 Sports-Venue Award Queries",
+          "document_scope": "Zero verifiable completed contract awards for New Clark City sports precinct maintenance in calendar years 2023 and 2025.",
+          "official_url": "https://notices.philgeps.gov.ph",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist IDs WB-PHL-03, WB-PHL-06)"
+        },
+        {
+          "authority": "Bases Conversion and Development Authority (BCDA)",
+          "portal_or_gazette": "BCDA Bids and Awards Public Archive (2023 and 2025)",
+          "document_scope": "Corroborating portal check showing no verifiable completed contract awards in 2023 and 2025, distinct from the verified Dec 2021 18-month O&M award (Jan 2022-Jun 2023) and the Feb 2026 re-advertised 15-month maintenance tender (BG2026-236).",
+          "official_url": "https://bcda.gov.ph",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist IDs WB-PHL-03, WB-PHL-06)"
+        }
+      ],
+      "timeline_events": [
+        {
+          "period": "2023",
+          "classification": "NO_VERIFIABLE_COMPLETED_AWARD / Portal-Silent",
+          "note": "Audited public portals show no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles."
+        },
+        {
+          "period": "2025",
+          "classification": "NO_VERIFIABLE_COMPLETED_AWARD / Portal-Silent",
+          "note": "Audited public portals show no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles."
+        },
+        {
+          "period": "2026 (Sensitivity Comparison)",
+          "classification": "VERIFIED_TENDER_SOLICITATION / Interim-Unclosed",
+          "note": "Public records show a 15-month maintenance tender in 2026 rather than a completed contract award; excluded from conservative Portal-Silent count (2/5 = 0.40) and included in strict completed-award DSR (3/5 = 0.60)."
+        }
+      ],
+      "observed_boundary_gap": "In standard procurement databases, an empty award ledger during an active operating year is indistinguishable from uncollected data. In 2023 and 2025, public portals for the New Clark City sports precinct show no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles. Separating completed awards (2021, 2024), open solicitations (a 15-month maintenance tender in 2026), uncoded transition or rollover years (2020, 2022), and Portal-Silent windows (2023, 2025) makes disclosure gaps reproducible without inferring motive or fabricating outlays.",
+      "oc4ids_mapped_objects": {
+        "core_oc4ids_alignment": "Complements core OC4IDS 0.9 contractingProcesses, where an empty array alone cannot distinguish uncollected data, failed bidding, open solicitations, and verified portal absence.",
+        "additive_objects": [
+          "documentarySilenceWindows (windowState: portalSilent for 2023 and 2025; verifiableContractAwardIds: []; procurementInstrumentType: none; archiveSnapshots linked to portal query captures)",
+          "postCompletionCustody (links portal silence windows directly to ongoing Interim-Unclosed stewardship on BCDA-held land)"
+        ]
+      },
+      "dsr_metrics": {
+        "applicability": "computed",
+        "n_verified": 5,
+        "dsr_conservative": 0.4,
+        "dsr_strict": 0.6,
+        "unclosed_custody_ratio": 1.0,
+        "note": "DSR_conservative = 2 / 5 = 0.40 (2023, 2025 Portal-Silent); DSR_strict = 3 / 5 = 0.60 (2023, 2025, plus 2026 open maintenance tender without completed award). Unobserved 2020 and continuous-contract rollover 2022 remain uncoded."
+      },
+      "falsification_or_update_trigger": "Reclassify either 2023 or 2025 from Portal-Silent to Interim-Unclosed (and lower DSR_conservative accordingly) if a primary PhilGEPS Notice of Award, BCDA executed maintenance contract, or COA-verified multi-year contract extension covering that full calendar year is published with verifiable identifiers.",
+      "errata_verification_status": "Tier 1 observability record verified from public portal queries (2023 and 2025); open for documented agency or peer errata submitting overlooked completed award notices.",
+      "linked_ledger_ids": [
+        "NCC-2023",
+        "NCC-2025",
+        "NCC-2026"
+      ],
+      "last_verified_date": "2026-12-23",
+      "non_legal_disclaimer": "Academic and open-data record compiled solely from public filings; does not constitute legal advice or allege misconduct. Portal-Silent records observable absence of verifiable completed awards without inferring intent."
+    },
+    {
+      "record_id": "ASEAN-PBC-2026-003",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "tier_code": "Tier 1",
+      "observation_window": "2023-12-05 / 2024-04-06 onward",
+      "asset_or_instrument": "Republic Act No. 11966 (PPP Code of the Philippines) and Implementing Rules and Regulations (Private-PPP Perimeter vs. Public-to-Public Boundary)",
+      "evidentiary_tier": "Verified public procurement record (2019-2026; contracts, tenders, and silent windows)",
+      "custody_state": "Statutory-Baseline",
+      "summary": "Documents the statutory boundary of Republic Act No. 11966 (signed December 5, 2023; Implementing Rules and Regulations effective April 6, 2024). While RA 11966 modernizes fiscal oversight for private public-private partnership (PPP) concessions, its safeguards remain bounded to the private-PPP perimeter and exclude public-to-public (P2P) facility handovers.",
+      "statutory_or_portal_sources": [
+        {
+          "authority": "Republic of the Philippines (Official Gazette)",
+          "portal_or_gazette": "Official Gazette Statutory Publication",
+          "document_scope": "Republic Act No. 11966 (Public-Private Partnership Code of the Philippines), signed December 5, 2023.",
+          "official_url": "https://www.officialgazette.gov.ph",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist ID WB-PHL-04)"
+        },
+        {
+          "authority": "Public-Private Partnership (PPP) Center of the Philippines",
+          "portal_or_gazette": "PPP Center Statutory and IRR Library",
+          "document_scope": "Implementing Rules and Regulations (IRR) of RA 11966, effective April 6, 2024, detailing the PPP Risk Management Fund, Technical Working Group on Contingent Liabilities (TWG-CL), and defects and handback performance security.",
+          "official_url": "https://ppp.gov.ph",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist ID WB-PHL-04)"
+        }
+      ],
+      "timeline_events": [
+        {
+          "period": "2023-12-05",
+          "classification": "STATUTORY_ENACTMENT / Statutory-Baseline",
+          "note": "Republic Act No. 11966 signed into law, codifying national and local private PPP contracting rules, the PPP Risk Management Fund, TWG-CL, and defects and handback performance security."
+        },
+        {
+          "period": "2024-04-06",
+          "classification": "IRR_EFFECTIVE / Statutory-Baseline",
+          "note": "Implementing Rules and Regulations (IRR) of RA 11966 took effect; statutory perimeter remains bounded to private PPP contracts and does not govern public-to-public venue transfers such as BCDA to PSC."
+        }
+      ],
+      "observed_boundary_gap": "Modern PPP statutes build fiscal buffers around a public-private boundary backed by private equity cushions, concessionaire performance bonds, or billable user fees. RA 11966 and its April 6, 2024 IRR put in place a PPP Risk Management Fund, a Technical Working Group on Contingent Liabilities (TWG-CL), and defects performance security strictly for private PPP transactions. Non-commercial civic and sports assets handed from one public authority to another (coded OUTSIDE_RA11966_P2P) fall outside that statutory perimeter and therefore lack binding handback security, statutory sign-off clocks, or contingent-liability escrow triggers.",
+      "oc4ids_mapped_objects": {
+        "core_oc4ids_alignment": "Contextualizes OC4IDS 0.9 contractingProcesses and project legal frameworks by distinguishing private PPP concession perimeters from public-to-public asset custody.",
+        "additive_objects": [
+          "postCompletionCustody (statutoryClock.clockState: uncodified for P2P assets outside RA 11966)",
+          "structuralOMVariance (escrowTriggerStatus: absent outside private PPP defects and handback security clauses)"
+        ]
+      },
+      "dsr_metrics": {
+        "applicability": "notApplicableStatutoryInstrument",
+        "n_verified": null,
+        "dsr_conservative": null,
+        "dsr_strict": null,
+        "unclosed_custody_ratio": null,
+        "note": "Statutory perimeter reference card; does not enter project-level annual DSR denominators."
+      },
+      "falsification_or_update_trigger": "Update this statutory baseline if the Philippine Congress enacts a binding public-to-public asset handover statute, amends RA 11966 IRR to bring inter-agency P2P infrastructure transfers under TWG-CL and handback security coverage, or issues a Department of Budget and Management (DBM) and COA joint circular mandating statutory P2P handover clocks and O&M escrows.",
+      "errata_verification_status": "Statutory enactment (Dec 5, 2023) and IRR effective date (Apr 6, 2024) verified from official gazette and PPP Center releases; open for legal citation updates or subsequent IRR amendments.",
+      "linked_ledger_ids": [
+        "NCC-2023",
+        "NCC-2024",
+        "ASEAN-PHL-01"
+      ],
+      "last_verified_date": "2026-12-23",
+      "non_legal_disclaimer": "Academic and open-data statutory reference compiled from public legislation; does not constitute legal advice or a formal statutory interpretation."
+    },
+    {
+      "record_id": "ASEAN-PBC-2026-004",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "tier_code": "Tier 1",
+      "observation_window": "2026-12",
+      "asset_or_instrument": "Co-Located Pax Silica Industrial Hub at New Clark City (1,620-Hectare Semiconductor and Advanced-Manufacturing Hub)",
+      "evidentiary_tier": "Verified public procurement record (2019-2026; contracts, tenders, and silent windows)",
+      "custody_state": "Declared-Unbound",
+      "summary": "Documents the co-located Pax Silica industrial hub along the New Clark City corridor, framed publicly as a 1,620-hectare semiconductor and advanced-manufacturing hub. In December 2026, incoming BCDA leadership issued an official public confirmation of no binding agreement and no letter of intent, placing the parcel in the Declared-Unbound state outside the annual DSR denominator.",
+      "statutory_or_portal_sources": [
+        {
+          "authority": "Bases Conversion and Development Authority (BCDA)",
+          "portal_or_gazette": "BCDA Leadership Public Record (December 2026)",
+          "document_scope": "December 2026 official public confirmation by incoming BCDA leadership stating no binding agreement and no letter of intent existed for the 1,620-hectare semiconductor and advanced-manufacturing hub.",
+          "official_url": "https://bcda.gov.ph",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist ID WB-PHL-09)"
+        }
+      ],
+      "timeline_events": [
+        {
+          "period": "2026-12",
+          "classification": "VERIFIED_OFFICIAL_NONBINDING_CONFIRMATION / Declared-Unbound",
+          "note": "Along the New Clark City corridor, Pax Silica was announced as a 1,620-hectare semiconductor and advanced-manufacturing hub; in December 2026, incoming BCDA leadership issued a public confirmation of no binding agreement and no letter of intent."
+        }
+      ],
+      "observed_boundary_gap": "New flagship master-plan announcements frequently layer onto the same landholding authority while legacy post-completion obligations remain unclosed on adjacent parcels. Coding Pax Silica explicitly as Declared-Unbound separates announced spatial visions with no binding legal or budget instruments from built public facilities undergoing Portal-Silent maintenance windows, preventing false inflation of the annual DSR denominator while preserving co-located corridor traceability.",
+      "oc4ids_mapped_objects": {
+        "core_oc4ids_alignment": "Links to ASEAN-PBC-2026-001 inside an OC4IDS 0.9 package via native relatedProjects without conflating uncontracted corridor parcels with completed venues.",
+        "additive_objects": [
+          "postCompletionCustody (custodyStatus: declaredUnbound; bindingCommitmentState: bindingAgreementStatus = none, letterOfIntentStatus = none, siteAreaHectares = 1620, declaredSector = semiconductor and advanced-manufacturing hub)",
+          "documentarySilenceWindows (dsrApplicability: notApplicableDeclaredUnbound; documentarySilenceRate: null)",
+          "structuralOMVariance (assessmentStatus: notApplicable; escrowTriggerStatus: notApplicable; budgetCeilingStatus: notApplicable)"
+        ]
+      },
+      "dsr_metrics": {
+        "applicability": "notApplicableDeclaredUnbound",
+        "n_verified": null,
+        "dsr_conservative": null,
+        "dsr_strict": null,
+        "unclosed_custody_ratio": null,
+        "note": "Excluded from annual DSR denominators because the parcel has no built operational facility and no binding counterparty commitment."
+      },
+      "falsification_or_update_trigger": "Reclassify out of Declared-Unbound if BCDA or a sovereign counterparty publishes a signed Letter of Intent, binding joint-venture or lease agreement, land-development procurement award, or appropriated capital budget line item covering the 1,620-hectare parcel.",
+      "errata_verification_status": "Tier 1 non-binding status verified from December 2026 BCDA public record; open for documented updates whenever any signed legal or procurement instrument is published.",
+      "linked_ledger_ids": [
+        "NCC-2026-12",
+        "ASEAN-PHL-01"
+      ],
+      "last_verified_date": "2026-12-23",
+      "non_legal_disclaimer": "Academic and open-data record compiled solely from public disclosures; does not constitute legal or investment advice and does not imply impropriety regarding corridor planning discussions."
+    },
+    {
+      "record_id": "ASEAN-PBC-2026-005",
+      "jurisdiction": "Singapore",
+      "iso3": "SGP",
+      "tier_code": "Tier 2",
+      "observation_window": "2022-12 takeover; 2021 statute; 2027 Chairmanship; 2029 SEA Games",
+      "asset_or_instrument": "Singapore Sports Hub Early DBFO PPP Exit, SportSG Resumption, and SINGA 2021 Section 11(4) Capital-Borrowing Boundary",
+      "evidentiary_tier": "Documented statutory milestone only (tender-level coding in Fall 2027)",
+      "custody_state": "Audited-Closed",
+      "summary": "Documents Singapore's high-fiscal-capacity public re-internalization benchmark: the December 2022 early termination of the 25-year Singapore Sports Hub DBFO PPP and direct operational resumption by Sport Singapore (SportSG) ahead of the 2029 35th SEA Games, paired with Singapore's 2027 ASEAN 60th-Anniversary Chairmanship (Deeper Integration, Wider Partnerships) and SINGA 2021 Section 11(4) excluding repair and maintenance from long-term capital borrowing.",
+      "statutory_or_portal_sources": [
+        {
+          "authority": "Sport Singapore (SportSG)",
+          "portal_or_gazette": "SportSG Official Media Releases",
+          "document_scope": "December 2022 completion of early termination of the 25-year Singapore Sports Hub DBFO PPP and statutory resumption of direct public operation ahead of the 2029 35th SEA Games.",
+          "official_url": "https://www.sportsingapore.gov.sg",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist ID WB-SGP-01)"
+        },
+        {
+          "authority": "Republic of Singapore (Attorney-General's Chambers)",
+          "portal_or_gazette": "Singapore Statutes Online",
+          "document_scope": "Significant Infrastructure Government Loan Act 2021 (SINGA, Act 15 of 2021), Section 11(4): restricts long-term borrowing to capital assets with a minimum 50-year useful life and explicitly excludes repair and maintenance from capital borrowing.",
+          "official_url": "https://sso.agc.gov.sg/Acts-Supp/15-2021/Published/20210802?DocDate=20210802",
+          "wayback_status": "Pending pre-release Wayback Machine capture"
+        },
+        {
+          "authority": "Singapore ASEAN 2027 Chairmanship",
+          "portal_or_gazette": "Official ASEAN 2027 Portal",
+          "document_scope": "2027 ASEAN 60th-Anniversary Chairmanship under the theme Deeper Integration, Wider Partnerships.",
+          "official_url": "https://www.asean2027.gov.sg",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist ID WB-SGP-02)"
+        }
+      ],
+      "timeline_events": [
+        {
+          "period": "2021-08",
+          "classification": "STATUTORY_BOUNDARY / Statutory-Baseline",
+          "note": "Significant Infrastructure Government Loan Act 2021 (SINGA, Act 15 of 2021) published; Section 11(4) explicitly bars long-term capital borrowing from financing repair or maintenance, keeping recurring O&M on term-balanced operating budgets."
+        },
+        {
+          "period": "2022-12",
+          "classification": "STATUTORY_MILESTONE / Audited-Closed (Tier 2 benchmark)",
+          "note": "Early termination of the 25-year Singapore Sports Hub DBFO PPP completed, returning operational custody directly to statutory board SportSG on balance sheet."
+        },
+        {
+          "period": "2027",
+          "classification": "REGIONAL_MILESTONE / Tier 2 Watch",
+          "note": "Singapore assumes the 2027 ASEAN 60th-Anniversary Chairmanship under the official theme Deeper Integration, Wider Partnerships; tender-level GeBIZ and Auditor-General's Office (AGO) coding scheduled in Fall 2027."
+        },
+        {
+          "period": "2029",
+          "classification": "PROSPECTIVE_BENCHMARK / Tier 2 Watch",
+          "note": "Singapore hosts the 2029 35th SEA Games, 14 years after its 2015 Games, testing transparent post-re-internalization stewardship at the SportSG-operated Sports Hub."
+        }
+      ],
+      "observed_boundary_gap": "Even inside Southeast Asia's highest-fiscal-capacity public administration, a 25-year DBFO PPP exited early into public stewardship in December 2022. Under SINGA 2021 Section 11(4), Singapore strictly excludes repair and maintenance from long-term capital debt (which applies only to assets with at least a 50-year useful life), forcing recurring O&M onto term-balanced operating appropriations overseen via GeBIZ and AGO audits. This card provides the comparative Audited-Closed statutory milestone benchmark; tender-level GeBIZ procurement coding remains strictly deferred to Fall 2027 with null DSR and zero unverified monetary amounts.",
+      "oc4ids_mapped_objects": {
+        "core_oc4ids_alignment": "Retains core OC4IDS 0.9 projectStatus (maintenance) and contractingProcesses slots for Fall 2027 GeBIZ linkage.",
+        "additive_objects": [
+          "postCompletionCustody (custodyStatus: reassigned; evidenceTier: documentedStatutoryMilestoneOnly; currentCustodian: SportSG)",
+          "documentarySilenceWindows (dsrApplicability: pendingTenderCodingFall2027; documentarySilenceRate: null)",
+          "structuralOMVariance (assessmentStatus: pendingTenderCodingFall2027; statutory borrowing boundary annotated against SINGA 2021 Section 11(4))"
+        ]
+      },
+      "dsr_metrics": {
+        "applicability": "pendingTenderCodingFall2027",
+        "n_verified": null,
+        "dsr_conservative": null,
+        "dsr_strict": null,
+        "unclosed_custody_ratio": null,
+        "note": "Tier 2 statutory milestone only; GeBIZ tender-level coding and AGO audit verification are scheduled for Fall 2027."
+      },
+      "falsification_or_update_trigger": "Upgrade from Tier 2 to Tier 1 once Fall 2027 coding compiles annual GeBIZ maintenance contract records and AGO audit findings across 2023-2027; reclassify Audited-Closed if post-takeover GeBIZ records show recurring Portal-Silent annual windows or unappropriated structural maintenance gaps.",
+      "errata_verification_status": "Tier 2 statutory milestone verified from SportSG and Singapore Statutes Online records; tender-level GeBIZ coding pending Fall 2027. Welcomes agency, AGO, or academic errata.",
+      "linked_ledger_ids": [
+        "ASEAN-SGP-01"
+      ],
+      "last_verified_date": "2026-12-23",
+      "non_legal_disclaimer": "Academic and open-data statutory milestone record compiled solely from public official releases; does not constitute legal advice or allege fiscal irregularity."
+    },
+    {
+      "record_id": "ASEAN-PBC-2026-006",
+      "jurisdiction": "Indonesia",
+      "iso3": "IDN",
+      "tier_code": "Tier 2",
+      "observation_window": "2023 statutory instrument onward",
+      "asset_or_instrument": "Jakarta-Bandung High-Speed Rail Sovereign Guarantee Routing under Ministry of Finance Regulation PMK No. 89/2023 via PT KAI",
+      "evidentiary_tier": "Documented statutory milestone only (tender-level coding in Fall 2027)",
+      "custody_state": "Statutory-Baseline",
+      "summary": "Documents the regulatory shift of the Jakarta-Bandung High-Speed Rail from an initial non-state-budget business-to-business (B2B) arrangement to a formal sovereign guarantee execution framework under Ministry of Finance Regulation PMK No. 89/2023, routed through state railway operator PT KAI.",
+      "statutory_or_portal_sources": [
+        {
+          "authority": "Ministry of Finance of the Republic of Indonesia",
+          "portal_or_gazette": "JDIH Kemenkeu Official Regulatory Database",
+          "document_scope": "Ministry of Finance Regulation PMK No. 89/2023 governing the sovereign guarantee execution framework for the Jakarta-Bandung High-Speed Rail channeled through state railway operator PT KAI.",
+          "official_url": "https://jdih.kemenkeu.go.id",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist ID WB-IDN-01)"
+        }
+      ],
+      "timeline_events": [
+        {
+          "period": "2023",
+          "classification": "STATUTORY_MILESTONE / Statutory-Baseline (Tier 2)",
+          "note": "Ministry of Finance Regulation PMK No. 89/2023 formalized sovereign guarantee coverage channeled through state railway operator PT KAI, marking fiscal re-internalization across a quasi-sovereign corporate perimeter."
+        }
+      ],
+      "observed_boundary_gap": "Initial delivery relied on a non-state-budget business-to-business structure designed to keep capital risk off the central budget. Channeling sovereign guarantee coverage through state-owned railway operator PT KAI under PMK No. 89/2023 illustrates quasi-sovereign balance-sheet permeability when off-budget public corporate vehicles absorb post-completion financing and operating risk. Tender-level procurement coding via LPSE/INAPROC and Supreme Audit Board (BPK) report verification are scheduled for Fall 2027; DSR remains null and zero unverified monetary amounts are recorded.",
+      "oc4ids_mapped_objects": {
+        "core_oc4ids_alignment": "Pairs with OC4IDS 0.9 parties and budget structures to flag SOE-intermediated sovereign guarantee routing without altering core schema definitions.",
+        "additive_objects": [
+          "postCompletionCustody (evidenceTier: documentedStatutoryMilestoneOnly; tracks SOE custody intermediation via PT KAI)",
+          "documentarySilenceWindows (dsrApplicability: pendingTenderCodingFall2027; documentarySilenceRate: null)",
+          "structuralOMVariance (assessmentStatus: pendingTenderCodingFall2027; tests off-budget SOE perimeter coverage)"
+        ]
+      },
+      "dsr_metrics": {
+        "applicability": "pendingTenderCodingFall2027",
+        "n_verified": null,
+        "dsr_conservative": null,
+        "dsr_strict": null,
+        "unclosed_custody_ratio": null,
+        "note": "Tier 2 statutory milestone only; LPSE/INAPROC tender-level coding and BPK audit verification are scheduled for Fall 2027."
+      },
+      "falsification_or_update_trigger": "Upgrade from Tier 2 to Tier 1 upon completion of Fall 2027 LPSE/INAPROC maintenance tender coding and BPK audit review; update custody state if regulatory amendments revoke, replace, or settle PMK No. 89/2023 guarantee obligations under a consolidated audited operating charter.",
+      "errata_verification_status": "Tier 2 statutory milestone verified from Ministry of Finance regulatory publication (PMK No. 89/2023); tender-level coding pending Fall 2027. Welcomes documented regulatory or audit errata.",
+      "linked_ledger_ids": [
+        "ASEAN-IDN-01"
+      ],
+      "last_verified_date": "2026-12-23",
+      "non_legal_disclaimer": "Academic and open-data statutory milestone record compiled solely from public regulatory publications; does not constitute legal, credit, or sovereign-risk advice."
+    },
+    {
+      "record_id": "ASEAN-PBC-2026-007",
+      "jurisdiction": "Vietnam",
+      "iso3": "VNM",
+      "tier_code": "Tier 2",
+      "observation_window": "Multi-year post-completion handover milestones (through 2026)",
+      "asset_or_instrument": "Hanoi and Ho Chi Minh City Urban Rail Systems (Handover Delays, Municipal Operating Subsidies, and TOD Pilots)",
+      "evidentiary_tier": "Documented statutory milestone only (tender-level coding in Fall 2027)",
+      "custody_state": "Statutory-Baseline",
+      "summary": "Documents multi-year inter-agency handover and commissioning delays across the Hanoi and Ho Chi Minh City metro networks, where delayed asset transfers have strained municipal operating bodies and deepened reliance on local budget subsidies and transit-oriented development (TOD) pilots.",
+      "statutory_or_portal_sources": [
+        {
+          "authority": "Hanoi People's Committee; Ho Chi Minh City People's Committee; Ministry of Transport",
+          "portal_or_gazette": "Municipal Government Portals and Ministry of Transport Public Notices",
+          "document_scope": "Publicly documented commissioning and inter-agency handover milestones, municipal operating subsidy resolutions, and transit-oriented development (TOD) pilot frameworks for Hanoi and Ho Chi Minh City urban rail lines.",
+          "official_url": "https://muasamcong.mpi.gov.vn",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist ID WB-VNM-01)"
+        }
+      ],
+      "timeline_events": [
+        {
+          "period": "2021-2026",
+          "classification": "INSTITUTIONAL_MILESTONE / Statutory-Baseline (Tier 2)",
+          "note": "Multi-year commissioning and handover delays across Hanoi and Ho Chi Minh City metro corridors placed recurring operating strain on municipal operators, paired with local subsidy frameworks and TOD pilots."
+        }
+      ],
+      "observed_boundary_gap": "When central-to-municipal commissioning and technical sign-off extend across multiple budget cycles, subnational operating bodies face recurring upkeep and readiness obligations before permanent custody and revenue frameworks stabilize. Municipal operating subsidies and TOD pilots reflect ongoing subnational fiscal absorption under delayed inter-agency handover. Tender-level coding via the Vietnam National E-Procurement System and State Audit Office of Vietnam (SAV) releases is scheduled for Fall 2027; DSR remains null and zero unverified monetary figures are recorded.",
+      "oc4ids_mapped_objects": {
+        "core_oc4ids_alignment": "Maps alongside OC4IDS 0.9 completion and projectStatus fields to trace the gap between physical completion milestones and municipal operational custody closure.",
+        "additive_objects": [
+          "postCompletionCustody (evidenceTier: documentedStatutoryMilestoneOnly; tracks subnational handover delay and municipal custody transfer)",
+          "documentarySilenceWindows (dsrApplicability: pendingTenderCodingFall2027; documentarySilenceRate: null)",
+          "structuralOMVariance (assessmentStatus: pendingTenderCodingFall2027; flags municipal subsidy dependence and TOD revenue pilots)"
+        ]
+      },
+      "dsr_metrics": {
+        "applicability": "pendingTenderCodingFall2027",
+        "n_verified": null,
+        "dsr_conservative": null,
+        "dsr_strict": null,
+        "unclosed_custody_ratio": null,
+        "note": "Tier 2 statutory milestone only; Vietnam National E-Procurement System tender-level coding and SAV audit verification are scheduled for Fall 2027."
+      },
+      "falsification_or_update_trigger": "Upgrade from Tier 2 to Tier 1 upon completion of Fall 2027 procurement-portal and SAV audit coding across municipal metro lines; reclassify custody state if executed inter-agency handover deeds and audited multi-year municipal O&M budgets close custody across active corridors.",
+      "errata_verification_status": "Tier 2 institutional milestone verified from public municipal and transport notices; tender-level coding pending Fall 2027. Welcomes documented public-record errata.",
+      "linked_ledger_ids": [
+        "ASEAN-VNM-01"
+      ],
+      "last_verified_date": "2026-12-23",
+      "non_legal_disclaimer": "Academic and open-data institutional milestone record compiled solely from public notices; does not constitute legal advice or allege administrative misconduct."
+    },
+    {
+      "record_id": "ASEAN-PBC-2026-008",
+      "jurisdiction": "ASEAN Cross-Border",
+      "iso3": "ASEAN",
+      "tier_code": "Tier 2",
+      "observation_window": "2026-2027 ASEAN Chairmanship handover and scheduled transitions",
+      "asset_or_instrument": "ASEAN Cross-Border Watchlist Baseline: 2026-2027 Chairmanship Handover (SIAP 2026-2030, Oct 2026 SG-World Bank AMP, and Johor Bahru-Singapore RTS Link)",
+      "evidentiary_tier": "Documented statutory milestone only (tender-level coding in Fall 2027)",
+      "custody_state": "Statutory-Baseline",
+      "summary": "Tracks regional cross-border infrastructure governance across the 2026-2027 ASEAN Chairmanship handover from the Philippines (SIAP 2026-2030) to Singapore's 60th-Anniversary Chairmanship (Deeper Integration, Wider Partnerships). Monitors the 5-to-15-year post-completion institutional blind spot between Infrastructure Asia and SIAC across two active cross-border watch items: the October 2026 Singapore-World Bank ASEAN Power Grid Mobilisation Partnership (AMP) and the scheduled passenger transition of the Johor Bahru-Singapore RTS Link.",
+      "statutory_or_portal_sources": [
+        {
+          "authority": "Ministry of Finance and Ministry of Trade and Industry of Singapore; World Bank Group",
+          "portal_or_gazette": "Official Joint Press Release (October 2026)",
+          "document_scope": "Launch of the ASEAN Power Grid Mobilisation Partnership (AMP) in October 2026 by Singapore and the World Bank Group to mobilize cross-border grid financing.",
+          "official_url": "https://www.mof.gov.sg/news-resources/press-releases/singapore-and-the-world-bank-group-launch-asean-power-grid-mobilisation-partnership",
+          "wayback_status": "Pending pre-release Wayback Machine capture"
+        },
+        {
+          "authority": "ASEAN Secretariat; Singapore ASEAN 2027 Chairmanship; Infrastructure Asia; SIAC",
+          "portal_or_gazette": "ASEAN Official Publications, Infrastructure Asia Mandate, and SIAC Rules",
+          "document_scope": "Philippines 2026 operationalization of ASEAN Sustainable Infrastructure Action Plan (SIAP 2026-2030), Singapore 2027 60th-Anniversary Chairmanship (Deeper Integration, Wider Partnerships), upstream bankability structuring (Infrastructure Asia, jointly formed by Enterprise Singapore and MAS), and downstream commercial arbitration (SIAC).",
+          "official_url": "https://www.asean2027.gov.sg",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist ID WB-SGP-02)"
+        },
+        {
+          "authority": "Bilateral Cross-Border Transit Authorities (Singapore and Malaysia)",
+          "portal_or_gazette": "Official Public Transit Milestone Notices",
+          "document_scope": "Scheduled post-build passenger operational transition of the Johor Bahru-Singapore Rapid Transit System (RTS) Link.",
+          "official_url": "https://www.lta.gov.sg",
+          "wayback_status": "Pending pre-release Wayback Machine capture"
+        }
+      ],
+      "timeline_events": [
+        {
+          "period": "2026",
+          "classification": "REGIONAL_POLICY_MILESTONE / Statutory-Baseline",
+          "note": "Philippines 2026 ASEAN Chairmanship operationalized the ASEAN Sustainable Infrastructure Action Plan (SIAP 2026-2030)."
+        },
+        {
+          "period": "2026-10",
+          "classification": "CROSS_BORDER_FACILITY_LAUNCH / Statutory-Baseline",
+          "note": "Singapore and the World Bank Group launched the ASEAN Power Grid Mobilisation Partnership (AMP) in October 2026."
+        },
+        {
+          "period": "2027",
+          "classification": "REGIONAL_HANDOVER_WATCH / Statutory-Baseline",
+          "note": "Singapore assumes the 2027 ASEAN 60th-Anniversary Chairmanship (Deeper Integration, Wider Partnerships); scheduled passenger operational transition of the Johor Bahru-Singapore RTS Link enters post-build monitoring."
+        }
+      ],
+      "observed_boundary_gap": "Regional infrastructure institutions concentrate at both outer ends of the project lifecycle. Upstream, Infrastructure Asia (jointly formed by Enterprise Singapore and the Monetary Authority of Singapore) supports project bankability. Downstream, the Singapore International Arbitration Centre (SIAC) resolves commercial default disputes. Between deal structuring and commercial arbitration lies a 5-to-15-year post-completion monitoring gap for public custody, maintenance continuity, and cross-border operational deficit allocation across initiatives such as AMP and the Johor Bahru-Singapore RTS Link. Voluntary OC4IDS post-completion reporting provides neutral interoperability plumbing without requiring sovereign fiscal guarantees across borders.",
+      "oc4ids_mapped_objects": {
+        "core_oc4ids_alignment": "Uses OC4IDS 0.9 project packages and relatedProjects to represent cross-border corridors alongside national maintenance procurements.",
+        "additive_objects": [
+          "postCompletionCustody (encodes bilateral or multilateral operational custody handoffs without altering domestic ownership)",
+          "documentarySilenceWindows (dsrApplicability: pendingTenderCodingFall2027; documentarySilenceRate: null)",
+          "structuralOMVariance (tracks audited cross-border lifecycle O&M variance once operational periods begin)"
+        ]
+      },
+      "dsr_metrics": {
+        "applicability": "pendingTenderCodingFall2027",
+        "n_verified": null,
+        "dsr_conservative": null,
+        "dsr_strict": null,
+        "unclosed_custody_ratio": null,
+        "note": "Cross-border watchlist baseline; post-completion annual DSR tracking activates only after operational handover periods open."
+      },
+      "falsification_or_update_trigger": "Update this watchlist baseline as SIAP 2026-2030 implementation reports, AMP cross-border financing covenants, or Johor Bahru-Singapore RTS Link post-commissioning operational custody and maintenance disclosures publish verifiable public records.",
+      "errata_verification_status": "Tier 2 regional watchlist baseline verified from official ASEAN, Singapore MOF/MTI, and World Bank public announcements; open for documented institutional or peer errata.",
+      "linked_ledger_ids": [
+        "ASEAN-SGP-01",
+        "WB-SGP-02"
+      ],
+      "last_verified_date": "2026-12-23",
+      "non_legal_disclaimer": "Academic and open-data regional monitoring baseline compiled solely from public official releases; does not constitute legal or policy advice and implies no sovereign fiscal commitment."
+    }
+  ]
+}

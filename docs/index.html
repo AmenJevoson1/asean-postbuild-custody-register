@@ -1,0 +1,2133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ASEAN Post-Build Custody &amp; Silence Register</title>
+  <meta name="description" content="Independent public open-verification register tracking post-completion infrastructure custody states, documentary silence windows, statutory boundaries, and OC4IDS 0.9 extension mappings across ASEAN.">
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --surface: #ffffff;
+      --surface-alt: #f0eee7;
+      --ink: #141e28;
+      --ink-muted: #4a5765;
+      --border: #d8d4c9;
+      --border-strong: #b6b0a0;
+      --navy: #13263b;
+      --navy-deep: #0c1927;
+      --navy-soft: #e8eff6;
+      --cobalt: #1b4965;
+      --cobalt-soft: #e8f1f8;
+      --cobalt-border: #b3cde0;
+      --teal: #0f5c4d;
+      --teal-soft: #e4f4f0;
+      --teal-border: #a9d6cc;
+      --amber: #7a4306;
+      --amber-soft: #fdf3e3;
+      --amber-border: #e5c794;
+      --crimson: #8b1e1e;
+      --crimson-soft: #fbecec;
+      --crimson-border: #e4b4b4;
+      --slate: #36454f;
+      --slate-soft: #eceff2;
+      --slate-border: #c5cdd4;
+      --radius: 5px;
+      --font-serif: "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--cobalt);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    a:hover { color: var(--navy); }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Masthead */
+    header.masthead {
+      background: var(--navy);
+      color: #f4f3ee;
+      border-bottom: 4px solid var(--navy-deep);
+      padding: 34px 0 26px;
+    }
+
+    .masthead-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #b7cde2;
+      margin: 0 0 8px;
+    }
+
+    header.masthead h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(26px, 3.4vw, 36px);
+      font-weight: 700;
+      line-height: 1.18;
+      margin: 0 0 10px;
+      letter-spacing: -0.01em;
+      color: #ffffff;
+    }
+
+    .masthead-subtitle {
+      max-width: 840px;
+      margin: 0 0 18px;
+      color: #d6e2ee;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+
+    .masthead-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 13px;
+      color: #c8d8e8;
+    }
+
+    .masthead-meta a { color: #ffffff; }
+
+    nav.subnav {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .subnav-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 20px;
+      padding: 10px 0;
+    }
+
+    .subnav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .subnav-links a {
+      color: var(--navy);
+      text-decoration: none;
+      padding: 4px 0;
+      border-bottom: 2px solid transparent;
+    }
+
+    .subnav-links a:hover {
+      border-bottom-color: var(--navy);
+    }
+
+    .subnav-badge {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    main {
+      padding: 26px 0 64px;
+    }
+
+    /* Non-legal observatory banner */
+    .disclaimer-banner {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      margin-bottom: 22px;
+      font-size: 13.5px;
+      color: var(--ink);
+    }
+
+    .disclaimer-banner strong {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--navy);
+      display: inline-block;
+      margin-right: 6px;
+    }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+    }
+
+    .kpi-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+      margin: 0 0 6px;
+    }
+
+    .kpi-value {
+      font-family: var(--font-mono);
+      font-size: 27px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--navy);
+      line-height: 1.1;
+      margin: 0 0 6px;
+    }
+
+    .kpi-note {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin: 0;
+      line-height: 1.45;
+    }
+
+    /* Section Headers */
+    .section-block {
+      margin-top: 38px;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 2px solid var(--navy);
+      padding-bottom: 8px;
+      margin-bottom: 18px;
+    }
+
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-size: 23px;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 0;
+    }
+
+    .section-kicker {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    /* Controls Bar */
+    .controls-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .search-wrap {
+      flex: 1 1 320px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    input.search-input {
+      width: 100%;
+      padding: 9px 12px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      background: #ffffff;
+      color: var(--ink);
+    }
+
+    .utility-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+      padding-top: 8px;
+      border-top: 1px solid var(--surface-alt);
+    }
+
+    .filter-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      min-width: 124px;
+    }
+
+    button.pill {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+    }
+
+    button.pill:hover { background: var(--surface-alt); }
+
+    button.pill.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #ffffff;
+    }
+
+    button.action-btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--navy);
+      border-radius: var(--radius);
+      padding: 7px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.12s ease, border-color 0.12s ease;
+    }
+
+    button.action-btn:hover { background: var(--surface-alt); }
+
+    button.action-btn.primary {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #ffffff;
+    }
+
+    button.action-btn.primary:hover { background: var(--navy-deep); }
+
+    button.pill:focus-visible,
+    button.action-btn:focus-visible,
+    input.search-input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 2px solid var(--navy);
+      outline-offset: 2px;
+    }
+
+    .results-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-bottom: 12px;
+    }
+
+    /* Record Cards */
+    .cards-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    article.record-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .card-top {
+      padding: 18px 20px 16px;
+    }
+
+    .card-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px 10px;
+      margin-bottom: 10px;
+    }
+
+    .id-chip {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 700;
+      background: var(--navy);
+      color: #ffffff;
+      padding: 3px 8px;
+      border-radius: 3px;
+      letter-spacing: 0.02em;
+    }
+
+    .jurisdiction-chip {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--surface-alt);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 3px;
+    }
+
+    .state-badge {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+
+    .state-Portal-Silent {
+      background: var(--crimson-soft);
+      color: var(--crimson);
+      border-color: var(--crimson-border);
+    }
+
+    .state-Declared-Unbound {
+      background: var(--amber-soft);
+      color: var(--amber);
+      border-color: var(--amber-border);
+    }
+
+    .state-Interim-Unclosed {
+      background: var(--cobalt-soft);
+      color: var(--cobalt);
+      border-color: var(--cobalt-border);
+    }
+
+    .state-Audited-Closed {
+      background: var(--teal-soft);
+      color: var(--teal);
+      border-color: var(--teal-border);
+    }
+
+    .state-Statutory-Baseline {
+      background: var(--slate-soft);
+      color: var(--slate);
+      border-color: var(--slate-border);
+    }
+
+    .tier-badge {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 3px;
+      border: 1px solid var(--border);
+      color: var(--ink-muted);
+      background: #ffffff;
+    }
+
+    .tier-badge.tier-1 {
+      border-color: var(--cobalt-border);
+      color: var(--cobalt);
+      background: #f5f9fc;
+    }
+
+    .card-title {
+      font-family: var(--font-serif);
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--ink);
+      margin: 0 0 8px;
+    }
+
+    .card-summary {
+      margin: 0 0 12px;
+      color: #273340;
+      font-size: 14.5px;
+    }
+
+    .card-action-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px solid var(--surface-alt);
+    }
+
+    .card-btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .card-verified-date {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .card-details {
+      border-top: 1px solid var(--border);
+      background: #fcfbf8;
+      padding: 20px;
+    }
+
+    .card-details[hidden] { display: none; }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .meta-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 10px 12px;
+    }
+
+    .meta-box-label {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin-bottom: 3px;
+    }
+
+    .meta-box-val {
+      font-size: 13px;
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    .detail-section {
+      margin-top: 16px;
+    }
+
+    .detail-section h4 {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--navy);
+      margin: 0 0 8px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .detail-section p {
+      margin: 0 0 8px;
+      font-size: 14px;
+    }
+
+    .dsr-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .dsr-cell {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 9px 11px;
+    }
+
+    .dsr-cell-label {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+    }
+
+    .dsr-cell-val {
+      font-family: var(--font-mono);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-top: 2px;
+    }
+
+    .data-table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: var(--surface);
+    }
+
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    table.data-table th,
+    table.data-table td {
+      text-align: left;
+      padding: 9px 11px;
+      border-bottom: 1px solid var(--surface-alt);
+      vertical-align: top;
+    }
+
+    table.data-table th {
+      background: var(--surface-alt);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--navy);
+    }
+
+    table.data-table tr:last-child td { border-bottom: none; }
+
+    ul.clean-list {
+      margin: 6px 0 0;
+      padding-left: 20px;
+      font-size: 13.5px;
+    }
+
+    ul.clean-list li { margin-bottom: 6px; }
+
+    .card-disclaimer {
+      margin-top: 16px;
+      padding: 10px 12px;
+      background: var(--surface-alt);
+      border-left: 3px solid var(--slate);
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    /* Reference Panels */
+    .panel-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+    }
+
+    .info-card h3 {
+      font-family: var(--font-serif);
+      font-size: 16.5px;
+      margin: 0 0 8px;
+      color: var(--navy);
+    }
+
+    .info-card p {
+      margin: 0;
+      font-size: 13.8px;
+      color: #273340;
+    }
+
+    pre.code-block {
+      background: #13202e;
+      color: #e9eff5;
+      padding: 16px;
+      border-radius: var(--radius);
+      overflow-x: auto;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      line-height: 1.5;
+      margin: 12px 0 0;
+    }
+
+    .formula-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--cobalt);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      line-height: 1.7;
+      margin: 14px 0;
+    }
+
+    /* Errata Form */
+    .errata-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    @media (max-width: 820px) {
+      .errata-grid { grid-template-columns: 1fr; }
+    }
+
+    .form-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+
+    .form-field {
+      margin-bottom: 12px;
+    }
+
+    .form-field label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--navy);
+      margin-bottom: 5px;
+    }
+
+    .form-field select,
+    .form-field input,
+    .form-field textarea {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      background: #ffffff;
+      color: var(--ink);
+    }
+
+    .form-field textarea {
+      min-height: 84px;
+      resize: vertical;
+    }
+
+    .errata-output {
+      width: 100%;
+      min-height: 280px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.5;
+      background: #faf9f5;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 12px;
+      color: var(--ink);
+    }
+
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius);
+      padding: 32px 20px;
+      text-align: center;
+      color: var(--ink-muted);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      background: var(--navy);
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: var(--radius);
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 4px 14px rgba(12, 25, 39, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(8px);
+      transition: opacity 0.16s ease, transform 0.16s ease;
+      z-index: 50;
+    }
+
+    .toast.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    footer.site-footer {
+      background: var(--surface);
+      border-top: 2px solid var(--border);
+      padding: 28px 0 36px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+    }
+
+    @media (max-width: 760px) {
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+
+    footer h3 {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--navy);
+      margin: 0 0 8px;
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.92em;
+      background: var(--surface-alt);
+      padding: 1px 4px;
+      border-radius: 3px;
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="container">
+      <p class="masthead-eyebrow">Public Open-Verification Observatory | OC4IDS 0.9 Community Alignment</p>
+      <h1>ASEAN Post-Build Custody &amp; Silence Register</h1>
+      <p class="masthead-subtitle">
+        Reproducible public-record ledger tracking inter-agency infrastructure custody transitions, verifiable procurement portal silence windows, private-PPP statutory boundaries, and additive OC4IDS 0.9 extension mappings across Southeast Asia.
+      </p>
+      <div class="masthead-meta">
+        <span><strong>Maintainer:</strong> Amen Jevoson (Independent Researcher)</span>
+        <span><strong>ORCID:</strong> <a href="https://orcid.org/0009-0004-3188-8230" target="_blank" rel="noopener noreferrer">0009-0004-3188-8230</a></span>
+        <span><strong>Last Verified:</strong> 2026-12-23</span>
+        <span><strong>Licenses:</strong> CC-BY-4.0 (Data) / Apache-2.0 (Code)</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="subnav" aria-label="Primary sections">
+    <div class="container subnav-inner">
+      <div class="subnav-links">
+        <a href="#register-cards">Record Cards (8)</a>
+        <a href="#methodology">Methodology &amp; DSR</a>
+        <a href="#oc4ids-mapping">OC4IDS 0.9 Mapping</a>
+        <a href="#peer-verification">Peer Verification &amp; Errata</a>
+      </div>
+      <span class="subnav-badge">Zero-Privilege Public Filings | Zero Unverified Monetary Figures</span>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="disclaimer-banner" role="note" aria-label="Academic and non-legal disclaimer">
+      <strong>Academic &amp; Non-Legal Notice:</strong>
+      This register is an independent, reproducible academic and open-data observatory compiled solely from public records. It does not constitute legal, financial, or audit advice and does not allege misconduct by any agency, official, or counterparty. Documented errata and peer verification records from public agencies, auditors, and researchers are actively welcomed.
+    </div>
+
+    <section class="kpi-grid" aria-label="Observatory summary indicators">
+      <div class="kpi-card">
+        <p class="kpi-label">Verified Record Cards</p>
+        <p class="kpi-value">8</p>
+        <p class="kpi-note">4 Tier 1 Philippines procurement &amp; statute records; 4 Tier 2 ASEAN &amp; cross-border milestones.</p>
+      </div>
+      <div class="kpi-card">
+        <p class="kpi-label">DSR (Conservative, PHL NCC)</p>
+        <p class="kpi-value">0.40</p>
+        <p class="kpi-note">2 / 5 verified annual O&amp;M windows coded Portal-Silent (2023 and 2025; 2020 &amp; 2022 uncoded).</p>
+      </div>
+      <div class="kpi-card">
+        <p class="kpi-label">DSR (Strict Award, PHL NCC)</p>
+        <p class="kpi-value">0.60</p>
+        <p class="kpi-note">3 / 5 verified windows lacking completed awards (2023, 2025, plus 2026 maintenance tender).</p>
+      </div>
+      <div class="kpi-card">
+        <p class="kpi-label">Unverified Monetary Figures</p>
+        <p class="kpi-value">0</p>
+        <p class="kpi-note">Zero fabricated or unverified currency amounts; Unclosed-Custody Ratio on NCC equals 1.00 (5 / 5).</p>
+      </div>
+    </section>
+
+    <section id="register-cards" class="section-block" aria-labelledby="heading-cards">
+      <div class="section-head">
+        <h2 id="heading-cards">Public Custody &amp; Silence Record Cards</h2>
+        <span class="section-kicker">Identifiers: ASEAN-PBC-2026-001 through ASEAN-PBC-2026-008</span>
+      </div>
+
+      <div class="controls-panel" role="region" aria-label="Search and filter record cards">
+        <div class="search-row">
+          <div class="search-wrap">
+            <label for="search-input" class="filter-label" style="min-width: auto;">Search</label>
+            <input id="search-input" class="search-input" type="search" placeholder="Filter by Record ID, agency, statute (RA 11966, PMK 89/2023, SINGA), or OC4IDS object..." autocomplete="off">
+          </div>
+          <div class="utility-actions">
+            <button type="button" class="action-btn" id="btn-reset">Reset Filters</button>
+            <button type="button" class="action-btn" id="btn-expand-all">Expand All</button>
+            <button type="button" class="action-btn" id="btn-collapse-all">Collapse All</button>
+            <button type="button" class="action-btn primary" id="btn-download-json">Download cards.json</button>
+          </div>
+        </div>
+
+        <div class="filter-row" id="filter-jurisdiction" role="group" aria-label="Filter by jurisdiction">
+          <span class="filter-label">Jurisdiction</span>
+          <button type="button" class="pill active" data-value="ALL">All</button>
+          <button type="button" class="pill" data-value="Philippines">Philippines</button>
+          <button type="button" class="pill" data-value="Singapore">Singapore</button>
+          <button type="button" class="pill" data-value="Indonesia">Indonesia</button>
+          <button type="button" class="pill" data-value="Vietnam">Vietnam</button>
+          <button type="button" class="pill" data-value="ASEAN Cross-Border">ASEAN Cross-Border</button>
+        </div>
+
+        <div class="filter-row" id="filter-state" role="group" aria-label="Filter by custody state">
+          <span class="filter-label">Custody State</span>
+          <button type="button" class="pill active" data-value="ALL">All</button>
+          <button type="button" class="pill" data-value="Portal-Silent">Portal-Silent</button>
+          <button type="button" class="pill" data-value="Declared-Unbound">Declared-Unbound</button>
+          <button type="button" class="pill" data-value="Interim-Unclosed">Interim-Unclosed</button>
+          <button type="button" class="pill" data-value="Audited-Closed">Audited-Closed</button>
+          <button type="button" class="pill" data-value="Statutory-Baseline">Statutory-Baseline</button>
+        </div>
+
+        <div class="filter-row" id="filter-tier" role="group" aria-label="Filter by evidentiary tier">
+          <span class="filter-label">Evidentiary Tier</span>
+          <button type="button" class="pill active" data-value="ALL">All</button>
+          <button type="button" class="pill" data-value="Tier 1">Tier 1 Verified Procurement</button>
+          <button type="button" class="pill" data-value="Tier 2">Tier 2 Statutory Milestone</button>
+        </div>
+      </div>
+
+      <div class="results-meta">
+        <span id="results-count">Showing 8 of 8 record cards</span>
+        <span>Click any card to inspect full sources, OC4IDS objects, falsification triggers, and APA/BibTeX citations.</span>
+      </div>
+
+      <div id="cards-container" class="cards-stack"></div>
+    </section>
+
+    <section id="methodology" class="section-block" aria-labelledby="heading-methodology">
+      <div class="section-head">
+        <h2 id="heading-methodology">Methodology &amp; Three-State Observability</h2>
+        <span class="section-kicker">Zero-Privilege Archival Coding | Strict Non-Interpolation</span>
+      </div>
+
+      <div class="panel-grid">
+        <div class="info-card">
+          <h3>Declared-Unbound</h3>
+          <p>Announced initiatives or co-located parcels with official public confirmation of no binding agreement and no letter of intent (such as Pax Silica, 1,620-hectare hub, Dec 2026). Excluded from annual DSR denominators.</p>
+        </div>
+        <div class="info-card">
+          <h3>Portal-Silent</h3>
+          <p>Active post-completion operating years showing no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles (New Clark City 2023 and 2025).</p>
+        </div>
+        <div class="info-card">
+          <h3>Interim-Unclosed</h3>
+          <p>Completed public facilities where permanent inter-agency transfer stays unclosed while short-term maintenance contracts (2021, 2024), open maintenance tenders (2026), or non-binding working groups (Dec 2025 BCDA-PSC JTWG) operate.</p>
+        </div>
+        <div class="info-card">
+          <h3>Audited-Closed &amp; Statutory-Baseline</h3>
+          <p><code>Audited-Closed</code> marks permanent public stewardship backed by recurring audited operating budgets (Singapore Sports Hub statutory benchmark, Fall 2027 tender check). <code>Statutory-Baseline</code> logs laws, guarantees, and regional milestones prior to tender coding.</p>
+        </div>
+      </div>
+
+      <div class="formula-box">
+        <div><strong>Dual-Metric Documentary Silence Ratio (New Clark City Tier 1 Panel, N_verified = 5: 2021, 2023, 2024, 2025, 2026)</strong></div>
+        <div>Non-Interpolation Guard: 2020 (uncoded post-Games transition) and 2022 (uncoded continuous-contract rollover from the 2021 18-month contract) remain outside N_verified.</div>
+        <div>DSR_conservative = count(Portal-Silent) / N_verified = 2 / 5 = 0.40 (2023, 2025)</div>
+        <div>DSR_strict       = count(no VERIFIED_CONTRACT_AWARD and not Audited-Closed) / N_verified = 3 / 5 = 0.60 (2023, 2025, plus a 15-month maintenance tender in 2026)</div>
+        <div>Unclosed-Custody = count(not Audited-Closed) / N_verified = 5 / 5 = 1.00</div>
+      </div>
+
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Evidentiary Tier</th>
+              <th>Locked Label</th>
+              <th>Coverage in Register</th>
+              <th>DSR Reporting Rule</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Tier 1</strong></td>
+              <td><code>Verified public procurement record (2019-2026; contracts, tenders, and silent windows)</code></td>
+              <td>Philippines: New Clark City Sports Precinct (2019-2026), Portal-Silent Windows (2023 &amp; 2025), RA 11966 &amp; IRR statutory perimeter (Dec 5, 2023 / Apr 6, 2024), and co-located 1,620-hectare Pax Silica hub.</td>
+              <td>Computes dual-metric DSR on verified annual O&amp;M windows (N_verified = 5); keeps Declared-Unbound and statutory instruments outside annual denominators.</td>
+            </tr>
+            <tr>
+              <td><strong>Tier 2</strong></td>
+              <td><code>Documented statutory milestone only (tender-level coding in Fall 2027)</code></td>
+              <td>Singapore (Sports Hub Dec 2022 exit, SportSG, SINGA 2021 Sec. 11(4), 2029 35th SEA Games), Indonesia (PMK No. 89/2023 via PT KAI), Vietnam (Hanoi &amp; HCMC metros, municipal subsidies, TOD pilots), and ASEAN Cross-Border Watchlist (SIAP 2026-2030, Oct 2026 SG-World Bank AMP, Johor Bahru-Singapore RTS Link).</td>
+              <td>Strictly <code>null</code> DSR and zero unverified monetary amounts until Fall 2027 tender-level procurement and SAI coding completes.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="oc4ids-mapping" class="section-block" aria-labelledby="heading-oc4ids">
+      <div class="section-head">
+        <h2 id="heading-oc4ids">OC4IDS 0.9 Extension Mapping</h2>
+        <span class="section-kicker">Additive Community Objects | Full Core OC4IDS Compatibility</span>
+      </div>
+
+      <div class="info-card" style="margin-bottom: 14px;">
+        <h3>Respecting Core OC4IDS 0.9 Lifecycle Coverage</h3>
+        <p>
+          Core Open Contracting for Infrastructure Data Standard (OC4IDS 0.9) already covers project <code>completion</code> (<code>completion/endDate</code>, <code>completion/finalValue</code>, <code>completion/finalScope</code>), tracks <code>maintenance</code> and <code>decommissioning</code> / <code>decommissioned</code> statuses, and links post-construction contracts via <code>contractingProcesses</code>. This register never claims OC4IDS stops at completion. Instead, it maps three optional, additive project-level objects packaged under the OCDS extension template convention:
+        </p>
+        <ul class="clean-list">
+          <li><code>postCompletionCustody</code>: Encodes inter-agency public-to-public custody transfer, temporary delivery-body dissolution, landholding authority survival, statutory clocks, impasse working groups, and <code>declaredUnbound</code> co-located parcels.</li>
+          <li><code>documentarySilenceWindows</code>: Encodes audited annual operating windows, separates <code>verifiableContractAwardIds</code> from <code>verifiableTenderIds</code>, logs <code>portalSilent</code> windows verbatim, and reports dual-metric DSR with uncoded rollover years excluded.</li>
+          <li><code>structuralOMVariance</code>: Records Supreme Audit Institution (SAI) verification of design-induced structural O&amp;M variance, escrow and budget ceiling statuses, and <code>NullableValue</code> containers requiring <code>amount: null</code> plus explicit rationales whenever official amounts are unverified.</li>
+        </ul>
+      </div>
+
+      <pre class="code-block" aria-label="OC4IDS additive extension JSON snippet">{
+  "id": "oc4ids-ph-ncc-sports-2019-2026",
+  "status": "maintenance",
+  "completion": { "endDate": "2019-12-11T00:00:00Z" },
+  "postCompletionCustody": {
+    "custodyStatus": "impasse",
+    "evidenceTier": "verifiedPublicProcurementRecord",
+    "landholdingAuthority": { "id": "PH-BCDA", "name": "Bases Conversion and Development Authority (BCDA)" },
+    "deliveryAuthorityStatus": "dissolved",
+    "designatedSuccessor": { "id": "PH-PSC", "name": "Philippine Sports Commission (PSC)" },
+    "statutoryClock": { "triggerDate": "2019-12-11", "statutoryDeadline": null, "clockState": "uncodified" }
+  },
+  "documentarySilenceWindows": {
+    "accountingUnit": "calendarYear",
+    "dsrApplicability": "computed",
+    "verifiedAnnualWindows": ["2021", "2023", "2024", "2025", "2026"],
+    "uncodedExcludedYears": ["2020", "2022"],
+    "auditedUnitsCount": 5,
+    "silentUnitsCount": 2,
+    "dsrConservative": 0.40,
+    "dsrStrictAward": 0.60
+  },
+  "structuralOMVariance": {
+    "assessmentStatus": "preliminaryUnverified",
+    "saiVerification": { "saiVerified": false, "saiOrganization": null, "auditReportReference": null },
+    "structuralVarianceRatio": null,
+    "escrowTriggerStatus": "absent",
+    "budgetCeilingStatus": "unappropriated"
+  }
+}</pre>
+    </section>
+
+    <section id="peer-verification" class="section-block" aria-labelledby="heading-errata">
+      <div class="section-head">
+        <h2 id="heading-errata">Peer Verification &amp; Errata Protocol</h2>
+        <span class="section-kicker">Open Co-Validation for Public Agencies, Auditors, and Researchers</span>
+      </div>
+
+      <p style="margin-top: 0; max-width: 900px;">
+        Every card in this register states an explicit <code>falsification_or_update_trigger</code>. Public authorities, Supreme Audit Institutions (COA, AGO Singapore, BPK, SAV), procurement portal administrators, and independent scholars are invited to submit documented corrections, overlooked Notices of Award, executed custody transfer deeds, statutory amendments, or Wayback Machine captures. Use the structured payload generator below to create a ready-to-paste GitHub Issue or email erratum.
+      </p>
+
+      <div class="errata-grid">
+        <div class="form-card">
+          <div class="form-field">
+            <label for="errata-card-id">Target Record ID</label>
+            <select id="errata-card-id"></select>
+          </div>
+          <div class="form-field">
+            <label for="errata-type">Erratum or Update Category</label>
+            <select id="errata-type">
+              <option value="Overlooked Completed Contract Award">Overlooked Completed Contract Award (updates Portal-Silent / DSR)</option>
+              <option value="Executed Custody Transfer or Recurring Budget Closure">Executed Custody Transfer or Recurring Budget Closure (updates Audited-Closed)</option>
+              <option value="Statutory or Regulatory Amendment">Statutory or Regulatory Amendment</option>
+              <option value="Wayback Machine Archival Snapshot">Wayback Machine Archival Snapshot Attachment</option>
+              <option value="Methodological or Classification Challenge">Methodological or Classification Challenge</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="errata-role">Submitter Role (Optional)</label>
+            <input id="errata-role" type="text" placeholder="e.g., Public Agency Officer, SAI Auditor, Academic Researcher">
+          </div>
+          <div class="form-field">
+            <label for="errata-url">Primary Public Source URL (Portal, Gazette, or Audit Report)</label>
+            <input id="errata-url" type="url" placeholder="https://...">
+          </div>
+          <div class="form-field">
+            <label for="errata-note">Factual Verification Note</label>
+            <textarea id="errata-note" placeholder="Describe the verifiable document identifier, issue date, and proposed update to the card..."></textarea>
+          </div>
+          <button type="button" class="action-btn primary" id="btn-copy-errata">Copy Erratum Markdown</button>
+        </div>
+
+        <div class="form-card">
+          <div class="form-field" style="margin-bottom: 6px;">
+            <label for="errata-preview">Generated Structured Erratum Payload</label>
+            <textarea id="errata-preview" class="errata-output" readonly></textarea>
+          </div>
+          <p style="font-size: 12.5px; color: var(--ink-muted); margin: 8px 0 0;">
+            Paste this structured record into the public repository's GitHub Issues tracker (<code>asean-postbuild-custody-register/issues</code>). Verified submissions update the card's <code>custody_state</code>, source table, and <code>last_verified_date</code> with full public attribution.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Non-Legal Academic Disclaimer</h3>
+        <p style="margin: 0;">
+          The ASEAN Post-Build Custody &amp; Silence Register is an independent, reproducible academic and open-data observatory built solely from zero-privilege public records (procurement portals, statutory gazettes, agency releases, and archived notices). It does not provide legal, financial, or audit advice and makes no allegation of misconduct or unlawful behavior by any public agency, official, or private party. All cards are open to documented public errata and peer verification.
+        </p>
+      </div>
+      <div>
+        <h3>Attribution &amp; Archival</h3>
+        <p style="margin: 0 0 6px;">
+          Maintainer: Amen Jevoson (Independent Researcher)<br>
+          ORCID: <a href="https://orcid.org/0009-0004-3188-8230" target="_blank" rel="noopener noreferrer">0009-0004-3188-8230</a>
+        </p>
+        <p style="margin: 0;">
+          Data &amp; Cards: CC-BY-4.0 | Web App &amp; Tests: Apache-2.0<br>
+          Archival Standard: Software Heritage SWHID (ISO/IEC 18670)
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script id="register-data" type="application/json">{
+  "register_metadata": {
+    "title": "ASEAN Post-Build Custody & Silence Register",
+    "subtitle": "Public Open-Verification Observatory for Post-Completion Infrastructure Custody, Documentary Silence, and OC4IDS 0.9 Alignment",
+    "maintainer": "Amen Jevoson",
+    "role": "Independent Researcher",
+    "orcid": "0009-0004-3188-8230",
+    "orcid_url": "https://orcid.org/0009-0004-3188-8230",
+    "external_affiliation": "",
+    "last_verified_date": "2026-12-23",
+    "data_license": "CC-BY-4.0",
+    "code_license": "Apache-2.0",
+    "oc4ids_compatibility": "0.9",
+    "core_oc4ids_coverage_note": "Core OC4IDS 0.9 already models project completion (completion/endDate, completion/finalValue, completion/finalScope), tracks maintenance and decommissioning statuses, and links discrete upkeep procurements via contractingProcesses. This register maps three additive, optional project-level objects (postCompletionCustody, documentarySilenceWindows, structuralOMVariance) without modifying core OC4IDS semantics.",
+    "non_legal_disclaimer": "This register is an independent, reproducible academic and open-data observatory compiled solely from zero-privilege public records (procurement portals, statutory gazettes, agency releases, and archived public notices). It does not constitute legal, financial, or audit advice and does not allege misconduct, impropriety, or unlawful conduct by any public authority, official, or counterparty. Documented errata, archival updates, and peer verification records from public agencies, Supreme Audit Institutions, and researchers are actively welcomed.",
+    "record_count": 8,
+    "tier_summary": {
+      "tier_1_count": 4,
+      "tier_1_label": "Verified public procurement record (2019-2026; contracts, tenders, and silent windows)",
+      "tier_2_count": 4,
+      "tier_2_label": "Documented statutory milestone only (tender-level coding in Fall 2027)"
+    },
+    "ncc_baseline_metrics": {
+      "verified_annual_windows": [
+        "2021",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "uncoded_non_interpolated_years": {
+        "2020": "Explicitly uncoded post-Games transition year; excluded from annual DSR denominator without interpolation.",
+        "2022": "Explicitly uncoded continuous-contract rollover window covered under the 2021 18-month maintenance contract; excluded from annual DSR denominator without interpolation."
+      },
+      "n_verified": 5,
+      "portal_silent_years": [
+        "2023",
+        "2025"
+      ],
+      "dsr_conservative": 0.4,
+      "dsr_strict": 0.6,
+      "unclosed_custody_ratio": 1.0,
+      "portal_silent_definition": "no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles"
+    }
+  },
+  "cards": [
+    {
+      "record_id": "ASEAN-PBC-2026-001",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "tier_code": "Tier 1",
+      "observation_window": "2019-12 to 2026",
+      "asset_or_instrument": "New Clark City 2019 SEA Games Sports Precinct (Athletics Stadium and Aquatics Center, Capas, Tarlac)",
+      "evidentiary_tier": "Verified public procurement record (2019-2026; contracts, tenders, and silent windows)",
+      "custody_state": "Interim-Unclosed",
+      "summary": "Tracks the verified 2019-2026 public procurement sequence and inter-agency custody interface for the New Clark City Athletics Stadium and Aquatics Center in Capas, Tarlac. After the December 2019 30th SEA Games organizing committee dissolved, the Bases Conversion and Development Authority (BCDA) retained landholding while maintenance proceeded through short-term contracts, two silent annual windows, a December 2025 BCDA-PSC Joint Technical Working Group (JTWG) memorandum, and a 15-month maintenance tender in 2026.",
+      "statutory_or_portal_sources": [
+        {
+          "authority": "Bases Conversion and Development Authority (BCDA)",
+          "portal_or_gazette": "BCDA Bids and Awards Portal and Official Releases",
+          "document_scope": "Post-Games venue stewardship (Dec 2019), 2021 18-month maintenance contract, Dec 2023 and Dec 2025 official BCDA failed-bidding notices (incl. Oct 2025 tender BG2025-269), Dec 2025 BCDA-PSC JTWG memorandum, and a 15-month maintenance tender in 2026.",
+          "official_url": "https://bcda.gov.ph",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist IDs WB-PHL-01, WB-PHL-02, WB-PHL-05, WB-PHL-07, WB-PHL-08)"
+        },
+        {
+          "authority": "Philippine Government Electronic Procurement System (PhilGEPS)",
+          "portal_or_gazette": "PhilGEPS Award Notices and Bid Opportunities",
+          "document_scope": "Public contract award and solicitation ledger covering 2021, 2023, 2025, and 2026 verified annual O&M windows (2020, 2022 rollover, and 2024 interim uncoded).",
+          "official_url": "https://notices.philgeps.gov.ph",
+          "wayback_status": "Pending pre-release Wayback Machine capture"
+        },
+        {
+          "authority": "Philippine Sports Commission (PSC)",
+          "portal_or_gazette": "BCDA-PSC Joint Technical Working Group (JTWG) Public Record",
+          "document_scope": "December 2025 inter-agency memorandum forming the BCDA-PSC JTWG without closed permanent operating transfer or recurring budget closure.",
+          "official_url": "https://psc.gov.ph",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist ID WB-PHL-07)"
+        }
+      ],
+      "timeline_events": [
+        {
+          "period": "2019-12",
+          "classification": "VERIFIED_COMPLETION_MILESTONE / Interim-Unclosed",
+          "note": "Athletics Stadium and Aquatics Center completed for the December 2019 30th SEA Games in Capas, Tarlac; organizing committee dissolved post-Games while BCDA retained landholding without closed permanent operating transfer."
+        },
+        {
+          "period": "2020",
+          "classification": "UNCODED (Excluded from DSR denominator)",
+          "note": "Explicitly uncoded post-Games transition year; excluded rather than interpolated."
+        },
+        {
+          "period": "2021",
+          "classification": "VERIFIED_CONTRACT_AWARD / Interim-Unclosed",
+          "note": "Verified Dec 2021 18-month O&M contract award (Jan 2022-Jun 2023) for New Clark City sports venues, sustaining short-term upkeep without closed permanent handover."
+        },
+        {
+          "period": "2022",
+          "classification": "UNCODED / CONTINUOUS-CONTRACT ROLLOVER (Excluded from DSR denominator)",
+          "note": "Explicitly uncoded calendar year reflecting continuous-contract coverage carried over from the 2021 18-month maintenance contract; never interpolated as portal-silent."
+        },
+        {
+          "period": "2023",
+          "classification": "NO_VERIFIABLE_COMPLETED_AWARD / Portal-Silent",
+          "note": "Public portals in 2023 display no verifiable completed multi-year O&M contract awards; official BCDA filings document a Dec 18, 2023 failure of bidding (no bids received on specialized aquatics tender), leaving 2023 Portal-Silent."
+        },
+        {
+          "period": "2024",
+          "classification": "VERIFIED_CONTRACT_AWARD / Interim-Unclosed",
+          "note": "Explicitly uncoded interim calendar year pending primary completed-award verification on public portals; excluded from DSR denominator without interpolation."
+        },
+        {
+          "period": "2025",
+          "classification": "NO_VERIFIABLE_COMPLETED_AWARD / Portal-Silent",
+          "note": "Public portals in 2025 display no verifiable completed multi-year O&M contract awards; official BCDA filings document a Dec 2025 bidder disqualification during preliminary evaluation of the Oct 2025 O&M tender (Project ID BG2025-269), leaving 2025 Portal-Silent."
+        },
+        {
+          "period": "2025-12",
+          "classification": "VERIFIED_INTERAGENCY_MEMORANDUM / Interim-Unclosed",
+          "note": "December 2025 memorandum forming the BCDA-PSC Joint Technical Working Group (JTWG) without closed permanent operating transfer or recurring multi-year budget closure."
+        },
+        {
+          "period": "2026",
+          "classification": "VERIFIED_TENDER_SOLICITATION / Interim-Unclosed",
+          "note": "Public procurement filings record a Feb 2026 re-advertised 15-month maintenance tender (Project ID BG2026-236), classified strictly as an open tender solicitation rather than a completed contract award."
+        }
+      ],
+      "observed_boundary_gap": "When the temporary 30th SEA Games organizing committee dissolved after December 2019, physical asset stewardship stayed on BCDA-held land without a closed public-to-public (P2P) operating transfer or dedicated multi-year recurring operating appropriation. Over 2021-2026, short-term upkeep contracts (2021 18-month contract; 2024 uncoded 2024 interim window pending primary award verification and 15-month contract), an open 15-month maintenance tender in 2026, and a non-binding December 2025 BCDA-PSC JTWG memorandum kept the precinct in an unclosed custody state (Unclosed-Custody Ratio: 5/5 = 1.00 across verified annual windows). No unverified monetary values are recorded.",
+      "oc4ids_mapped_objects": {
+        "core_oc4ids_alignment": "Maps alongside existing OC4IDS 0.9 completion (completion/endDate: 2019-12), projectStatus (maintenance), parties, and contractingProcesses without modifying core fields.",
+        "additive_objects": [
+          "postCompletionCustody (custodyStatus: impasse / interimStewardship; deliveryAuthorityStatus: dissolved; landholdingAuthority: BCDA; designatedSuccessor: PSC; coordinationMechanisms: BCDA-PSC JTWG)",
+          "documentarySilenceWindows (4 verified annual windows: 2021, 2023, 2025, 2026; 2020, 2022 rollover, and 2024 interim uncoded; separates completedContractAward from maintenanceTender)",
+          "structuralOMVariance (assessmentStatus: preliminaryUnverified; escrowTriggerStatus: absent; budgetCeilingStatus: unappropriated; monetary amounts strictly null pending official audit)"
+        ]
+      },
+      "dsr_metrics": {
+        "applicability": "computed",
+        "n_verified": 5,
+        "dsr_conservative": 0.4,
+        "dsr_strict": 0.6,
+        "unclosed_custody_ratio": 1.0,
+        "note": "Computed across 4 verified annual O&M windows (2021, 2023, 2025, 2026). Calendar years 2020 (uncoded), 2022 (uncoded continuous-contract rollover from the Dec 2021 18-month award), and 2024 (uncoded interim year pending primary award verification) remain outside N_verified. Milestone rows (2019-12, 2025-12) remain outside annual DSR denominators."
+      },
+      "falsification_or_update_trigger": "Reclassify to Audited-Closed if BCDA and PSC (or a designated statutory public operator) publish an executed permanent custody transfer deed backed by a recurring multi-year operating budget line item verified in the General Appropriations Act and Commission on Audit (COA) annual reports; update 2026 from VERIFIED_TENDER_SOLICITATION to VERIFIED_CONTRACT_AWARD if an official Notice of Award and executed contract for the 2026 15-month maintenance tender appear on PhilGEPS or BCDA portals.",
+      "errata_verification_status": "Tier 1 baseline verified from public procurement and agency records (2019-2026); open for documented agency, COA, or peer errata and Wayback Machine timestamp attachment.",
+      "linked_ledger_ids": [
+        "NCC-2019-12",
+        "NCC-2021",
+        "NCC-2023",
+        "NCC-2024",
+        "NCC-2025",
+        "NCC-2025-12",
+        "NCC-2026",
+        "ASEAN-PHL-01"
+      ],
+      "last_verified_date": "2026-12-23",
+      "non_legal_disclaimer": "Academic and open-data record compiled solely from public filings; does not constitute legal advice or allege misconduct. Documented errata from agencies, auditors, and researchers are welcomed."
+    },
+    {
+      "record_id": "ASEAN-PBC-2026-002",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "tier_code": "Tier 1",
+      "observation_window": "2023 and 2025 (within 2019-2026 panel)",
+      "asset_or_instrument": "New Clark City Sports Precinct Portal-Silent Annual Windows (2023 and 2025 Observability Record)",
+      "evidentiary_tier": "Verified public procurement record (2019-2026; contracts, tenders, and silent windows)",
+      "custody_state": "Portal-Silent",
+      "summary": "Isolates the two verified Portal-Silent operating years (2023 and 2025) on public procurement portals for the New Clark City Athletics Stadium and Aquatics Center. Treats portal absence as an explicit observability category rather than missing data and records both conservative (0.40) and strict completed-award (0.60) Documentary Silence Ratio (DSR) bounds.",
+      "statutory_or_portal_sources": [
+        {
+          "authority": "Philippine Government Electronic Procurement System (PhilGEPS)",
+          "portal_or_gazette": "PhilGEPS 2023 and 2025 Sports-Venue Award Queries",
+          "document_scope": "Zero verifiable completed contract awards for New Clark City sports precinct maintenance in calendar years 2023 and 2025.",
+          "official_url": "https://notices.philgeps.gov.ph",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist IDs WB-PHL-03, WB-PHL-06)"
+        },
+        {
+          "authority": "Bases Conversion and Development Authority (BCDA)",
+          "portal_or_gazette": "BCDA Bids and Awards Public Archive (2023 and 2025)",
+          "document_scope": "Corroborating portal check showing no verifiable completed contract awards in 2023 and 2025, distinct from the verified Dec 2021 18-month O&M award (Jan 2022-Jun 2023) and the Feb 2026 re-advertised 15-month maintenance tender (BG2026-236).",
+          "official_url": "https://bcda.gov.ph",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist IDs WB-PHL-03, WB-PHL-06)"
+        }
+      ],
+      "timeline_events": [
+        {
+          "period": "2023",
+          "classification": "NO_VERIFIABLE_COMPLETED_AWARD / Portal-Silent",
+          "note": "Audited public portals show no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles."
+        },
+        {
+          "period": "2025",
+          "classification": "NO_VERIFIABLE_COMPLETED_AWARD / Portal-Silent",
+          "note": "Audited public portals show no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles."
+        },
+        {
+          "period": "2026 (Sensitivity Comparison)",
+          "classification": "VERIFIED_TENDER_SOLICITATION / Interim-Unclosed",
+          "note": "Public records show a 15-month maintenance tender in 2026 rather than a completed contract award; excluded from conservative Portal-Silent count (2/5 = 0.40) and included in strict completed-award DSR (3/5 = 0.60)."
+        }
+      ],
+      "observed_boundary_gap": "In standard procurement databases, an empty award ledger during an active operating year is indistinguishable from uncollected data. In 2023 and 2025, public portals for the New Clark City sports precinct show no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles. Separating completed awards (2021, 2024), open solicitations (a 15-month maintenance tender in 2026), uncoded transition or rollover years (2020, 2022), and Portal-Silent windows (2023, 2025) makes disclosure gaps reproducible without inferring motive or fabricating outlays.",
+      "oc4ids_mapped_objects": {
+        "core_oc4ids_alignment": "Complements core OC4IDS 0.9 contractingProcesses, where an empty array alone cannot distinguish uncollected data, failed bidding, open solicitations, and verified portal absence.",
+        "additive_objects": [
+          "documentarySilenceWindows (windowState: portalSilent for 2023 and 2025; verifiableContractAwardIds: []; procurementInstrumentType: none; archiveSnapshots linked to portal query captures)",
+          "postCompletionCustody (links portal silence windows directly to ongoing Interim-Unclosed stewardship on BCDA-held land)"
+        ]
+      },
+      "dsr_metrics": {
+        "applicability": "computed",
+        "n_verified": 5,
+        "dsr_conservative": 0.4,
+        "dsr_strict": 0.6,
+        "unclosed_custody_ratio": 1.0,
+        "note": "DSR_conservative = 2 / 5 = 0.40 (2023, 2025 Portal-Silent); DSR_strict = 3 / 5 = 0.60 (2023, 2025, plus 2026 open maintenance tender without completed award). Unobserved 2020 and continuous-contract rollover 2022 remain uncoded."
+      },
+      "falsification_or_update_trigger": "Reclassify either 2023 or 2025 from Portal-Silent to Interim-Unclosed (and lower DSR_conservative accordingly) if a primary PhilGEPS Notice of Award, BCDA executed maintenance contract, or COA-verified multi-year contract extension covering that full calendar year is published with verifiable identifiers.",
+      "errata_verification_status": "Tier 1 observability record verified from public portal queries (2023 and 2025); open for documented agency or peer errata submitting overlooked completed award notices.",
+      "linked_ledger_ids": [
+        "NCC-2023",
+        "NCC-2025",
+        "NCC-2026"
+      ],
+      "last_verified_date": "2026-12-23",
+      "non_legal_disclaimer": "Academic and open-data record compiled solely from public filings; does not constitute legal advice or allege misconduct. Portal-Silent records observable absence of verifiable completed awards without inferring intent."
+    },
+    {
+      "record_id": "ASEAN-PBC-2026-003",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "tier_code": "Tier 1",
+      "observation_window": "2023-12-05 / 2024-04-06 onward",
+      "asset_or_instrument": "Republic Act No. 11966 (PPP Code of the Philippines) and Implementing Rules and Regulations (Private-PPP Perimeter vs. Public-to-Public Boundary)",
+      "evidentiary_tier": "Verified public procurement record (2019-2026; contracts, tenders, and silent windows)",
+      "custody_state": "Statutory-Baseline",
+      "summary": "Documents the statutory boundary of Republic Act No. 11966 (signed December 5, 2023; Implementing Rules and Regulations effective April 6, 2024). While RA 11966 modernizes fiscal oversight for private public-private partnership (PPP) concessions, its safeguards remain bounded to the private-PPP perimeter and exclude public-to-public (P2P) facility handovers.",
+      "statutory_or_portal_sources": [
+        {
+          "authority": "Republic of the Philippines (Official Gazette)",
+          "portal_or_gazette": "Official Gazette Statutory Publication",
+          "document_scope": "Republic Act No. 11966 (Public-Private Partnership Code of the Philippines), signed December 5, 2023.",
+          "official_url": "https://www.officialgazette.gov.ph",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist ID WB-PHL-04)"
+        },
+        {
+          "authority": "Public-Private Partnership (PPP) Center of the Philippines",
+          "portal_or_gazette": "PPP Center Statutory and IRR Library",
+          "document_scope": "Implementing Rules and Regulations (IRR) of RA 11966, effective April 6, 2024, detailing the PPP Risk Management Fund, Technical Working Group on Contingent Liabilities (TWG-CL), and defects and handback performance security.",
+          "official_url": "https://ppp.gov.ph",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist ID WB-PHL-04)"
+        }
+      ],
+      "timeline_events": [
+        {
+          "period": "2023-12-05",
+          "classification": "STATUTORY_ENACTMENT / Statutory-Baseline",
+          "note": "Republic Act No. 11966 signed into law, codifying national and local private PPP contracting rules, the PPP Risk Management Fund, TWG-CL, and defects and handback performance security."
+        },
+        {
+          "period": "2024-04-06",
+          "classification": "IRR_EFFECTIVE / Statutory-Baseline",
+          "note": "Implementing Rules and Regulations (IRR) of RA 11966 took effect; statutory perimeter remains bounded to private PPP contracts and does not govern public-to-public venue transfers such as BCDA to PSC."
+        }
+      ],
+      "observed_boundary_gap": "Modern PPP statutes build fiscal buffers around a public-private boundary backed by private equity cushions, concessionaire performance bonds, or billable user fees. RA 11966 and its April 6, 2024 IRR put in place a PPP Risk Management Fund, a Technical Working Group on Contingent Liabilities (TWG-CL), and defects performance security strictly for private PPP transactions. Non-commercial civic and sports assets handed from one public authority to another (coded OUTSIDE_RA11966_P2P) fall outside that statutory perimeter and therefore lack binding handback security, statutory sign-off clocks, or contingent-liability escrow triggers.",
+      "oc4ids_mapped_objects": {
+        "core_oc4ids_alignment": "Contextualizes OC4IDS 0.9 contractingProcesses and project legal frameworks by distinguishing private PPP concession perimeters from public-to-public asset custody.",
+        "additive_objects": [
+          "postCompletionCustody (statutoryClock.clockState: uncodified for P2P assets outside RA 11966)",
+          "structuralOMVariance (escrowTriggerStatus: absent outside private PPP defects and handback security clauses)"
+        ]
+      },
+      "dsr_metrics": {
+        "applicability": "notApplicableStatutoryInstrument",
+        "n_verified": null,
+        "dsr_conservative": null,
+        "dsr_strict": null,
+        "unclosed_custody_ratio": null,
+        "note": "Statutory perimeter reference card; does not enter project-level annual DSR denominators."
+      },
+      "falsification_or_update_trigger": "Update this statutory baseline if the Philippine Congress enacts a binding public-to-public asset handover statute, amends RA 11966 IRR to bring inter-agency P2P infrastructure transfers under TWG-CL and handback security coverage, or issues a Department of Budget and Management (DBM) and COA joint circular mandating statutory P2P handover clocks and O&M escrows.",
+      "errata_verification_status": "Statutory enactment (Dec 5, 2023) and IRR effective date (Apr 6, 2024) verified from official gazette and PPP Center releases; open for legal citation updates or subsequent IRR amendments.",
+      "linked_ledger_ids": [
+        "NCC-2023",
+        "NCC-2024",
+        "ASEAN-PHL-01"
+      ],
+      "last_verified_date": "2026-12-23",
+      "non_legal_disclaimer": "Academic and open-data statutory reference compiled from public legislation; does not constitute legal advice or a formal statutory interpretation."
+    },
+    {
+      "record_id": "ASEAN-PBC-2026-004",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "tier_code": "Tier 1",
+      "observation_window": "2026-12",
+      "asset_or_instrument": "Co-Located Pax Silica Industrial Hub at New Clark City (1,620-Hectare Semiconductor and Advanced-Manufacturing Hub)",
+      "evidentiary_tier": "Verified public procurement record (2019-2026; contracts, tenders, and silent windows)",
+      "custody_state": "Declared-Unbound",
+      "summary": "Documents the co-located Pax Silica industrial hub along the New Clark City corridor, framed publicly as a 1,620-hectare semiconductor and advanced-manufacturing hub. In December 2026, incoming BCDA leadership issued an official public confirmation of no binding agreement and no letter of intent, placing the parcel in the Declared-Unbound state outside the annual DSR denominator.",
+      "statutory_or_portal_sources": [
+        {
+          "authority": "Bases Conversion and Development Authority (BCDA)",
+          "portal_or_gazette": "BCDA Leadership Public Record (December 2026)",
+          "document_scope": "December 2026 official public confirmation by incoming BCDA leadership stating no binding agreement and no letter of intent existed for the 1,620-hectare semiconductor and advanced-manufacturing hub.",
+          "official_url": "https://bcda.gov.ph",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist ID WB-PHL-09)"
+        }
+      ],
+      "timeline_events": [
+        {
+          "period": "2026-12",
+          "classification": "VERIFIED_OFFICIAL_NONBINDING_CONFIRMATION / Declared-Unbound",
+          "note": "Along the New Clark City corridor, Pax Silica was announced as a 1,620-hectare semiconductor and advanced-manufacturing hub; in December 2026, incoming BCDA leadership issued a public confirmation of no binding agreement and no letter of intent."
+        }
+      ],
+      "observed_boundary_gap": "New flagship master-plan announcements frequently layer onto the same landholding authority while legacy post-completion obligations remain unclosed on adjacent parcels. Coding Pax Silica explicitly as Declared-Unbound separates announced spatial visions with no binding legal or budget instruments from built public facilities undergoing Portal-Silent maintenance windows, preventing false inflation of the annual DSR denominator while preserving co-located corridor traceability.",
+      "oc4ids_mapped_objects": {
+        "core_oc4ids_alignment": "Links to ASEAN-PBC-2026-001 inside an OC4IDS 0.9 package via native relatedProjects without conflating uncontracted corridor parcels with completed venues.",
+        "additive_objects": [
+          "postCompletionCustody (custodyStatus: declaredUnbound; bindingCommitmentState: bindingAgreementStatus = none, letterOfIntentStatus = none, siteAreaHectares = 1620, declaredSector = semiconductor and advanced-manufacturing hub)",
+          "documentarySilenceWindows (dsrApplicability: notApplicableDeclaredUnbound; documentarySilenceRate: null)",
+          "structuralOMVariance (assessmentStatus: notApplicable; escrowTriggerStatus: notApplicable; budgetCeilingStatus: notApplicable)"
+        ]
+      },
+      "dsr_metrics": {
+        "applicability": "notApplicableDeclaredUnbound",
+        "n_verified": null,
+        "dsr_conservative": null,
+        "dsr_strict": null,
+        "unclosed_custody_ratio": null,
+        "note": "Excluded from annual DSR denominators because the parcel has no built operational facility and no binding counterparty commitment."
+      },
+      "falsification_or_update_trigger": "Reclassify out of Declared-Unbound if BCDA or a sovereign counterparty publishes a signed Letter of Intent, binding joint-venture or lease agreement, land-development procurement award, or appropriated capital budget line item covering the 1,620-hectare parcel.",
+      "errata_verification_status": "Tier 1 non-binding status verified from December 2026 BCDA public record; open for documented updates whenever any signed legal or procurement instrument is published.",
+      "linked_ledger_ids": [
+        "NCC-2026-12",
+        "ASEAN-PHL-01"
+      ],
+      "last_verified_date": "2026-12-23",
+      "non_legal_disclaimer": "Academic and open-data record compiled solely from public disclosures; does not constitute legal or investment advice and does not imply impropriety regarding corridor planning discussions."
+    },
+    {
+      "record_id": "ASEAN-PBC-2026-005",
+      "jurisdiction": "Singapore",
+      "iso3": "SGP",
+      "tier_code": "Tier 2",
+      "observation_window": "2022-12 takeover; 2021 statute; 2027 Chairmanship; 2029 SEA Games",
+      "asset_or_instrument": "Singapore Sports Hub Early DBFO PPP Exit, SportSG Resumption, and SINGA 2021 Section 11(4) Capital-Borrowing Boundary",
+      "evidentiary_tier": "Documented statutory milestone only (tender-level coding in Fall 2027)",
+      "custody_state": "Audited-Closed",
+      "summary": "Documents Singapore's high-fiscal-capacity public re-internalization benchmark: the December 2022 early termination of the 25-year Singapore Sports Hub DBFO PPP and direct operational resumption by Sport Singapore (SportSG) ahead of the 2029 35th SEA Games, paired with Singapore's 2027 ASEAN 60th-Anniversary Chairmanship (Deeper Integration, Wider Partnerships) and SINGA 2021 Section 11(4) excluding repair and maintenance from long-term capital borrowing.",
+      "statutory_or_portal_sources": [
+        {
+          "authority": "Sport Singapore (SportSG)",
+          "portal_or_gazette": "SportSG Official Media Releases",
+          "document_scope": "December 2022 completion of early termination of the 25-year Singapore Sports Hub DBFO PPP and statutory resumption of direct public operation ahead of the 2029 35th SEA Games.",
+          "official_url": "https://www.sportsingapore.gov.sg",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist ID WB-SGP-01)"
+        },
+        {
+          "authority": "Republic of Singapore (Attorney-General's Chambers)",
+          "portal_or_gazette": "Singapore Statutes Online",
+          "document_scope": "Significant Infrastructure Government Loan Act 2021 (SINGA, Act 15 of 2021), Section 11(4): restricts long-term borrowing to capital assets with a minimum 50-year useful life and explicitly excludes repair and maintenance from capital borrowing.",
+          "official_url": "https://sso.agc.gov.sg/Acts-Supp/15-2021/Published/20210802?DocDate=20210802",
+          "wayback_status": "Pending pre-release Wayback Machine capture"
+        },
+        {
+          "authority": "Singapore ASEAN 2027 Chairmanship",
+          "portal_or_gazette": "Official ASEAN 2027 Portal",
+          "document_scope": "2027 ASEAN 60th-Anniversary Chairmanship under the theme Deeper Integration, Wider Partnerships.",
+          "official_url": "https://www.asean2027.gov.sg",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist ID WB-SGP-02)"
+        }
+      ],
+      "timeline_events": [
+        {
+          "period": "2021-08",
+          "classification": "STATUTORY_BOUNDARY / Statutory-Baseline",
+          "note": "Significant Infrastructure Government Loan Act 2021 (SINGA, Act 15 of 2021) published; Section 11(4) explicitly bars long-term capital borrowing from financing repair or maintenance, keeping recurring O&M on term-balanced operating budgets."
+        },
+        {
+          "period": "2022-12",
+          "classification": "STATUTORY_MILESTONE / Audited-Closed (Tier 2 benchmark)",
+          "note": "Early termination of the 25-year Singapore Sports Hub DBFO PPP completed, returning operational custody directly to statutory board SportSG on balance sheet."
+        },
+        {
+          "period": "2027",
+          "classification": "REGIONAL_MILESTONE / Tier 2 Watch",
+          "note": "Singapore assumes the 2027 ASEAN 60th-Anniversary Chairmanship under the official theme Deeper Integration, Wider Partnerships; tender-level GeBIZ and Auditor-General's Office (AGO) coding scheduled in Fall 2027."
+        },
+        {
+          "period": "2029",
+          "classification": "PROSPECTIVE_BENCHMARK / Tier 2 Watch",
+          "note": "Singapore hosts the 2029 35th SEA Games, 14 years after its 2015 Games, testing transparent post-re-internalization stewardship at the SportSG-operated Sports Hub."
+        }
+      ],
+      "observed_boundary_gap": "Even inside Southeast Asia's highest-fiscal-capacity public administration, a 25-year DBFO PPP exited early into public stewardship in December 2022. Under SINGA 2021 Section 11(4), Singapore strictly excludes repair and maintenance from long-term capital debt (which applies only to assets with at least a 50-year useful life), forcing recurring O&M onto term-balanced operating appropriations overseen via GeBIZ and AGO audits. This card provides the comparative Audited-Closed statutory milestone benchmark; tender-level GeBIZ procurement coding remains strictly deferred to Fall 2027 with null DSR and zero unverified monetary amounts.",
+      "oc4ids_mapped_objects": {
+        "core_oc4ids_alignment": "Retains core OC4IDS 0.9 projectStatus (maintenance) and contractingProcesses slots for Fall 2027 GeBIZ linkage.",
+        "additive_objects": [
+          "postCompletionCustody (custodyStatus: reassigned; evidenceTier: documentedStatutoryMilestoneOnly; currentCustodian: SportSG)",
+          "documentarySilenceWindows (dsrApplicability: pendingTenderCodingFall2027; documentarySilenceRate: null)",
+          "structuralOMVariance (assessmentStatus: pendingTenderCodingFall2027; statutory borrowing boundary annotated against SINGA 2021 Section 11(4))"
+        ]
+      },
+      "dsr_metrics": {
+        "applicability": "pendingTenderCodingFall2027",
+        "n_verified": null,
+        "dsr_conservative": null,
+        "dsr_strict": null,
+        "unclosed_custody_ratio": null,
+        "note": "Tier 2 statutory milestone only; GeBIZ tender-level coding and AGO audit verification are scheduled for Fall 2027."
+      },
+      "falsification_or_update_trigger": "Upgrade from Tier 2 to Tier 1 once Fall 2027 coding compiles annual GeBIZ maintenance contract records and AGO audit findings across 2023-2027; reclassify Audited-Closed if post-takeover GeBIZ records show recurring Portal-Silent annual windows or unappropriated structural maintenance gaps.",
+      "errata_verification_status": "Tier 2 statutory milestone verified from SportSG and Singapore Statutes Online records; tender-level GeBIZ coding pending Fall 2027. Welcomes agency, AGO, or academic errata.",
+      "linked_ledger_ids": [
+        "ASEAN-SGP-01"
+      ],
+      "last_verified_date": "2026-12-23",
+      "non_legal_disclaimer": "Academic and open-data statutory milestone record compiled solely from public official releases; does not constitute legal advice or allege fiscal irregularity."
+    },
+    {
+      "record_id": "ASEAN-PBC-2026-006",
+      "jurisdiction": "Indonesia",
+      "iso3": "IDN",
+      "tier_code": "Tier 2",
+      "observation_window": "2023 statutory instrument onward",
+      "asset_or_instrument": "Jakarta-Bandung High-Speed Rail Sovereign Guarantee Routing under Ministry of Finance Regulation PMK No. 89/2023 via PT KAI",
+      "evidentiary_tier": "Documented statutory milestone only (tender-level coding in Fall 2027)",
+      "custody_state": "Statutory-Baseline",
+      "summary": "Documents the regulatory shift of the Jakarta-Bandung High-Speed Rail from an initial non-state-budget business-to-business (B2B) arrangement to a formal sovereign guarantee execution framework under Ministry of Finance Regulation PMK No. 89/2023, routed through state railway operator PT KAI.",
+      "statutory_or_portal_sources": [
+        {
+          "authority": "Ministry of Finance of the Republic of Indonesia",
+          "portal_or_gazette": "JDIH Kemenkeu Official Regulatory Database",
+          "document_scope": "Ministry of Finance Regulation PMK No. 89/2023 governing the sovereign guarantee execution framework for the Jakarta-Bandung High-Speed Rail channeled through state railway operator PT KAI.",
+          "official_url": "https://jdih.kemenkeu.go.id",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist ID WB-IDN-01)"
+        }
+      ],
+      "timeline_events": [
+        {
+          "period": "2023",
+          "classification": "STATUTORY_MILESTONE / Statutory-Baseline (Tier 2)",
+          "note": "Ministry of Finance Regulation PMK No. 89/2023 formalized sovereign guarantee coverage channeled through state railway operator PT KAI, marking fiscal re-internalization across a quasi-sovereign corporate perimeter."
+        }
+      ],
+      "observed_boundary_gap": "Initial delivery relied on a non-state-budget business-to-business structure designed to keep capital risk off the central budget. Channeling sovereign guarantee coverage through state-owned railway operator PT KAI under PMK No. 89/2023 illustrates quasi-sovereign balance-sheet permeability when off-budget public corporate vehicles absorb post-completion financing and operating risk. Tender-level procurement coding via LPSE/INAPROC and Supreme Audit Board (BPK) report verification are scheduled for Fall 2027; DSR remains null and zero unverified monetary amounts are recorded.",
+      "oc4ids_mapped_objects": {
+        "core_oc4ids_alignment": "Pairs with OC4IDS 0.9 parties and budget structures to flag SOE-intermediated sovereign guarantee routing without altering core schema definitions.",
+        "additive_objects": [
+          "postCompletionCustody (evidenceTier: documentedStatutoryMilestoneOnly; tracks SOE custody intermediation via PT KAI)",
+          "documentarySilenceWindows (dsrApplicability: pendingTenderCodingFall2027; documentarySilenceRate: null)",
+          "structuralOMVariance (assessmentStatus: pendingTenderCodingFall2027; tests off-budget SOE perimeter coverage)"
+        ]
+      },
+      "dsr_metrics": {
+        "applicability": "pendingTenderCodingFall2027",
+        "n_verified": null,
+        "dsr_conservative": null,
+        "dsr_strict": null,
+        "unclosed_custody_ratio": null,
+        "note": "Tier 2 statutory milestone only; LPSE/INAPROC tender-level coding and BPK audit verification are scheduled for Fall 2027."
+      },
+      "falsification_or_update_trigger": "Upgrade from Tier 2 to Tier 1 upon completion of Fall 2027 LPSE/INAPROC maintenance tender coding and BPK audit review; update custody state if regulatory amendments revoke, replace, or settle PMK No. 89/2023 guarantee obligations under a consolidated audited operating charter.",
+      "errata_verification_status": "Tier 2 statutory milestone verified from Ministry of Finance regulatory publication (PMK No. 89/2023); tender-level coding pending Fall 2027. Welcomes documented regulatory or audit errata.",
+      "linked_ledger_ids": [
+        "ASEAN-IDN-01"
+      ],
+      "last_verified_date": "2026-12-23",
+      "non_legal_disclaimer": "Academic and open-data statutory milestone record compiled solely from public regulatory publications; does not constitute legal, credit, or sovereign-risk advice."
+    },
+    {
+      "record_id": "ASEAN-PBC-2026-007",
+      "jurisdiction": "Vietnam",
+      "iso3": "VNM",
+      "tier_code": "Tier 2",
+      "observation_window": "Multi-year post-completion handover milestones (through 2026)",
+      "asset_or_instrument": "Hanoi and Ho Chi Minh City Urban Rail Systems (Handover Delays, Municipal Operating Subsidies, and TOD Pilots)",
+      "evidentiary_tier": "Documented statutory milestone only (tender-level coding in Fall 2027)",
+      "custody_state": "Statutory-Baseline",
+      "summary": "Documents multi-year inter-agency handover and commissioning delays across the Hanoi and Ho Chi Minh City metro networks, where delayed asset transfers have strained municipal operating bodies and deepened reliance on local budget subsidies and transit-oriented development (TOD) pilots.",
+      "statutory_or_portal_sources": [
+        {
+          "authority": "Hanoi People's Committee; Ho Chi Minh City People's Committee; Ministry of Transport",
+          "portal_or_gazette": "Municipal Government Portals and Ministry of Transport Public Notices",
+          "document_scope": "Publicly documented commissioning and inter-agency handover milestones, municipal operating subsidy resolutions, and transit-oriented development (TOD) pilot frameworks for Hanoi and Ho Chi Minh City urban rail lines.",
+          "official_url": "https://muasamcong.mpi.gov.vn",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist ID WB-VNM-01)"
+        }
+      ],
+      "timeline_events": [
+        {
+          "period": "2021-2026",
+          "classification": "INSTITUTIONAL_MILESTONE / Statutory-Baseline (Tier 2)",
+          "note": "Multi-year commissioning and handover delays across Hanoi and Ho Chi Minh City metro corridors placed recurring operating strain on municipal operators, paired with local subsidy frameworks and TOD pilots."
+        }
+      ],
+      "observed_boundary_gap": "When central-to-municipal commissioning and technical sign-off extend across multiple budget cycles, subnational operating bodies face recurring upkeep and readiness obligations before permanent custody and revenue frameworks stabilize. Municipal operating subsidies and TOD pilots reflect ongoing subnational fiscal absorption under delayed inter-agency handover. Tender-level coding via the Vietnam National E-Procurement System and State Audit Office of Vietnam (SAV) releases is scheduled for Fall 2027; DSR remains null and zero unverified monetary figures are recorded.",
+      "oc4ids_mapped_objects": {
+        "core_oc4ids_alignment": "Maps alongside OC4IDS 0.9 completion and projectStatus fields to trace the gap between physical completion milestones and municipal operational custody closure.",
+        "additive_objects": [
+          "postCompletionCustody (evidenceTier: documentedStatutoryMilestoneOnly; tracks subnational handover delay and municipal custody transfer)",
+          "documentarySilenceWindows (dsrApplicability: pendingTenderCodingFall2027; documentarySilenceRate: null)",
+          "structuralOMVariance (assessmentStatus: pendingTenderCodingFall2027; flags municipal subsidy dependence and TOD revenue pilots)"
+        ]
+      },
+      "dsr_metrics": {
+        "applicability": "pendingTenderCodingFall2027",
+        "n_verified": null,
+        "dsr_conservative": null,
+        "dsr_strict": null,
+        "unclosed_custody_ratio": null,
+        "note": "Tier 2 statutory milestone only; Vietnam National E-Procurement System tender-level coding and SAV audit verification are scheduled for Fall 2027."
+      },
+      "falsification_or_update_trigger": "Upgrade from Tier 2 to Tier 1 upon completion of Fall 2027 procurement-portal and SAV audit coding across municipal metro lines; reclassify custody state if executed inter-agency handover deeds and audited multi-year municipal O&M budgets close custody across active corridors.",
+      "errata_verification_status": "Tier 2 institutional milestone verified from public municipal and transport notices; tender-level coding pending Fall 2027. Welcomes documented public-record errata.",
+      "linked_ledger_ids": [
+        "ASEAN-VNM-01"
+      ],
+      "last_verified_date": "2026-12-23",
+      "non_legal_disclaimer": "Academic and open-data institutional milestone record compiled solely from public notices; does not constitute legal advice or allege administrative misconduct."
+    },
+    {
+      "record_id": "ASEAN-PBC-2026-008",
+      "jurisdiction": "ASEAN Cross-Border",
+      "iso3": "ASEAN",
+      "tier_code": "Tier 2",
+      "observation_window": "2026-2027 ASEAN Chairmanship handover and scheduled transitions",
+      "asset_or_instrument": "ASEAN Cross-Border Watchlist Baseline: 2026-2027 Chairmanship Handover (SIAP 2026-2030, Oct 2026 SG-World Bank AMP, and Johor Bahru-Singapore RTS Link)",
+      "evidentiary_tier": "Documented statutory milestone only (tender-level coding in Fall 2027)",
+      "custody_state": "Statutory-Baseline",
+      "summary": "Tracks regional cross-border infrastructure governance across the 2026-2027 ASEAN Chairmanship handover from the Philippines (SIAP 2026-2030) to Singapore's 60th-Anniversary Chairmanship (Deeper Integration, Wider Partnerships). Monitors the 5-to-15-year post-completion institutional blind spot between Infrastructure Asia and SIAC across two active cross-border watch items: the October 2026 Singapore-World Bank ASEAN Power Grid Mobilisation Partnership (AMP) and the scheduled passenger transition of the Johor Bahru-Singapore RTS Link.",
+      "statutory_or_portal_sources": [
+        {
+          "authority": "Ministry of Finance and Ministry of Trade and Industry of Singapore; World Bank Group",
+          "portal_or_gazette": "Official Joint Press Release (October 2026)",
+          "document_scope": "Launch of the ASEAN Power Grid Mobilisation Partnership (AMP) in October 2026 by Singapore and the World Bank Group to mobilize cross-border grid financing.",
+          "official_url": "https://www.mof.gov.sg/news-resources/press-releases/singapore-and-the-world-bank-group-launch-asean-power-grid-mobilisation-partnership",
+          "wayback_status": "Pending pre-release Wayback Machine capture"
+        },
+        {
+          "authority": "ASEAN Secretariat; Singapore ASEAN 2027 Chairmanship; Infrastructure Asia; SIAC",
+          "portal_or_gazette": "ASEAN Official Publications, Infrastructure Asia Mandate, and SIAC Rules",
+          "document_scope": "Philippines 2026 operationalization of ASEAN Sustainable Infrastructure Action Plan (SIAP 2026-2030), Singapore 2027 60th-Anniversary Chairmanship (Deeper Integration, Wider Partnerships), upstream bankability structuring (Infrastructure Asia, jointly formed by Enterprise Singapore and MAS), and downstream commercial arbitration (SIAC).",
+          "official_url": "https://www.asean2027.gov.sg",
+          "wayback_status": "Pending pre-release Wayback Machine capture (checklist ID WB-SGP-02)"
+        },
+        {
+          "authority": "Bilateral Cross-Border Transit Authorities (Singapore and Malaysia)",
+          "portal_or_gazette": "Official Public Transit Milestone Notices",
+          "document_scope": "Scheduled post-build passenger operational transition of the Johor Bahru-Singapore Rapid Transit System (RTS) Link.",
+          "official_url": "https://www.lta.gov.sg",
+          "wayback_status": "Pending pre-release Wayback Machine capture"
+        }
+      ],
+      "timeline_events": [
+        {
+          "period": "2026",
+          "classification": "REGIONAL_POLICY_MILESTONE / Statutory-Baseline",
+          "note": "Philippines 2026 ASEAN Chairmanship operationalized the ASEAN Sustainable Infrastructure Action Plan (SIAP 2026-2030)."
+        },
+        {
+          "period": "2026-10",
+          "classification": "CROSS_BORDER_FACILITY_LAUNCH / Statutory-Baseline",
+          "note": "Singapore and the World Bank Group launched the ASEAN Power Grid Mobilisation Partnership (AMP) in October 2026."
+        },
+        {
+          "period": "2027",
+          "classification": "REGIONAL_HANDOVER_WATCH / Statutory-Baseline",
+          "note": "Singapore assumes the 2027 ASEAN 60th-Anniversary Chairmanship (Deeper Integration, Wider Partnerships); scheduled passenger operational transition of the Johor Bahru-Singapore RTS Link enters post-build monitoring."
+        }
+      ],
+      "observed_boundary_gap": "Regional infrastructure institutions concentrate at both outer ends of the project lifecycle. Upstream, Infrastructure Asia (jointly formed by Enterprise Singapore and the Monetary Authority of Singapore) supports project bankability. Downstream, the Singapore International Arbitration Centre (SIAC) resolves commercial default disputes. Between deal structuring and commercial arbitration lies a 5-to-15-year post-completion monitoring gap for public custody, maintenance continuity, and cross-border operational deficit allocation across initiatives such as AMP and the Johor Bahru-Singapore RTS Link. Voluntary OC4IDS post-completion reporting provides neutral interoperability plumbing without requiring sovereign fiscal guarantees across borders.",
+      "oc4ids_mapped_objects": {
+        "core_oc4ids_alignment": "Uses OC4IDS 0.9 project packages and relatedProjects to represent cross-border corridors alongside national maintenance procurements.",
+        "additive_objects": [
+          "postCompletionCustody (encodes bilateral or multilateral operational custody handoffs without altering domestic ownership)",
+          "documentarySilenceWindows (dsrApplicability: pendingTenderCodingFall2027; documentarySilenceRate: null)",
+          "structuralOMVariance (tracks audited cross-border lifecycle O&M variance once operational periods begin)"
+        ]
+      },
+      "dsr_metrics": {
+        "applicability": "pendingTenderCodingFall2027",
+        "n_verified": null,
+        "dsr_conservative": null,
+        "dsr_strict": null,
+        "unclosed_custody_ratio": null,
+        "note": "Cross-border watchlist baseline; post-completion annual DSR tracking activates only after operational handover periods open."
+      },
+      "falsification_or_update_trigger": "Update this watchlist baseline as SIAP 2026-2030 implementation reports, AMP cross-border financing covenants, or Johor Bahru-Singapore RTS Link post-commissioning operational custody and maintenance disclosures publish verifiable public records.",
+      "errata_verification_status": "Tier 2 regional watchlist baseline verified from official ASEAN, Singapore MOF/MTI, and World Bank public announcements; open for documented institutional or peer errata.",
+      "linked_ledger_ids": [
+        "ASEAN-SGP-01",
+        "WB-SGP-02"
+      ],
+      "last_verified_date": "2026-12-23",
+      "non_legal_disclaimer": "Academic and open-data regional monitoring baseline compiled solely from public official releases; does not constitute legal or policy advice and implies no sovereign fiscal commitment."
+    }
+  ]
+}</script>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var dataEl = document.getElementById("register-data");
+      var registerData = JSON.parse(dataEl.textContent);
+      var cards = registerData.cards || [];
+
+      var state = {
+        query: "",
+        jurisdiction: "ALL",
+        custodyState: "ALL",
+        tierCode: "ALL",
+        expandedIds: {}
+      };
+
+      var cardsContainer = document.getElementById("cards-container");
+      var resultsCount = document.getElementById("results-count");
+      var searchInput = document.getElementById("search-input");
+      var toastEl = document.getElementById("toast");
+      var toastTimer = null;
+
+      function escapeHtml(str) {
+        return String(str === null || str === undefined ? "" : str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function showToast(message) {
+        toastEl.textContent = message;
+        toastEl.classList.add("visible");
+        if (toastTimer) {
+          clearTimeout(toastTimer);
+        }
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove("visible");
+        }, 2600);
+      }
+
+      function copyText(text, successMessage) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            showToast(successMessage);
+          }, function () {
+            fallbackCopy(text, successMessage);
+          });
+        } else {
+          fallbackCopy(text, successMessage);
+        }
+      }
+
+      function fallbackCopy(text, successMessage) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          showToast(successMessage);
+        } catch (err) {
+          showToast("Copy unavailable in this browser context.");
+        }
+        document.body.removeChild(ta);
+      }
+
+      function buildBibtex(card) {
+        var key = card.record_id.toLowerCase().replace(/-/g, "_");
+        return [
+          "@misc{" + key + ",",
+          "  author       = {Jevoson, Amen},",
+          "  title        = {" + card.record_id + ": " + card.asset_or_instrument + "},",
+          "  howpublished = {ASEAN Post-Build Custody \\& Silence Register},",
+          "  year         = {2026},",
+          "  note         = {ORCID: 0009-0004-3188-8230; Jurisdiction: " + card.jurisdiction + "; Custody State: " + card.custody_state + "; Last verified: " + card.last_verified_date + "; License: CC-BY-4.0}",
+          "}"
+        ].join("\n");
+      }
+
+      function buildApa(card) {
+        return "Jevoson, A. (2026). " + card.record_id + ": " + card.asset_or_instrument + " [Record card]. ASEAN Post-Build Custody & Silence Register. ORCID: 0009-0004-3188-8230. Last verified " + card.last_verified_date + ".";
+      }
+
+      function formatMetric(value) {
+        if (value === null || value === undefined) {
+          return "null";
+        }
+        if (typeof value === "number" && !Number.isInteger(value)) {
+          return value.toFixed(2);
+        }
+        return String(value);
+      }
+
+      function matchesFilters(card) {
+        if (state.jurisdiction !== "ALL" && card.jurisdiction !== state.jurisdiction) {
+          return false;
+        }
+        if (state.custodyState !== "ALL" && card.custody_state !== state.custodyState) {
+          return false;
+        }
+        if (state.tierCode !== "ALL" && card.tier_code !== state.tierCode) {
+          return false;
+        }
+        if (state.query) {
+          var haystack = JSON.stringify(card).toLowerCase();
+          if (haystack.indexOf(state.query) === -1) {
+            return false;
+          }
+        }
+        return true;
+      }
+
+      function renderCardDetails(card) {
+        var timelineRows = (card.timeline_events || []).map(function (ev) {
+          return "<tr>" +
+            "<td><code>" + escapeHtml(ev.period) + "</code></td>" +
+            "<td><code>" + escapeHtml(ev.classification) + "</code></td>" +
+            "<td>" + escapeHtml(ev.note) + "</td>" +
+            "</tr>";
+        }).join("");
+
+        var sourceRows = (card.statutory_or_portal_sources || []).map(function (src) {
+          var safeUrl = escapeHtml(src.official_url);
+          return "<tr>" +
+            "<td><strong>" + escapeHtml(src.authority) + "</strong><br><span style=\"color:#4a5765\">" + escapeHtml(src.portal_or_gazette) + "</span></td>" +
+            "<td>" + escapeHtml(src.document_scope) + "</td>" +
+            "<td><a href=\"" + safeUrl + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + safeUrl + "</a><br><span style=\"font-size:12px;color:#4a5765\">" + escapeHtml(src.wayback_status) + "</span></td>" +
+            "</tr>";
+        }).join("");
+
+        var oc4Items = (card.oc4ids_mapped_objects.additive_objects || []).map(function (item) {
+          return "<li><code>" + escapeHtml(item) + "</code></li>";
+        }).join("");
+
+        var dsr = card.dsr_metrics || {};
+        var linkedIds = (card.linked_ledger_ids || []).map(function (id) {
+          return "<code>" + escapeHtml(id) + "</code>";
+        }).join(", ");
+
+        return "<div class=\"meta-grid\">" +
+          "<div class=\"meta-box\"><div class=\"meta-box-label\">Evidentiary Tier</div><div class=\"meta-box-val\">" + escapeHtml(card.evidentiary_tier) + "</div></div>" +
+          "<div class=\"meta-box\"><div class=\"meta-box-label\">Observation Window</div><div class=\"meta-box-val\">" + escapeHtml(card.observation_window) + "</div></div>" +
+          "<div class=\"meta-box\"><div class=\"meta-box-label\">Linked Ledger IDs</div><div class=\"meta-box-val\">" + linkedIds + "</div></div>" +
+          "<div class=\"meta-box\"><div class=\"meta-box-label\">Last Verified Date</div><div class=\"meta-box-val\"><code>" + escapeHtml(card.last_verified_date) + "</code></div></div>" +
+          "</div>" +
+          "<div class=\"detail-section\">" +
+            "<h4>Observed Boundary Gap</h4>" +
+            "<p>" + escapeHtml(card.observed_boundary_gap) + "</p>" +
+          "</div>" +
+          "<div class=\"detail-section\">" +
+            "<h4>Verified Timeline &amp; Window Classification</h4>" +
+            "<div class=\"data-table-wrap\"><table class=\"data-table\">" +
+              "<thead><tr><th>Period</th><th>Classification</th><th>Public Record Note</th></tr></thead>" +
+              "<tbody>" + timelineRows + "</tbody>" +
+            "</table></div>" +
+          "</div>" +
+          "<div class=\"detail-section\">" +
+            "<h4>Documentary Silence Ratio (DSR) Metrics</h4>" +
+            "<div class=\"dsr-strip\">" +
+              "<div class=\"dsr-cell\"><div class=\"dsr-cell-label\">Applicability</div><div class=\"dsr-cell-val\" style=\"font-size:12.5px\">" + escapeHtml(dsr.applicability) + "</div></div>" +
+              "<div class=\"dsr-cell\"><div class=\"dsr-cell-label\">N_verified</div><div class=\"dsr-cell-val\">" + escapeHtml(formatMetric(dsr.n_verified)) + "</div></div>" +
+              "<div class=\"dsr-cell\"><div class=\"dsr-cell-label\">DSR Conservative</div><div class=\"dsr-cell-val\">" + escapeHtml(formatMetric(dsr.dsr_conservative)) + "</div></div>" +
+              "<div class=\"dsr-cell\"><div class=\"dsr-cell-label\">DSR Strict Award</div><div class=\"dsr-cell-val\">" + escapeHtml(formatMetric(dsr.dsr_strict)) + "</div></div>" +
+              "<div class=\"dsr-cell\"><div class=\"dsr-cell-label\">Unclosed Ratio</div><div class=\"dsr-cell-val\">" + escapeHtml(formatMetric(dsr.unclosed_custody_ratio)) + "</div></div>" +
+            "</div>" +
+            "<p style=\"font-size:13px;color:#4a5765\">" + escapeHtml(dsr.note) + "</p>" +
+          "</div>" +
+          "<div class=\"detail-section\">" +
+            "<h4>Statutory &amp; Public Portal Sources</h4>" +
+            "<div class=\"data-table-wrap\"><table class=\"data-table\">" +
+              "<thead><tr><th>Authority &amp; Portal</th><th>Document Scope</th><th>Official URL &amp; Archival Status</th></tr></thead>" +
+              "<tbody>" + sourceRows + "</tbody>" +
+            "</table></div>" +
+          "</div>" +
+          "<div class=\"detail-section\">" +
+            "<h4>OC4IDS 0.9 Extension Mapping</h4>" +
+            "<p><strong>Core OC4IDS Alignment:</strong> " + escapeHtml(card.oc4ids_mapped_objects.core_oc4ids_alignment) + "</p>" +
+            "<ul class=\"clean-list\">" + oc4Items + "</ul>" +
+          "</div>" +
+          "<div class=\"detail-section\">" +
+            "<h4>Falsification &amp; Update Trigger</h4>" +
+            "<p>" + escapeHtml(card.falsification_or_update_trigger) + "</p>" +
+          "</div>" +
+          "<div class=\"detail-section\">" +
+            "<h4>Errata &amp; Verification Status</h4>" +
+            "<p>" + escapeHtml(card.errata_verification_status) + "</p>" +
+          "</div>" +
+          "<div class=\"card-disclaimer\"><strong>Academic &amp; Non-Legal Disclaimer:</strong> " + escapeHtml(card.non_legal_disclaimer) + "</div>";
+      }
+
+      function renderCards() {
+        var visible = cards.filter(matchesFilters);
+        resultsCount.textContent = "Showing " + visible.length + " of " + cards.length + " record cards";
+
+        if (visible.length === 0) {
+          cardsContainer.innerHTML = "<div class=\"empty-state\">No record cards match the active filters. Reset filters or broaden your search query.</div>";
+          return;
+        }
+
+        cardsContainer.innerHTML = visible.map(function (card) {
+          var isExpanded = Boolean(state.expandedIds[card.record_id]);
+          var tierClass = card.tier_code === "Tier 1" ? "tier-badge tier-1" : "tier-badge";
+          var stateClass = "state-badge state-" + card.custody_state;
+          return "<article class=\"record-card\" data-id=\"" + escapeHtml(card.record_id) + "\">" +
+            "<div class=\"card-top\">" +
+              "<div class=\"card-badges\">" +
+                "<span class=\"id-chip\">" + escapeHtml(card.record_id) + "</span>" +
+                "<span class=\"jurisdiction-chip\">" + escapeHtml(card.jurisdiction) + " (" + escapeHtml(card.iso3) + ")</span>" +
+                "<span class=\"" + escapeHtml(stateClass) + "\">" + escapeHtml(card.custody_state) + "</span>" +
+                "<span class=\"" + escapeHtml(tierClass) + "\">" + escapeHtml(card.tier_code) + "</span>" +
+              "</div>" +
+              "<h3 class=\"card-title\">" + escapeHtml(card.asset_or_instrument) + "</h3>" +
+              "<p class=\"card-summary\">" + escapeHtml(card.summary) + "</p>" +
+              "<div class=\"card-action-bar\">" +
+                "<div class=\"card-btn-group\">" +
+                  "<button type=\"button\" class=\"action-btn primary\" data-action=\"toggle\" data-id=\"" + escapeHtml(card.record_id) + "\" aria-expanded=\"" + String(isExpanded) + "\">" + (isExpanded ? "Hide Record Details" : "Inspect Full Record") + "</button>" +
+                  "<button type=\"button\" class=\"action-btn\" data-action=\"bibtex\" data-id=\"" + escapeHtml(card.record_id) + "\">Copy BibTeX</button>" +
+                  "<button type=\"button\" class=\"action-btn\" data-action=\"apa\" data-id=\"" + escapeHtml(card.record_id) + "\">Copy APA</button>" +
+                  "<button type=\"button\" class=\"action-btn\" data-action=\"erratum\" data-id=\"" + escapeHtml(card.record_id) + "\">Submit Erratum</button>" +
+                "</div>" +
+                "<span class=\"card-verified-date\">Verified: " + escapeHtml(card.last_verified_date) + " | Window: " + escapeHtml(card.observation_window) + "</span>" +
+              "</div>" +
+            "</div>" +
+            "<div class=\"card-details\"" + (isExpanded ? "" : " hidden") + ">" +
+              (isExpanded ? renderCardDetails(card) : "") +
+            "</div>" +
+          "</article>";
+        }).join("");
+      }
+
+      function bindFilterGroup(containerId, stateKey) {
+        var group = document.getElementById(containerId);
+        group.addEventListener("click", function (event) {
+          var btn = event.target.closest("button.pill");
+          if (!btn) {
+            return;
+          }
+          var pills = group.querySelectorAll("button.pill");
+          pills.forEach(function (el) { el.classList.remove("active"); });
+          btn.classList.add("active");
+          state[stateKey] = btn.getAttribute("data-value");
+          renderCards();
+        });
+      }
+
+      bindFilterGroup("filter-jurisdiction", "jurisdiction");
+      bindFilterGroup("filter-state", "custodyState");
+      bindFilterGroup("filter-tier", "tierCode");
+
+      searchInput.addEventListener("input", function () {
+        state.query = searchInput.value.trim().toLowerCase();
+        renderCards();
+      });
+
+      document.getElementById("btn-reset").addEventListener("click", function () {
+        state.query = "";
+        state.jurisdiction = "ALL";
+        state.custodyState = "ALL";
+        state.tierCode = "ALL";
+        searchInput.value = "";
+        ["filter-jurisdiction", "filter-state", "filter-tier"].forEach(function (id) {
+          var pills = document.getElementById(id).querySelectorAll("button.pill");
+          pills.forEach(function (el) {
+            el.classList.toggle("active", el.getAttribute("data-value") === "ALL");
+          });
+        });
+        renderCards();
+      });
+
+      document.getElementById("btn-expand-all").addEventListener("click", function () {
+        cards.forEach(function (c) { state.expandedIds[c.record_id] = true; });
+        renderCards();
+      });
+
+      document.getElementById("btn-collapse-all").addEventListener("click", function () {
+        state.expandedIds = {};
+        renderCards();
+      });
+
+      document.getElementById("btn-download-json").addEventListener("click", function () {
+        var blob = new Blob([JSON.stringify(registerData, null, 2)], { type: "application/json;charset=utf-8" });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement("a");
+        a.href = url;
+        a.download = "asean-postbuild-custody-cards-20261223.json";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showToast("Downloaded cards.json");
+      });
+
+      cardsContainer.addEventListener("click", function (event) {
+        var btn = event.target.closest("button[data-action]");
+        if (!btn) {
+          return;
+        }
+        var action = btn.getAttribute("data-action");
+        var id = btn.getAttribute("data-id");
+        var card = cards.find(function (c) { return c.record_id === id; });
+        if (!card) {
+          return;
+        }
+        if (action === "toggle") {
+          state.expandedIds[id] = !state.expandedIds[id];
+          renderCards();
+        } else if (action === "bibtex") {
+          copyText(buildBibtex(card), "Copied BibTeX for " + id);
+        } else if (action === "apa") {
+          copyText(buildApa(card), "Copied APA citation for " + id);
+        } else if (action === "erratum") {
+          errataCardSelect.value = id;
+          updateErrataPreview();
+          document.getElementById("peer-verification").scrollIntoView({ behavior: "smooth" });
+          showToast("Selected " + id + " in Errata Protocol");
+        }
+      });
+
+      /* Errata Payload Generator */
+      var errataCardSelect = document.getElementById("errata-card-id");
+      var errataTypeSelect = document.getElementById("errata-type");
+      var errataRoleInput = document.getElementById("errata-role");
+      var errataUrlInput = document.getElementById("errata-url");
+      var errataNoteInput = document.getElementById("errata-note");
+      var errataPreview = document.getElementById("errata-preview");
+
+      cards.forEach(function (card) {
+        var opt = document.createElement("option");
+        opt.value = card.record_id;
+        opt.textContent = card.record_id + " (" + card.jurisdiction + " | " + card.custody_state + ")";
+        errataCardSelect.appendChild(opt);
+      });
+
+      function updateErrataPreview() {
+        var rid = errataCardSelect.value || "ASEAN-PBC-2026-001";
+        var card = cards.find(function (c) { return c.record_id === rid; }) || cards[0];
+        var role = errataRoleInput.value.trim() || "[Optional: Public Agency / SAI Auditor / Researcher]";
+        var srcUrl = errataUrlInput.value.trim() || "[Insert official portal, gazette, or Wayback Machine URL]";
+        var note = errataNoteInput.value.trim() || "[State the verifiable document identifier, issue date, and requested card update]";
+
+        errataPreview.value = [
+          "### Peer Verification & Erratum Submission: " + rid,
+          "",
+          "- **Target Record ID**: `" + rid + "`",
+          "- **Jurisdiction**: " + card.jurisdiction + " (`" + card.iso3 + "`)",
+          "- **Current Custody State**: `" + card.custody_state + "`",
+          "- **Erratum Category**: " + errataTypeSelect.value,
+          "- **Submitter Role**: " + role,
+          "- **Primary Public Source URL**: " + srcUrl,
+          "- **Submission Date**: 2026-12-23",
+          "",
+          "#### Factual Verification Note",
+          note,
+          "",
+          "#### Relevant Falsification / Update Trigger",
+          card.falsification_or_update_trigger
+        ].join("\n");
+      }
+
+      [errataCardSelect, errataTypeSelect, errataRoleInput, errataUrlInput, errataNoteInput].forEach(function (el) {
+        el.addEventListener("input", updateErrataPreview);
+        el.addEventListener("change", updateErrataPreview);
+      });
+
+      document.getElementById("btn-copy-errata").addEventListener("click", function () {
+        copyText(errataPreview.value, "Copied structured Erratum Markdown");
+      });
+
+      /* Initial render with first card expanded for immediate scannability */
+      if (cards.length > 0) {
+        state.expandedIds[cards[0].record_id] = true;
+      }
+      renderCards();
+      updateErrataPreview();
+    })();
+  </script>
+</body>
+</html>
