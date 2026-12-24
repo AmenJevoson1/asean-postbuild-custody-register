@@ -124,7 +124,7 @@
           "note": "Public procurement filings record a Feb 2026 re-advertised 15-month maintenance tender (Project ID BG2026-236), classified strictly as an open tender solicitation rather than a completed contract award."
         }
       ],
-      "observed_boundary_gap": "When the temporary 30th SEA Games organizing committee dissolved after December 2019, physical asset stewardship stayed on BCDA-held land without a closed public-to-public (P2P) operating transfer or dedicated multi-year recurring operating appropriation. Over 2021-2026, short-term upkeep contracts (2021 18-month contract; 2024 uncoded 2024 interim window pending primary award verification and 15-month contract), an open 15-month maintenance tender in 2026, and a non-binding December 2025 BCDA-PSC JTWG memorandum kept the precinct in an unclosed custody state (Unclosed-Custody Ratio: 5/5 = 1.00 across verified annual windows). No unverified monetary values are recorded.",
+      "observed_boundary_gap": "When the temporary 30th SEA Games organizing committee dissolved after December 2019, physical asset stewardship stayed on BCDA-held land without a closed public-to-public (P2P) operating transfer or dedicated multi-year recurring operating appropriation. Over 2021-2026, short-term upkeep contracts (2021 18-month contract; uncoded 2024 interim window (pending primary completed-award verification), and 15-month contract), an open 15-month maintenance tender in 2026, and a non-binding December 2025 BCDA-PSC JTWG memorandum kept the precinct in an unclosed custody state (Unclosed-Custody Ratio: 5/5 = 1.00 across verified annual windows). No unverified monetary values are recorded.",
       "oc4ids_mapped_objects": {
         "core_oc4ids_alignment": "Maps alongside existing OC4IDS 0.9 completion (completion/endDate: 2019-12), projectStatus (maintenance), parties, and contractingProcesses without modifying core fields.",
         "additive_objects": [
@@ -165,7 +165,7 @@
       "asset_or_instrument": "New Clark City Sports Precinct Portal-Silent Annual Windows (2023 and 2025 Observability Record)",
       "evidentiary_tier": "Verified public procurement record (2019-2026; contracts, tenders, and silent windows)",
       "custody_state": "Portal-Silent",
-      "summary": "Isolates the two verified Portal-Silent operating years (2023 and 2025) on public procurement portals for the New Clark City Athletics Stadium and Aquatics Center. Treats portal absence as an explicit observability category rather than missing data and records both conservative (0.40) and strict completed-award (0.60) Documentary Silence Ratio (DSR) bounds.",
+      "summary": "Isolates the two verified Portal-Silent operating years (2023 and 2025) on public procurement portals for the New Clark City Athletics Stadium and Aquatics Center. Treats portal absence as an explicit observability category rather than missing data and records both conservative (0.50) and strict completed-award (0.75) Documentary Silence Ratio (DSR) bounds.",
       "statutory_or_portal_sources": [
         {
           "authority": "Philippine Government Electronic Procurement System (PhilGEPS)",
@@ -196,7 +196,7 @@
         {
           "period": "2026 (Sensitivity Comparison)",
           "classification": "VERIFIED_TENDER_SOLICITATION / Interim-Unclosed",
-          "note": "Public records show a 15-month maintenance tender in 2026 rather than a completed contract award; excluded from conservative Portal-Silent count (2/5 = 0.40) and included in strict completed-award DSR (3/5 = 0.60)."
+          "note": "Public records show a 15-month maintenance tender in 2026 rather than a completed contract award; excluded from conservative Portal-Silent count (2/4 = 0.50) and included in strict completed-award DSR (3/5 = 0.60)."
         }
       ],
       "observed_boundary_gap": "In standard procurement databases, an empty award ledger during an active operating year is indistinguishable from uncollected data. In 2023 and 2025, public portals for the New Clark City sports precinct show no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles. Separating completed awards (2021, 2024), open solicitations (a 15-month maintenance tender in 2026), uncoded transition or rollover years (2020, 2022), and Portal-Silent windows (2023, 2025) makes disclosure gaps reproducible without inferring motive or fabricating outlays.",
@@ -213,7 +213,7 @@
         "dsr_conservative": 0.4,
         "dsr_strict": 0.6,
         "unclosed_custody_ratio": 1.0,
-        "note": "DSR_conservative = 2 / 5 = 0.40 (2023, 2025 Portal-Silent); DSR_strict = 3 / 5 = 0.60 (2023, 2025, plus 2026 open maintenance tender without completed award). Unobserved 2020 and continuous-contract rollover 2022 remain uncoded."
+        "note": "DSR_conservative = 2 / 4 = 0.50 (2023, 2025 Portal-Silent); DSR_strict = 3 / 4 = 0.75 (2023, 2025, plus 2026 open maintenance tender without completed award). Unobserved 2020 and continuous-contract rollover 2022 remain uncoded."
       },
       "falsification_or_update_trigger": "Reclassify either 2023 or 2025 from Portal-Silent to Interim-Unclosed (and lower DSR_conservative accordingly) if a primary PhilGEPS Notice of Award, BCDA executed maintenance contract, or COA-verified multi-year contract extension covering that full calendar year is published with verifiable identifiers.",
       "errata_verification_status": "Tier 1 observability record verified from public portal queries (2023 and 2025); open for documented agency or peer errata submitting overlooked completed award notices.",

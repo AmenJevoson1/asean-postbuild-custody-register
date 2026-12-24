@@ -32,7 +32,7 @@ Tracks the verified 2019-2026 public procurement sequence and inter-agency custo
 
 ## Observed Boundary Gap
 
-When the temporary 30th SEA Games organizing committee dissolved after December 2019, physical asset stewardship stayed on BCDA-held land without a closed public-to-public (P2P) operating transfer or dedicated multi-year recurring operating appropriation. Over 2021-2026, short-term upkeep contracts (2021 18-month contract; 2024 uncoded 2024 interim window pending primary award verification and 15-month contract), an open 15-month maintenance tender in 2026, and a non-binding December 2025 BCDA-PSC JTWG memorandum kept the precinct in an unclosed custody state (Unclosed-Custody Ratio: 5/5 = 1.00 across verified annual windows). No unverified monetary values are recorded.
+When the temporary 30th SEA Games organizing committee dissolved after December 2019, physical asset stewardship stayed on BCDA-held land without a closed public-to-public (P2P) operating transfer or dedicated multi-year recurring operating appropriation. Over 2021-2026, short-term upkeep contracts (2021 18-month contract; uncoded 2024 interim window (pending primary completed-award verification), and 15-month contract), an open 15-month maintenance tender in 2026, and a non-binding December 2025 BCDA-PSC JTWG memorandum kept the precinct in an unclosed custody state (Unclosed-Custody Ratio: 5/5 = 1.00 across verified annual windows). No unverified monetary values are recorded.
 
 ## Verified Timeline and Window Classification
 

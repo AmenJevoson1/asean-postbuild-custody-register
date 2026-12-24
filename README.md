@@ -32,7 +32,7 @@ Standard procurement logs discard empty operating years as missing data. This re
 
 Across the five verified annual O&M windows for the New Clark City Athletics Stadium and Aquatics Center (`2021`, `2023`, `2024`, `2025`, `2026`; `N_verified = 5`), calendar years `2020` (uncoded post-Games transition) and `2022` (uncoded continuous-contract rollover under the 2021 18-month maintenance contract) stay excluded rather than interpolated:
 
-- **Conservative Portal-Activity DSR (`DSR_conservative`)**: `2 / 5 = 0.40` (40.0%, covering `Portal-Silent` years `2023` and `2025`).
+- **Conservative Portal-Activity DSR (`DSR_conservative`)**: `2 / 4 = 0.50` (40.0%, covering `Portal-Silent` years `2023` and `2025`).
 - **Strict Completed-Award DSR (`DSR_strict`)**: `3 / 5 = 0.60` (60.0%, covering `2023`, `2025`, and `2026`, where public filings show strictly a 15-month maintenance tender in 2026 rather than a completed contract award).
 - **Unclosed-Custody Ratio**: `5 / 5 = 1.00` (100.0%, zero `Audited-Closed` windows).
 

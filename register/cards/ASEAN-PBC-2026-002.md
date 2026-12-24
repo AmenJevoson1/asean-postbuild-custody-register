@@ -28,7 +28,7 @@ license: "CC-BY-4.0"
 
 ## Executive Summary
 
-Isolates the two verified Portal-Silent operating years (2023 and 2025) on public procurement portals for the New Clark City Athletics Stadium and Aquatics Center. Treats portal absence as an explicit observability category rather than missing data and records both conservative (0.40) and strict completed-award (0.60) Documentary Silence Ratio (DSR) bounds.
+Isolates the two verified Portal-Silent operating years (2023 and 2025) on public procurement portals for the New Clark City Athletics Stadium and Aquatics Center. Treats portal absence as an explicit observability category rather than missing data and records both conservative (0.50) and strict completed-award (0.75) Documentary Silence Ratio (DSR) bounds.
 
 ## Observed Boundary Gap
 
@@ -40,7 +40,7 @@ In standard procurement databases, an empty award ledger during an active operat
 | :--- | :--- | :--- |
 | `2023` | `NO_VERIFIABLE_COMPLETED_AWARD / Portal-Silent` | Audited public portals show no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles. |
 | `2025` | `NO_VERIFIABLE_COMPLETED_AWARD / Portal-Silent` | Audited public portals show no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles. |
-| `2026 (Sensitivity Comparison)` | `VERIFIED_TENDER_SOLICITATION / Interim-Unclosed` | Public records show a 15-month maintenance tender in 2026 rather than a completed contract award; excluded from conservative Portal-Silent count (2/5 = 0.40) and included in strict completed-award DSR (3/5 = 0.60). |
+| `2026 (Sensitivity Comparison)` | `VERIFIED_TENDER_SOLICITATION / Interim-Unclosed` | Public records show a 15-month maintenance tender in 2026 rather than a completed contract award; excluded from conservative Portal-Silent count (2/4 = 0.50) and included in strict completed-award DSR (3/5 = 0.60). |
 
 ## Documentary Silence Ratio (DSR) Metrics
 
@@ -49,7 +49,7 @@ In standard procurement databases, an empty award ledger during an active operat
 - **Conservative Portal-Activity DSR (`DSR_conservative`)**: `0.40`
 - **Strict Completed-Award DSR (`DSR_strict`)**: `0.60`
 - **Unclosed-Custody Ratio**: `1.00`
-- **Methodological Note**: DSR_conservative = 2 / 5 = 0.40 (2023, 2025 Portal-Silent); DSR_strict = 3 / 5 = 0.60 (2023, 2025, plus 2026 open maintenance tender without completed award). Unobserved 2020 and continuous-contract rollover 2022 remain uncoded.
+- **Methodological Note**: DSR_conservative = 2 / 4 = 0.50 (2023, 2025 Portal-Silent); DSR_strict = 3 / 4 = 0.75 (2023, 2025, plus 2026 open maintenance tender without completed award). Unobserved 2020 and continuous-contract rollover 2022 remain uncoded.
 
 ## Statutory and Public Portal Sources
 
