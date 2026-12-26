@@ -43,8 +43,8 @@ git push -u origin main
 ## Step 4: File the Two Linked Open Contracting Partnership Issues (1.5 minutes)
 
 1. Open `https://github.com/open-contracting/infrastructure/issues/new` and paste the contents of `standards/oc4ids_infrastructure_issue.md`. Submit the issue and copy its live URL.
-2. Open `https://github.com/open-contracting/extension_registry/issues/new` and paste the contents of `standards/ocds_extension_registry_issue.md`, replacing `[INSERT_OC4IDS_INFRASTRUCTURE_ISSUE_URL_AFTER_FILING]` with the URL from Step 4.1. Submit the issue and copy its live URL.
-3. Edit the first issue on `open-contracting/infrastructure` to replace `[INSERT_EXTENSION_REGISTRY_ISSUE_URL_AFTER_FILING]` with the live `extension_registry` issue URL so both Open Contracting Partnership threads remain bidirectionally linked.
+2. Open `https://github.com/open-contracting/extension_registry/issues/new` and paste the contents of `standards/ocds_extension_registry_issue.md`, adding the live `open-contracting/infrastructure` issue URL from Step 4.1 in the cross-link field. Submit the issue and copy its live URL.
+3. Edit the first issue on `open-contracting/infrastructure` to cross-link the live `extension_registry` issue URL so both Open Contracting Partnership threads remain bidirectionally linked.
 
 ---
 

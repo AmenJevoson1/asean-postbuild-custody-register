@@ -1,7 +1,7 @@
 # Proposal: Additive Post-Completion Custody, Documentary Silence Windows, and Structural O&M Variance Objects for OC4IDS 0.9
 
 - **Target Repository**: `https://github.com/open-contracting/infrastructure/issues`
-- **Cross-Linked Registry Submission**: `[INSERT_EXTENSION_REGISTRY_ISSUE_URL_AFTER_FILING]` (`open-contracting/extension_registry`)
+- **Cross-Linked Registry Submission**: Cross-linked issue URL to be added in the GitHub thread upon filing (`open-contracting/extension_registry`)
 - **Author**: Amen Jevoson (Independent Researcher; ORCID: `0009-0004-3188-8230`)
 - **Target Standard**: Open Contracting for Infrastructure Data Standard (OC4IDS 0.9)
 - **Live Reference Register**: `https://amenjevoson1.github.io/asean-postbuild-custody-register/`

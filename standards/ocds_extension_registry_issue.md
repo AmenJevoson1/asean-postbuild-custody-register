@@ -1,7 +1,7 @@
 # Extension Registration Proposal: Post-Build Custody, Documentary Silence, and Structural O&M Variance (`postbuild_custody`)
 
 - **Target Repository**: `https://github.com/open-contracting/extension_registry` (Issue submission for `extensions.csv` and `extension_versions.csv`)
-- **Cross-Linked OC4IDS Issue**: `[INSERT_OC4IDS_INFRASTRUCTURE_ISSUE_URL_AFTER_FILING]` (`open-contracting/infrastructure`)
+- **Cross-Linked OC4IDS Issue**: Cross-linked issue URL to be added in the GitHub thread upon filing (`open-contracting/infrastructure`)
 - **Author**: Amen Jevoson (Independent Researcher; ORCID: `0009-0004-3188-8230`)
 - **Contact URL**: `https://orcid.org/0009-0004-3188-8230`
 - **Packaging Template Convention**: Modeled on `open-contracting/standard_extension_template` (`extension.json`, `codelists/*.csv`, JSON Schema 07, and reproducible documentation)

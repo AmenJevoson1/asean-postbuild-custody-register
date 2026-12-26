@@ -1,0 +1,23 @@
+{
+  "title": "ASEAN Post-Build Custody Register: Documentary Silence Ledger for Post-Completion Infrastructure Stewardship",
+  "upload_type": "dataset",
+  "description": "A public-record register coding post-completion custody states for major infrastructure assets in the Philippines, Singapore, Indonesia, and Vietnam. Each coded operating window is assigned as Declared-Unbound, Portal-Silent, or Audited-Closed from zero-privilege public procurement filings and statutory records, with source links and retrieval dates (unified Philippines New Clark City baseline DSR = 2/4 = 0.50; uncoded windows excluded rather than imputed). Dual license: empirical data and documentation are licensed under CC-BY-4.0; register software and validation scripts are licensed under Apache-2.0.",
+  "version": "1.0.0",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Jevoson, Amen",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0004-3188-8230"
+    }
+  ],
+  "keywords": [
+    "ASEAN",
+    "infrastructure governance",
+    "post-build state",
+    "documentary silence",
+    "public procurement",
+    "custody register",
+    "Southeast Asia"
+  ]
+}
