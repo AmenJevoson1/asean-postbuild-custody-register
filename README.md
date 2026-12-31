@@ -124,8 +124,7 @@ Cite this register using `CITATION.cff`:
 - **Pre-Registered 2027 Forecast and Coding Protocol (OSF)**: `https://doi.org/10.17605/OSF.IO/5P6QV`
 - **Public Revision Log**: See [`ERRATA.md`](ERRATA.md).
 
-## Interactive Calibration Tool & Model Covenant Term Sheet
+## Live Portal Snapshot & Model Covenant Term Sheet
 
 - **Live 11-Portal Sentinel Snapshot (`docs/sentinel_latest.json`):** Zero-privilege live HTTP check recorded `2026-12-31T12:02:03Z` (`5` live HTTP 200 endpoints with SHA-256 header digests, `4` HTTP 403 automated-access gates, `2` TLS handshake exceptions recorded verbatim).
-- **Interactive ICBHE Bilateral Handover Simulator (`docs/icbhe_simulator.html`):** Zero-dependency dimensionless browser tool comparing Status Quo, Unilateral Unconditional Escrow, and the four-clause ICBHE model across six sliders and three institutional presets.
 - **Model Multilateral Loan Covenant Term Sheet (`standards/icbhe_multilateral_covenant_term_sheet.md` & `docs/Amen_Jevoson_ICBHE_Loan_Covenant_Term_Sheet_20261231.pdf`):** Four-page non-binding open-access technical schedule pairing ICBHE clauses with `OC4IDS` reporting and `custody_portal_handoff_uri` visibility pointers.

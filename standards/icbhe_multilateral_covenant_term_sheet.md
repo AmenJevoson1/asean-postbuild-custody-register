@@ -4,7 +4,7 @@
 **Prepared By:** Amen Jevoson, Independent Researcher | ORCID: `0009-0004-3188-8230` | `AmenJevoson@gmail.com`  
 **Observatory:** ASEAN Post-Build Custody Observatory (Open-Data Initiative)  
 **Publication Date:** December 31, 2026 | **Licenses:** CC-BY-4.0 (text) / Apache-2.0 (companion code and schemas)  
-**Companion Specification:** `https://doi.org/10.5281/zenodo.25789516` | Interactive Simulator: `icbhe_simulator.html`
+**Companion Specification:** `https://doi.org/10.5281/zenodo.25789516`
 
 > **Independence and Non-Endorsement Notice.** This model term sheet is an independent, zero-funding academic and technical contribution prepared solely from zero-privilege public records. It is not commissioned by, negotiated with, affiliated with, or endorsed by the Asian Development Bank (ADB), the ASEAN Infrastructure Fund (AIF), the Monetary Authority of Singapore (MAS), the Ministry of Finance of Singapore (MOF), Infrastructure Asia, or any national government or Supreme Audit Institution (SAI). Nothing herein constitutes legal, credit, procurement, or investment advice, and no allegation of misconduct is made against any authority or counterparty.
 
