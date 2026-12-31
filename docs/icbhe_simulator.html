@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ICBHE Bilateral Handover Escrow Simulator</title>
+  <meta name="description" content="Interactive dimensionless calibration tool comparing Status Quo, Unilateral Escrow, and the four-clause Incentive-Compatible Bilateral Handover Escrow (ICBHE) in public-to-public asset handovers.">
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --surface: #ffffff;
+      --surface-alt: #f0eee7;
+      --ink: #141e28;
+      --ink-muted: #4a5765;
+      --border: #d8d4c9;
+      --border-strong: #b6b0a0;
+      --navy: #13263b;
+      --navy-deep: #0c1927;
+      --cobalt: #1b4965;
+      --cobalt-soft: #e8f1f8;
+      --teal: #0f5c4d;
+      --teal-soft: #e4f4f0;
+      --teal-border: #a9d6cc;
+      --amber: #7a4306;
+      --amber-soft: #fdf3e3;
+      --amber-border: #e5c794;
+      --crimson: #8b1e1e;
+      --crimson-soft: #fbecec;
+      --crimson-border: #e4b4b4;
+      --slate: #5c6b78;
+      --radius: 5px;
+      --font-serif: "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 14.5px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--cobalt); text-decoration: underline; text-underline-offset: 2px; }
+    a:hover { color: var(--navy); }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    header.masthead {
+      background: var(--navy);
+      color: #f4f3ee;
+      border-bottom: 4px solid var(--navy-deep);
+      padding: 28px 0 22px;
+    }
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #b7cde2;
+      margin: 0 0 6px;
+    }
+    header.masthead h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(24px, 3vw, 32px);
+      font-weight: 700;
+      line-height: 1.2;
+      margin: 0 0 8px;
+      color: #ffffff;
+    }
+    .subtitle {
+      max-width: 860px;
+      margin: 0 0 14px;
+      color: #d6e2ee;
+      font-size: 14.5px;
+    }
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 12.5px;
+      color: #c8d8e8;
+    }
+    .meta-row a { color: #ffffff; }
+
+    nav.subnav {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .subnav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      min-height: 44px;
+      padding: 6px 0;
+    }
+    .subnav-links { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; }
+    .subnav-links a { text-decoration: none; color: var(--navy); font-weight: 600; }
+    .subnav-links a:hover { text-decoration: underline; }
+    .subnav-badge {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      background: var(--surface-alt);
+      padding: 3px 8px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    main { padding: 22px 0 42px; }
+
+    .notice-box {
+      background: var(--cobalt-soft);
+      border: 1px solid #b3cde0;
+      border-left: 4px solid var(--cobalt);
+      border-radius: var(--radius);
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      font-size: 13.5px;
+    }
+
+    .workspace-grid {
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+    @media (max-width: 960px) {
+      .workspace-grid { grid-template-columns: 1fr; }
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+    .panel h2 {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      margin: 0 0 12px;
+      color: var(--navy);
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .preset-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    button.preset-btn, button.action-btn {
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 600;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: 7px 10px;
+      background: var(--surface-alt);
+      color: var(--navy);
+      cursor: pointer;
+      text-align: left;
+      transition: background 0.15s ease;
+    }
+    button.preset-btn:hover, button.action-btn:hover { background: var(--cobalt-soft); }
+    button.preset-btn.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+    button.action-btn.primary {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+      text-align: center;
+      padding: 8px 14px;
+    }
+    button.action-btn.primary:hover { background: var(--navy-deep); }
+
+    .control-group { margin-bottom: 14px; }
+    .control-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .control-value {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: var(--cobalt);
+    }
+    .control-hint {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--navy);
+      cursor: pointer;
+    }
+
+    .verdict-banner {
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      border: 1px solid var(--teal-border);
+      background: var(--teal-soft);
+      color: var(--teal);
+    }
+    .verdict-banner.warn {
+      border-color: var(--amber-border);
+      background: var(--amber-soft);
+      color: var(--amber);
+    }
+    .verdict-banner.alert {
+      border-color: var(--crimson-border);
+      background: var(--crimson-soft);
+      color: var(--crimson);
+    }
+    .verdict-title {
+      font-weight: 700;
+      font-size: 14.5px;
+      margin: 0 0 4px;
+    }
+    .verdict-list {
+      margin: 6px 0 0 18px;
+      padding: 0;
+      font-size: 13px;
+      color: var(--ink);
+    }
+
+    .regime-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    @media (max-width: 720px) {
+      .regime-grid { grid-template-columns: 1fr; }
+    }
+    .regime-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+      background: var(--bg);
+    }
+    .regime-card.icbhe {
+      background: #f5fbf9;
+      border-color: var(--teal-border);
+      border-top: 3px solid var(--teal);
+    }
+    .regime-card.statusquo { border-top: 3px solid var(--slate); }
+    .regime-card.unilateral { border-top: 3px solid var(--amber); }
+    .regime-name {
+      font-family: var(--font-serif);
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 0 0 8px;
+    }
+    .metric-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12.5px;
+      padding: 3px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+    .metric-row:last-of-type { border-bottom: none; }
+    .metric-num { font-family: var(--font-mono); font-weight: 700; }
+    .metric-num.good { color: var(--teal); }
+    .metric-num.bad { color: var(--crimson); }
+    .metric-num.mid { color: var(--amber); }
+    .regime-outcome {
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      line-height: 1.4;
+    }
+
+    .chart-wrap {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      padding: 12px 14px;
+      margin-bottom: 16px;
+    }
+    .chart-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .chart-title { font-size: 13.5px; font-weight: 700; color: var(--navy); margin: 0; }
+    .legend { display: flex; flex-wrap: wrap; gap: 12px; font-size: 11.5px; color: var(--ink-muted); }
+    .legend-dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      margin-right: 4px;
+      vertical-align: middle;
+    }
+    svg#payoff-chart { width: 100%; height: auto; display: block; }
+
+    .formula-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.55;
+      color: var(--ink);
+      overflow-x: auto;
+    }
+
+    .clause-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-top: 18px;
+    }
+    @media (max-width: 720px) {
+      .clause-grid { grid-template-columns: 1fr; }
+    }
+    .clause-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+    }
+    .clause-card h3 { margin: 0 0 4px; font-size: 14px; color: var(--navy); }
+    .clause-card p { margin: 0; font-size: 13px; color: var(--ink-muted); }
+
+    footer.site-footer {
+      border-top: 1px solid var(--border);
+      padding: 18px 0 32px;
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="container">
+      <p class="eyebrow">ASEAN Post-Build Custody Observatory | Interactive Policy Calibration Tool</p>
+      <h1>ICBHE Bilateral Handover Escrow Simulator</h1>
+      <p class="subtitle">
+        Dimensionless equilibrium comparison across three public-to-public asset handover regimes: Status Quo (no escrow), Unilateral Unconditional Escrow, and the four-clause Incentive-Compatible Bilateral Handover Escrow (ICBHE) hypothesis.
+      </p>
+      <div class="meta-row">
+        <span>Maintainer: Amen Jevoson (Independent Researcher)</span>
+        <span>ORCID: <a href="https://orcid.org/0009-0004-3188-8230" target="_blank" rel="noopener noreferrer">0009-0004-3188-8230</a></span>
+        <span>Companion Paper: <a href="https://doi.org/10.5281/zenodo.25789516" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25789516</a></span>
+        <span>License: Apache-2.0 / CC-BY-4.0</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="subnav" aria-label="Primary navigation">
+    <div class="container subnav-inner">
+      <div class="subnav-links">
+        <a href="./index.html">Back to Custody Register</a>
+        <a href="./Amen_Jevoson_ICBHE_Loan_Covenant_Term_Sheet_20261231.pdf" target="_blank" rel="noopener noreferrer">Download Term Sheet PDF (4 Pages)</a>
+        <a href="../standards/icbhe_multilateral_covenant_term_sheet.md" target="_blank" rel="noopener noreferrer">Term Sheet Source</a>
+      </div>
+      <span class="subnav-badge">Dimensionless Calibration | Zero Monetary Figures | Offline Ready</span>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="notice-box">
+      <strong>Scope &amp; Honesty Notice:</strong> This simulator is an illustrative, dimensionless incentive-calibration model mapped directly to the four coupled ICBHE clauses in working paper <a href="https://doi.org/10.5281/zenodo.25789516" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25789516</a>. Values are expressed in normalized base-capital index units (base capex = 100) and percentages, not fitted empirical econometric estimates. Four-country primary tender-level coding is scheduled for 2027-2028.
+    </div>
+
+    <div class="workspace-grid">
+      <aside class="panel" aria-label="Model parameters">
+        <h2>Scenario Presets &amp; Parameters</h2>
+
+        <div class="preset-row">
+          <button type="button" class="preset-btn active" data-preset="baseline">1. Unbundled P2P Civic Asset (Baseline)</button>
+          <button type="button" class="preset-btn" data-preset="standby">2. Wide-Spread Sovereign (Standby Pilot)</button>
+          <button type="button" class="preset-btn" data-preset="weaksai">3. Weak-SAI / Capture Stress Test</button>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label">
+            <label for="sl-u">Upstream O&amp;M Understatement (u)</label>
+            <span class="control-value" id="val-u">30%</span>
+          </div>
+          <input id="sl-u" type="range" min="0" max="60" step="1" value="30">
+          <div class="control-hint">Appraisal understatement of structural lifecycle O&amp;M needs.</div>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label">
+            <label for="sl-e">Ex-Ante Ring-Fenced Escrow (e)</label>
+            <span class="control-value" id="val-e">8.0%</span>
+          </div>
+          <input id="sl-e" type="range" min="2" max="15" step="0.5" value="8">
+          <div class="control-hint">Share of base capital carved out before construction payout.</div>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label">
+            <label for="sl-psai">SAI Audit Accuracy (p_sai)</label>
+            <span class="control-value" id="val-psai">85%</span>
+          </div>
+          <input id="sl-psai" type="range" min="50" max="98" step="1" value="85">
+          <div class="control-hint">Probability that independent audit identifies structural variance.</div>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label">
+            <label for="sl-m">MTEF Ceiling Sanction Multiplier (m)</label>
+            <span class="control-value" id="val-m">1.2x</span>
+          </div>
+          <input id="sl-m" type="range" min="0" max="2.5" step="0.1" value="1.2">
+          <div class="control-hint">Future capital-budget deduction per unit of certified overrun.</div>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label">
+            <label for="sl-s">Sovereign Negative-Carry Spread (s)</label>
+            <span class="control-value" id="val-s">1.5%</span>
+          </div>
+          <input id="sl-s" type="range" min="0" max="4" step="0.1" value="1.5">
+          <div class="control-hint">Annual borrowing cost minus reserve yield on idle cash.</div>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label">
+            <label for="sl-t">Statutory Sign-Off Clock (T_clock)</label>
+            <span class="control-value" id="val-t">12 mo</span>
+          </div>
+          <input id="sl-t" type="range" min="6" max="36" step="1" value="12">
+          <div class="control-hint">Maximum months before automatic SAI structural adjudication.</div>
+        </div>
+
+        <div style="display:flex; gap:8px; margin-top:16px;">
+          <button type="button" class="action-btn primary" id="btn-download-scenario" style="flex:1;">Download Scenario JSON</button>
+          <button type="button" class="action-btn" id="btn-reset">Reset</button>
+        </div>
+      </aside>
+
+      <section aria-label="Simulation output">
+        <div id="verdict-banner" class="verdict-banner" role="status">
+          <div class="verdict-title" id="verdict-title">Evaluating equilibrium...</div>
+          <ul class="verdict-list" id="verdict-list"></ul>
+        </div>
+
+        <div class="regime-grid">
+          <div class="regime-card statusquo">
+            <h3 class="regime-name">Regime A: Status Quo</h3>
+            <div class="metric-row"><span>Upstream Gain</span><span class="metric-num" id="ua-val">-</span></div>
+            <div class="metric-row"><span>Downstream Hold-Up</span><span class="metric-num" id="ha-val">-</span></div>
+            <div class="metric-row"><span>Leakage + Carry</span><span class="metric-num" id="la-val">-</span></div>
+            <div class="regime-outcome">No escrow: upstream sponsor shifts unfunded structural deficits onto reluctant custodians, creating fragmented upkeep and portal-silent windows.</div>
+          </div>
+
+          <div class="regime-card unilateral">
+            <h3 class="regime-name">Regime B: Unilateral Escrow</h3>
+            <div class="metric-row"><span>Upstream Gain</span><span class="metric-num" id="ub-val">-</span></div>
+            <div class="metric-row"><span>Downstream Hold-Up</span><span class="metric-num" id="hb-val">-</span></div>
+            <div class="metric-row"><span>Leakage + Carry</span><span class="metric-num" id="lb-val">-</span></div>
+            <div class="regime-outcome">Unconditional refusal converts reserve cash into subsidy, inducing strategic hold-up alongside carrying losses on idle reserves.</div>
+          </div>
+
+          <div class="regime-card icbhe">
+            <h3 class="regime-name">Regime C: Four-Clause ICBHE</h3>
+            <div class="metric-row"><span>Upstream Gain</span><span class="metric-num" id="uc-val">-</span></div>
+            <div class="metric-row"><span>Downstream Hold-Up</span><span class="metric-num" id="hc-val">-</span></div>
+            <div class="metric-row"><span>Leakage + Carry</span><span class="metric-num" id="lc-val">-</span></div>
+            <div class="regime-outcome">Audited structural trigger, zero-transfer cutoff on unverified refusal, and MTEF ceiling linkage align both agencies jointly.</div>
+          </div>
+        </div>
+
+        <div class="chart-wrap">
+          <div class="chart-head">
+            <p class="chart-title">Normalized Incentive &amp; Fiscal Leakage Indices (Base Capex = 100; lower or negative deterrence is stronger)</p>
+            <div class="legend">
+              <span><span class="legend-dot" style="background:#5c6b78;"></span>Regime A (Status Quo)</span>
+              <span><span class="legend-dot" style="background:#b06d1a;"></span>Regime B (Unilateral)</span>
+              <span><span class="legend-dot" style="background:#0f5c4d;"></span>Regime C (ICBHE)</span>
+            </div>
+          </div>
+          <svg id="payoff-chart" viewBox="0 0 740 280" role="img" aria-label="Grouped bar chart comparing regimes A, B, and C"></svg>
+        </div>
+
+        <div class="formula-box" aria-label="Model equations">
+          Normalized Definitions (base capex = 100 index units, dimensionless):<br>
+          D = 0.40 * u &nbsp;&nbsp;[structural O&amp;M gap index] &nbsp;|&nbsp; H = T_clock / 12 &nbsp;&nbsp;[clock years] &nbsp;|&nbsp; C = e * (s / 100) * (H + 2)<br>
+          Regime A: U_A = D &nbsp;|&nbsp; H_A = 0 &nbsp;|&nbsp; L_A = D<br>
+          Regime B: U_B = max(0, D - 0.15*e) &nbsp;|&nbsp; H_B = min(e, e*(0.85 + 0.005*T_clock)) &nbsp;|&nbsp; L_B = max(0, D - 0.5*e) + C + 0.4*e<br>
+          Regime C: U_C = D - (p_sai/100)*m*D - 0.25*e &nbsp;|&nbsp; H_C = e*(1 - p_sai/100)*0.55 - 0.25*(12/T_clock)*(p_sai/100)*e &nbsp;|&nbsp; L_C = D*(1 - p_sai/100) + C
+        </div>
+      </section>
+    </div>
+
+    <section class="clause-grid" aria-label="Four coupled ICBHE clauses">
+      <article class="clause-card">
+        <h3>Clause 1: Mandatory Ex-Ante Capital Ring-Fencing</h3>
+        <p>Carves a capped transition escrow (or multilateral standby liquidity facility where sovereign spreads are wide) from upfront project capital whenever the permanent operator differs from the builder.</p>
+      </article>
+      <article class="clause-card">
+        <h3>Clause 2: Independent SAI Trigger &amp; Statutory Clock</h3>
+        <p>Audits design-induced structural O&amp;M variance against approved feasibility baselines. Automatic adjudication activates when the statutory sign-off clock expires, halting indefinite working-group stalling.</p>
+      </article>
+      <article class="clause-card">
+        <h3>Clause 3: Conditional Phased Release &amp; Zero-Transfer Cutoff</h3>
+        <p>Tranches fund only physical rightsizing or audited transitional upkeep. Any handover refusal lacking certified structural variance receives zero escrow transfer.</p>
+      </article>
+      <article class="clause-card">
+        <h3>Clause 4: Upstream MTEF Ceiling Linkage &amp; EIRR Gate</h3>
+        <p>Certified structural overruns reduce the approving agency's future discretionary capital ceiling, paired with binding ex-ante economic appraisal gates that block strategic O&amp;M padding.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <strong>Persistent Archives:</strong>
+      <a href="https://doi.org/10.5281/zenodo.25680059">Register</a> |
+      <a href="https://doi.org/10.5281/zenodo.25680084">Replication</a> |
+      <a href="https://doi.org/10.5281/zenodo.25680106">OC4IDS Extension</a> |
+      <a href="https://doi.org/10.5281/zenodo.25789514">UNCITRAL A/CN.9/1257 Note</a> |
+      <a href="https://doi.org/10.5281/zenodo.25789516">Bilateral Moral Hazard Paper</a> |
+      <a href="https://doi.org/10.17605/OSF.IO/5P6QV">OSF 2027 Preregistration</a>
+      <br>Independent open-access analytical tool by Amen Jevoson. Not affiliated with or endorsed by any government, central bank, or multilateral development bank.
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var PRESETS = {
+        baseline: { u: 30, e: 8.0, p_sai: 85, m: 1.2, s: 1.5, t: 12 },
+        standby: { u: 35, e: 10.0, p_sai: 75, m: 1.0, s: 3.5, t: 18 },
+        weaksai: { u: 40, e: 8.0, p_sai: 55, m: 0.3, s: 2.5, t: 24 }
+      };
+
+      var sliders = {
+        u: document.getElementById("sl-u"),
+        e: document.getElementById("sl-e"),
+        p_sai: document.getElementById("sl-psai"),
+        m: document.getElementById("sl-m"),
+        s: document.getElementById("sl-s"),
+        t: document.getElementById("sl-t")
+      };
+
+      var vals = {
+        u: document.getElementById("val-u"),
+        e: document.getElementById("val-e"),
+        p_sai: document.getElementById("val-psai"),
+        m: document.getElementById("val-m"),
+        s: document.getElementById("val-s"),
+        t: document.getElementById("val-t")
+      };
+
+      function getParams() {
+        return {
+          u: Number(sliders.u.value),
+          e: Number(sliders.e.value),
+          p_sai: Number(sliders.p_sai.value),
+          m: Number(sliders.m.value),
+          s: Number(sliders.s.value),
+          t: Number(sliders.t.value)
+        };
+      }
+
+      function computeModel(p) {
+        var D = 0.40 * p.u;
+        var H = p.t / 12;
+        var C = p.e * (p.s / 100) * (H + 2);
+        var pSai = p.p_sai / 100;
+
+        var uA = D;
+        var hA = 0;
+        var lA = D;
+
+        var uB = Math.max(0, D - 0.15 * p.e);
+        var hB = Math.min(p.e, p.e * (0.85 + 0.005 * p.t));
+        var lB = Math.max(0, D - 0.5 * p.e) + C + 0.4 * p.e;
+
+        var uC = D - pSai * p.m * D - 0.25 * p.e;
+        var hC = p.e * (1 - pSai) * 0.55 - 0.25 * (12 / p.t) * pSai * p.e;
+        var lC = D * (1 - pSai) + C;
+
+        return {
+          D: D, H: H, C: C,
+          A: { upstream: uA, holdup: hA, leakage: lA },
+          B: { upstream: uB, holdup: hB, leakage: lB },
+          C: { upstream: uC, holdup: hC, leakage: lC }
+        };
+      }
+
+      function fmt(n) {
+        var fixed = n.toFixed(2);
+        return (n > 0 ? "+" : "") + fixed;
+      }
+
+      function setMetric(id, num, invertGood) {
+        var el = document.getElementById(id);
+        el.textContent = fmt(num);
+        el.className = "metric-num " + (invertGood ? (num <= 0 ? "good" : (num < 3 ? "mid" : "bad")) : (num < 4 ? "good" : (num < 9 ? "mid" : "bad")));
+      }
+
+      function svgEl(tag, attrs, text) {
+        var node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+        Object.keys(attrs).forEach(function (k) { node.setAttribute(k, String(attrs[k])); });
+        if (text != null) { node.textContent = text; }
+        return node;
+      }
+
+      function renderChart(res) {
+        var svg = document.getElementById("payoff-chart");
+        while (svg.firstChild) { svg.removeChild(svg.firstChild); }
+
+        var W = 740, H = 280, mL = 56, mR = 20, mT = 22, mB = 46;
+        var pW = W - mL - mR, pH = H - mT - mB;
+        var groups = [
+          { label: "Upstream Gain", vals: [res.A.upstream, res.B.upstream, res.C.upstream] },
+          { label: "Downstream Hold-Up", vals: [res.A.holdup, res.B.holdup, res.C.holdup] },
+          { label: "Leakage + Carry", vals: [res.A.leakage, res.B.leakage, res.C.leakage] }
+        ];
+        var colors = ["#5c6b78", "#b06d1a", "#0f5c4d"];
+
+        var allVals = [0];
+        groups.forEach(function (g) { g.vals.forEach(function (v) { allVals.push(v); }); });
+        var minV = Math.min(-6, Math.floor(Math.min.apply(null, allVals) / 5) * 5);
+        var maxV = Math.max(20, Math.ceil(Math.max.apply(null, allVals) / 5) * 5);
+
+        function yPos(v) { return mT + ((maxV - v) / (maxV - minV)) * pH; }
+        var zeroY = yPos(0);
+
+        var step = (maxV - minV) > 40 ? 10 : 5;
+        for (var tick = minV; tick <= maxV; tick += step) {
+          var ty = yPos(tick);
+          svg.appendChild(svgEl("line", {
+            x1: mL, y1: ty, x2: W - mR, y2: ty,
+            stroke: tick === 0 ? "#13263b" : "#dedad0",
+            "stroke-width": tick === 0 ? 1.5 : 1,
+            "stroke-dasharray": tick === 0 ? "none" : "3,3"
+          }));
+          svg.appendChild(svgEl("text", {
+            x: mL - 8, y: ty + 4, "text-anchor": "end",
+            "font-size": 11, fill: "#4a5765", "font-family": "ui-monospace, Menlo, monospace"
+          }, String(tick)));
+        }
+
+        var gW = pW / groups.length;
+        var bW = 42, bGap = 10;
+        groups.forEach(function (g, gi) {
+          var cx = mL + gi * gW + gW / 2;
+          var startX = cx - (3 * bW + 2 * bGap) / 2;
+          g.vals.forEach(function (v, bi) {
+            var x = startX + bi * (bW + bGap);
+            var y = v >= 0 ? yPos(v) : zeroY;
+            var h = Math.max(1.5, Math.abs(yPos(v) - zeroY));
+            svg.appendChild(svgEl("rect", {
+              x: x, y: y, width: bW, height: h, rx: 2, fill: colors[bi]
+            }));
+            svg.appendChild(svgEl("text", {
+              x: x + bW / 2,
+              y: v >= 0 ? y - 5 : y + h + 13,
+              "text-anchor": "middle",
+              "font-size": 10.5,
+              "font-weight": 700,
+              fill: "#141e28",
+              "font-family": "ui-monospace, Menlo, monospace"
+            }, v.toFixed(1)));
+          });
+          svg.appendChild(svgEl("text", {
+            x: cx, y: H - 16, "text-anchor": "middle",
+            "font-size": 12.5, "font-weight": 700, fill: "#13263b"
+          }, g.label));
+        });
+      }
+
+      function update() {
+        var p = getParams();
+        vals.u.textContent = p.u.toFixed(0) + "%";
+        vals.e.textContent = p.e.toFixed(1) + "%";
+        vals.p_sai.textContent = p.p_sai.toFixed(0) + "%";
+        vals.m.textContent = p.m.toFixed(1) + "x";
+        vals.s.textContent = p.s.toFixed(1) + "%";
+        vals.t.textContent = p.t.toFixed(0) + " mo";
+
+        var res = computeModel(p);
+        setMetric("ua-val", res.A.upstream, true);
+        setMetric("ha-val", res.A.holdup, true);
+        setMetric("la-val", res.A.leakage, false);
+
+        setMetric("ub-val", res.B.upstream, true);
+        setMetric("hb-val", res.B.holdup, true);
+        setMetric("lb-val", res.B.leakage, false);
+
+        setMetric("uc-val", res.C.upstream, true);
+        setMetric("hc-val", res.C.holdup, true);
+        setMetric("lc-val", res.C.leakage, false);
+
+        renderChart(res);
+
+        var flags = [];
+        var severity = "ok";
+        if (p.p_sai < 70) {
+          flags.push("SAI Independence Risk (p_sai < 70%): embed joint external technical audit inside multilateral loan covenants.");
+          severity = "alert";
+        }
+        if (res.C.C > 0.90) {
+          flags.push("Sovereign Negative Carry Risk (carry index " + res.C.C.toFixed(2) + " > 0.90): substitute irrevocable multilateral standby liquidity facility for idle cash.");
+          if (severity === "ok") { severity = "warn"; }
+        }
+        if (p.m < 0.8) {
+          flags.push("Weak MTEF Deterrence (m < 0.8x): enforce binding ex-ante EIRR screening gate and consolidated SOE budget coverage.");
+          severity = "alert";
+        }
+        if (res.C.upstream > 0) {
+          flags.push("Positive Upstream Understatement Gain (" + fmt(res.C.upstream) + "): raise MTEF sanction multiplier or audit coverage.");
+          if (severity === "ok") { severity = "warn"; }
+        }
+        if (res.C.holdup > 0) {
+          flags.push("Residual Downstream Hold-Up Incentive (" + fmt(res.C.holdup) + "): shorten statutory sign-off clock or raise audit accuracy.");
+          if (severity === "ok") { severity = "warn"; }
+        }
+
+        var banner = document.getElementById("verdict-banner");
+        var vTitle = document.getElementById("verdict-title");
+        var vList = document.getElementById("verdict-list");
+        vList.innerHTML = "";
+
+        if (severity === "ok") {
+          banner.className = "verdict-banner";
+          vTitle.textContent = "Bilateral Incentive Alignment Holds under Current Parameters";
+          flags.push("Upstream understatement gain (" + fmt(res.C.upstream) + ") and downstream hold-up incentive (" + fmt(res.C.holdup) + ") are both non-positive, with bounded carry index (" + res.C.C.toFixed(2) + ").");
+        } else if (severity === "warn") {
+          banner.className = "verdict-banner warn";
+          vTitle.textContent = "Conditional Alignment: Operational Adjustments Advised";
+        } else {
+          banner.className = "verdict-banner alert";
+          vTitle.textContent = "Operational Limit Triggered: Safeguard Redesign Required";
+        }
+
+        flags.forEach(function (msg) {
+          var li = document.createElement("li");
+          li.textContent = msg;
+          vList.appendChild(li);
+        });
+      }
+
+      document.querySelectorAll(".preset-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          document.querySelectorAll(".preset-btn").forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          var cfg = PRESETS[btn.getAttribute("data-preset")];
+          Object.keys(cfg).forEach(function (k) { sliders[k].value = cfg[k]; });
+          update();
+        });
+      });
+
+      Object.keys(sliders).forEach(function (k) {
+        sliders[k].addEventListener("input", function () {
+          document.querySelectorAll(".preset-btn").forEach(function (b) { b.classList.remove("active"); });
+          update();
+        });
+      });
+
+      document.getElementById("btn-reset").addEventListener("click", function () {
+        var cfg = PRESETS.baseline;
+        Object.keys(cfg).forEach(function (k) { sliders[k].value = cfg[k]; });
+        document.querySelectorAll(".preset-btn").forEach(function (b, idx) {
+          b.classList.toggle("active", idx === 0);
+        });
+        update();
+      });
+
+      document.getElementById("btn-download-scenario").addEventListener("click", function () {
+        var p = getParams();
+        var payload = {
+          tool: "ICBHE Bilateral Handover Escrow Simulator",
+          companion_doi: "https://doi.org/10.5281/zenodo.25789516",
+          generated_utc: new Date().toISOString(),
+          parameters: p,
+          normalized_results: computeModel(p)
+        };
+        var blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement("a");
+        a.href = url;
+        a.download = "icbhe_scenario_config.json";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      });
+
+      update();
+    })();
+  </script>
+</body>
+</html>

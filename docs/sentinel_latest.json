@@ -1,12 +1,13 @@
 {
   "sentinel_version": "1.0.0",
-  "generated_at_utc": "2026-12-29T11:56:31Z",
-  "mode": "dry_run",
+  "generated_at_utc": "2026-12-31T12:02:03Z",
+  "mode": "live_http",
   "summary": {
     "total_portals": 11,
     "status_counts": {
-      "dry_run_scheduled": 10,
-      "dry_run_login_gated": 1
+      "live_public": 5,
+      "login_gated_http_error": 4,
+      "unreachable_or_timeout": 2
     },
     "portal_migrated_ids": [],
     "login_gated_corporate_ids": [
@@ -27,12 +28,12 @@
         "ASEAN-PBC-2026-004"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://bcda.gov.ph",
-      "status": "dry_run_scheduled",
-      "http_code": null,
+      "status": "live_public",
+      "http_code": 200,
       "final_url": "https://bcda.gov.ph",
       "portal_migrated": false,
-      "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "content_sha256_prefix": "cc20783c4bca70fc",
+      "note": "Zero-privilege GET check succeeded."
     },
     {
       "portal_id": "PH-PHILGEPS-NOTICES",
@@ -46,12 +47,12 @@
         "ASEAN-PBC-2026-002"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://notices.philgeps.gov.ph",
-      "status": "dry_run_scheduled",
-      "http_code": null,
+      "status": "live_public",
+      "http_code": 200,
       "final_url": "https://notices.philgeps.gov.ph",
       "portal_migrated": false,
-      "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "content_sha256_prefix": "f0e8a3ef7af3f589",
+      "note": "Zero-privilege GET check succeeded."
     },
     {
       "portal_id": "PH-PSC-MAIN",
@@ -64,12 +65,12 @@
         "ASEAN-PBC-2026-001"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://psc.gov.ph",
-      "status": "dry_run_scheduled",
-      "http_code": null,
+      "status": "login_gated_http_error",
+      "http_code": 403,
       "final_url": "https://psc.gov.ph",
       "portal_migrated": false,
       "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "note": "HTTP error 403: Forbidden"
     },
     {
       "portal_id": "PH-PPP-CENTER",
@@ -82,12 +83,12 @@
         "ASEAN-PBC-2026-003"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://ppp.gov.ph",
-      "status": "dry_run_scheduled",
-      "http_code": null,
+      "status": "login_gated_http_error",
+      "http_code": 403,
       "final_url": "https://ppp.gov.ph",
       "portal_migrated": false,
       "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "note": "HTTP error 403: Forbidden"
     },
     {
       "portal_id": "PH-OFFICIAL-GAZETTE",
@@ -100,12 +101,12 @@
         "ASEAN-PBC-2026-003"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://www.officialgazette.gov.ph",
-      "status": "dry_run_scheduled",
-      "http_code": null,
+      "status": "login_gated_http_error",
+      "http_code": 403,
       "final_url": "https://www.officialgazette.gov.ph",
       "portal_migrated": false,
       "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "note": "HTTP error 403: Forbidden"
     },
     {
       "portal_id": "SG-GEBIZ",
@@ -118,12 +119,12 @@
         "ASEAN-PBC-2026-005"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://www.gebiz.gov.sg/",
-      "status": "dry_run_scheduled",
-      "http_code": null,
+      "status": "live_public",
+      "http_code": 200,
       "final_url": "https://www.gebiz.gov.sg/",
       "portal_migrated": false,
-      "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "content_sha256_prefix": "cfe4c49182b14d62",
+      "note": "Zero-privilege GET check succeeded."
     },
     {
       "portal_id": "SG-SESAMI-TKG",
@@ -136,12 +137,12 @@
         "ASEAN-PBC-2026-005"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://swc.sesami.online/login",
-      "status": "dry_run_login_gated",
+      "status": "unreachable_or_timeout",
       "http_code": null,
       "final_url": "https://swc.sesami.online/login",
       "portal_migrated": false,
       "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "note": "Network exception: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
     },
     {
       "portal_id": "SG-SPORTSG",
@@ -154,12 +155,12 @@
         "ASEAN-PBC-2026-005"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://www.sportsingapore.gov.sg",
-      "status": "dry_run_scheduled",
-      "http_code": null,
+      "status": "live_public",
+      "http_code": 200,
       "final_url": "https://www.sportsingapore.gov.sg",
       "portal_migrated": false,
-      "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "content_sha256_prefix": "66b2911e62ef35d6",
+      "note": "Zero-privilege GET check succeeded."
     },
     {
       "portal_id": "SG-SSO-SINGA2021",
@@ -172,12 +173,12 @@
         "ASEAN-PBC-2026-005"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://sso.agc.gov.sg/Acts-Supp/15-2021/Published/20210802?DocDate=20210802",
-      "status": "dry_run_scheduled",
-      "http_code": null,
+      "status": "login_gated_http_error",
+      "http_code": 403,
       "final_url": "https://sso.agc.gov.sg/Acts-Supp/15-2021/Published/20210802?DocDate=20210802",
       "portal_migrated": false,
       "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "note": "HTTP error 403: Forbidden"
     },
     {
       "portal_id": "ID-JDIH-KEMENKEU",
@@ -190,12 +191,12 @@
         "ASEAN-PBC-2026-006"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://jdih.kemenkeu.go.id",
-      "status": "dry_run_scheduled",
-      "http_code": null,
-      "final_url": "https://jdih.kemenkeu.go.id",
+      "status": "live_public",
+      "http_code": 200,
+      "final_url": "https://jdih.kemenkeu.go.id/home",
       "portal_migrated": false,
-      "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "content_sha256_prefix": "7602ccda9ff2bc5c",
+      "note": "Zero-privilege GET check succeeded."
     },
     {
       "portal_id": "VN-VNEPS",
@@ -208,12 +209,12 @@
         "ASEAN-PBC-2026-007"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://muasamcong.mpi.gov.vn",
-      "status": "dry_run_scheduled",
+      "status": "unreachable_or_timeout",
       "http_code": null,
       "final_url": "https://muasamcong.mpi.gov.vn",
       "portal_migrated": false,
       "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "note": "Network exception: URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1010)>"
     }
   ]
 }

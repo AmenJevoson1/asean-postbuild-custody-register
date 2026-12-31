@@ -1,0 +1,1 @@
+{"generated_at_utc": "2026-12-31T12:02:03Z", "mode": "live_http", "summary": {"total_portals": 11, "status_counts": {"live_public": 5, "login_gated_http_error": 4, "unreachable_or_timeout": 2}, "portal_migrated_ids": [], "login_gated_corporate_ids": ["SG-SESAMI-TKG"]}}

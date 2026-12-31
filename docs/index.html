@@ -865,6 +865,8 @@
         <a href="#methodology">Methodology &amp; DSR</a>
         <a href="#oc4ids-mapping">OC4IDS 0.9 Mapping</a>
         <a href="#portal-sentinel">11-Portal Sentinel</a>
+        <a href="./icbhe_simulator.html">ICBHE Simulator</a>
+        <a href="./Amen_Jevoson_ICBHE_Loan_Covenant_Term_Sheet_20261231.pdf">Term Sheet PDF</a>
         <a href="#peer-verification">Peer Verification &amp; Errata</a>
       </div>
       <span class="subnav-badge">Zero-Privilege Public Filings | Zero Unverified Monetary Figures</span>
@@ -1092,6 +1094,12 @@
           </thead>
           <tbody id="sentinel-tbody"></tbody>
         </table>
+      </div>
+
+      <div class="info-card" style="margin-bottom: 18px; border-left: 4px solid #1b4965;">
+        <h3 style="margin-top: 0;">Verified Singapore Open-Data API Perimeter Seam (data.gov.sg, Dec 29, 2026)</h3>
+        <p style="margin-bottom: 6px;">Direct keyless query against official dataset <code>Government Procurement via GeBIZ</code> (<code>resource_id: d_acde1106003906a75c3fa052592f2fcb</code>, <code>18,464</code> rows): exact agency filters for <code>Sport Singapore</code> and <code>Singapore Sports Council</code> both return <code>0</code> rows, while naive full-text search (<code>q="Sport Singapore"</code>) returns <code>6,286</code> noisy rows led by unrelated agencies. Routine venue maintenance lawfully runs via wholly owned operator <code>The Kallang Group Pte. Ltd.</code> on corporate gateway <code>SESAMi World Connect 2.0</code>. Proposed voluntary fix: publish a lightweight <code>custody_portal_handoff_uri</code> pointer table linking statutory parent boards to subsidiary gateways.</p>
+        <p style="margin: 0; font-size: 13px;"><a href="./icbhe_simulator.html">Launch ICBHE Interactive Simulator</a> | <a href="./Amen_Jevoson_ICBHE_Loan_Covenant_Term_Sheet_20261231.pdf">Download 4-Page Model Term Sheet (PDF)</a> | <a href="https://doi.org/10.5281/zenodo.25789516">Companion Working Paper DOI</a></p>
       </div>
 
       <div class="section-head" style="margin-top: 20px;">
@@ -2187,13 +2195,14 @@
 
   <script id="sentinel-fallback" type="application/json">{
   "sentinel_version": "1.0.0",
-  "generated_at_utc": "2026-12-29T11:56:31Z",
-  "mode": "dry_run",
+  "generated_at_utc": "2026-12-31T12:02:03Z",
+  "mode": "live_http",
   "summary": {
     "total_portals": 11,
     "status_counts": {
-      "dry_run_scheduled": 10,
-      "dry_run_login_gated": 1
+      "live_public": 5,
+      "login_gated_http_error": 4,
+      "unreachable_or_timeout": 2
     },
     "portal_migrated_ids": [],
     "login_gated_corporate_ids": [
@@ -2214,12 +2223,12 @@
         "ASEAN-PBC-2026-004"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://bcda.gov.ph",
-      "status": "dry_run_scheduled",
-      "http_code": null,
+      "status": "live_public",
+      "http_code": 200,
       "final_url": "https://bcda.gov.ph",
       "portal_migrated": false,
-      "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "content_sha256_prefix": "cc20783c4bca70fc",
+      "note": "Zero-privilege GET check succeeded."
     },
     {
       "portal_id": "PH-PHILGEPS-NOTICES",
@@ -2233,12 +2242,12 @@
         "ASEAN-PBC-2026-002"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://notices.philgeps.gov.ph",
-      "status": "dry_run_scheduled",
-      "http_code": null,
+      "status": "live_public",
+      "http_code": 200,
       "final_url": "https://notices.philgeps.gov.ph",
       "portal_migrated": false,
-      "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "content_sha256_prefix": "f0e8a3ef7af3f589",
+      "note": "Zero-privilege GET check succeeded."
     },
     {
       "portal_id": "PH-PSC-MAIN",
@@ -2251,12 +2260,12 @@
         "ASEAN-PBC-2026-001"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://psc.gov.ph",
-      "status": "dry_run_scheduled",
-      "http_code": null,
+      "status": "login_gated_http_error",
+      "http_code": 403,
       "final_url": "https://psc.gov.ph",
       "portal_migrated": false,
       "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "note": "HTTP error 403: Forbidden"
     },
     {
       "portal_id": "PH-PPP-CENTER",
@@ -2269,12 +2278,12 @@
         "ASEAN-PBC-2026-003"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://ppp.gov.ph",
-      "status": "dry_run_scheduled",
-      "http_code": null,
+      "status": "login_gated_http_error",
+      "http_code": 403,
       "final_url": "https://ppp.gov.ph",
       "portal_migrated": false,
       "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "note": "HTTP error 403: Forbidden"
     },
     {
       "portal_id": "PH-OFFICIAL-GAZETTE",
@@ -2287,12 +2296,12 @@
         "ASEAN-PBC-2026-003"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://www.officialgazette.gov.ph",
-      "status": "dry_run_scheduled",
-      "http_code": null,
+      "status": "login_gated_http_error",
+      "http_code": 403,
       "final_url": "https://www.officialgazette.gov.ph",
       "portal_migrated": false,
       "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "note": "HTTP error 403: Forbidden"
     },
     {
       "portal_id": "SG-GEBIZ",
@@ -2305,12 +2314,12 @@
         "ASEAN-PBC-2026-005"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://www.gebiz.gov.sg/",
-      "status": "dry_run_scheduled",
-      "http_code": null,
+      "status": "live_public",
+      "http_code": 200,
       "final_url": "https://www.gebiz.gov.sg/",
       "portal_migrated": false,
-      "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "content_sha256_prefix": "cfe4c49182b14d62",
+      "note": "Zero-privilege GET check succeeded."
     },
     {
       "portal_id": "SG-SESAMI-TKG",
@@ -2323,12 +2332,12 @@
         "ASEAN-PBC-2026-005"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://swc.sesami.online/login",
-      "status": "dry_run_login_gated",
+      "status": "unreachable_or_timeout",
       "http_code": null,
       "final_url": "https://swc.sesami.online/login",
       "portal_migrated": false,
       "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "note": "Network exception: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
     },
     {
       "portal_id": "SG-SPORTSG",
@@ -2341,12 +2350,12 @@
         "ASEAN-PBC-2026-005"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://www.sportsingapore.gov.sg",
-      "status": "dry_run_scheduled",
-      "http_code": null,
+      "status": "live_public",
+      "http_code": 200,
       "final_url": "https://www.sportsingapore.gov.sg",
       "portal_migrated": false,
-      "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "content_sha256_prefix": "66b2911e62ef35d6",
+      "note": "Zero-privilege GET check succeeded."
     },
     {
       "portal_id": "SG-SSO-SINGA2021",
@@ -2359,12 +2368,12 @@
         "ASEAN-PBC-2026-005"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://sso.agc.gov.sg/Acts-Supp/15-2021/Published/20210802?DocDate=20210802",
-      "status": "dry_run_scheduled",
-      "http_code": null,
+      "status": "login_gated_http_error",
+      "http_code": 403,
       "final_url": "https://sso.agc.gov.sg/Acts-Supp/15-2021/Published/20210802?DocDate=20210802",
       "portal_migrated": false,
       "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "note": "HTTP error 403: Forbidden"
     },
     {
       "portal_id": "ID-JDIH-KEMENKEU",
@@ -2377,12 +2386,12 @@
         "ASEAN-PBC-2026-006"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://jdih.kemenkeu.go.id",
-      "status": "dry_run_scheduled",
-      "http_code": null,
-      "final_url": "https://jdih.kemenkeu.go.id",
+      "status": "live_public",
+      "http_code": 200,
+      "final_url": "https://jdih.kemenkeu.go.id/home",
       "portal_migrated": false,
-      "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "content_sha256_prefix": "7602ccda9ff2bc5c",
+      "note": "Zero-privilege GET check succeeded."
     },
     {
       "portal_id": "VN-VNEPS",
@@ -2395,12 +2404,12 @@
         "ASEAN-PBC-2026-007"
       ],
       "wayback_lookup_url": "https://web.archive.org/web/*/https://muasamcong.mpi.gov.vn",
-      "status": "dry_run_scheduled",
+      "status": "unreachable_or_timeout",
       "http_code": null,
       "final_url": "https://muasamcong.mpi.gov.vn",
       "portal_migrated": false,
       "content_sha256_prefix": null,
-      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+      "note": "Network exception: URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1010)>"
     }
   ]
 }</script>
@@ -2431,13 +2440,15 @@
             ? "<code>login-gated corporate</code>"
             : "<code>public open</code>";
           var statusText = esc(p.status) + (p.http_code ? " (HTTP " + esc(p.http_code) + ")" : "");
+          var hashHtml = p.content_sha256_prefix ? "<br><span style=\"font-size:11px;color:#4a5765;\">SHA-256: <code>" + esc(p.content_sha256_prefix) + "</code></span>" : "";
+          var migHtml = p.portal_migrated ? "<br><span style=\"font-size:11px;color:#7a4306;\">Redirected host</span>" : "";
           var cardsText = Array.isArray(p.linked_cards) ? p.linked_cards.join(", ") : "";
           return "<tr>" +
             "<td><code>" + esc(p.portal_id) + "</code></td>" +
             "<td>" + esc(p.jurisdiction) + " (<code>" + esc(p.iso3) + "</code>)</td>" +
             "<td><strong>" + esc(p.authority) + "</strong><br><a href=\"" + esc(p.url) + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + esc(p.url) + "</a></td>" +
             "<td>" + accessBadge + "</td>" +
-            "<td><code>" + statusText + "</code></td>" +
+            "<td><code>" + statusText + "</code>" + hashHtml + migHtml + "</td>" +
             "<td>" + esc(cardsText) + "<br><a href=\"" + esc(p.wayback_lookup_url) + "\" target=\"_blank\" rel=\"noopener noreferrer\">Wayback Lookup</a></td>" +
           "</tr>";
         }).join("");
