@@ -63,11 +63,17 @@ REQUIRED_FILES = [
     "CITATION.cff",
     "LICENSE",
     "DEPLOY_AND_SWHID_CHECKLIST.md",
+    "ERRATA.md",
     "docs/index.html",
     "register/cards.json",
     "standards/ocds_extension_registry_issue.md",
     "standards/oc4ids_infrastructure_issue.md",
     "tests/validate_register.py",
+    "sentinel/portals.json",
+    "sentinel/check_portals.py",
+    "sentinel/latest_snapshot.json",
+    "docs/sentinel_latest.json",
+    ".github/workflows/weekly_portal_sentinel.yml",
 ] + [f"register/cards/{cid}.md" for cid in EXPECTED_CARD_IDS]
 
 PUBLIC_SCAN_FILES = [
@@ -75,6 +81,7 @@ PUBLIC_SCAN_FILES = [
     "CITATION.cff",
     "LICENSE",
     "DEPLOY_AND_SWHID_CHECKLIST.md",
+    "ERRATA.md",
     "docs/index.html",
     "register/cards.json",
     "standards/ocds_extension_registry_issue.md",
@@ -248,7 +255,7 @@ def check_cards_json(errors: List[str]) -> Dict:
         errors.append("[JSON] register_metadata.orcid must be '0009-0004-3188-8230'")
     if meta.get("external_affiliation") != "":
         errors.append("[JSON] register_metadata.external_affiliation must be strictly blank")
-    if meta.get("last_verified_date") != "2026-12-23":
+    if meta.get("last_verified_date") != "2026-12-31":
         errors.append("[JSON] register_metadata.last_verified_date must be '2026-12-23'")
 
     cards = data.get("cards", [])
@@ -272,7 +279,7 @@ def check_cards_json(errors: List[str]) -> Dict:
             if val is None or val == "" or val == [] or val == {}:
                 errors.append(f"[JSON] Card {rid} missing or empty mandatory field '{field}'")
 
-        if card.get("last_verified_date") != "2026-12-23":
+        if card.get("last_verified_date") != "2026-12-31":
             errors.append(f"[JSON] Card {rid} last_verified_date != 2026-12-23")
 
         jur = card.get("jurisdiction")
@@ -297,7 +304,7 @@ def check_cards_json(errors: List[str]) -> Dict:
 
         dsr = card.get("dsr_metrics", {})
         if rid in {"ASEAN-PBC-2026-001", "ASEAN-PBC-2026-002"}:
-            if dsr.get("n_verified") != 5 or dsr.get("dsr_conservative") != 0.4 or dsr.get("dsr_strict") != 0.6:
+            if dsr.get("n_verified") != 4 or dsr.get("dsr_conservative") != 0.5 or dsr.get("dsr_strict") != 0.5:
                 errors.append(f"[JSON] Card {rid} DSR baseline mismatch: {dsr}")
         else:
             if dsr.get("dsr_conservative") is not None or dsr.get("dsr_strict") is not None:
@@ -325,7 +332,7 @@ def check_markdown_cards(data: Dict, errors: List[str]) -> None:
             f'jurisdiction: "{card["jurisdiction"]}"',
             f'evidentiary_tier: "{card["evidentiary_tier"]}"',
             f'custody_state: "{card["custody_state"]}"',
-            'last_verified_date: "2026-12-23"',
+            'last_verified_date: "2026-12-31"',
             "## OC4IDS 0.9 Extension Mapping",
             "## Falsification and Update Trigger",
             "## Non-Legal Academic Disclaimer",
@@ -397,6 +404,8 @@ def check_html_and_js(data: Dict, errors: List[str]) -> None:
         "OC4IDS 0.9 Extension Mapping",
         "Peer Verification &amp; Errata Protocol",
         "Non-Legal Academic Disclaimer",
+        "11-Portal Statutory Sentinel &amp; 2027 Watchlist",
+        "Pre-Registered 2027 Empirical Watchlist",
     ]
     for token in required_ui_tokens:
         if token not in html:
@@ -431,7 +440,7 @@ def check_frozen_facts(errors: List[str]) -> None:
 
     frozen_phrases = [
         "no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles",
-        "a 15-month maintenance tender in 2026",
+        "15-month interim maintenance contract",
         "1,620-hectare semiconductor and advanced-manufacturing hub",
         "no binding agreement and no letter of intent",
         "December 5, 2023",

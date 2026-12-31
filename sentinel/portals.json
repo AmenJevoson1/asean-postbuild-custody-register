@@ -1,0 +1,141 @@
+{
+  "sentinel_version": "1.0.0",
+  "description": "Zero-privilege official procurement and statutory portal watchlist for ASEAN Post-Build Custody anti-link-rot and portal-migration monitoring.",
+  "portals": [
+    {
+      "portal_id": "PH-BCDA-MAIN",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "authority": "Bases Conversion and Development Authority (BCDA)",
+      "role": "Landholding authority and interim O&M procuring entity for New Clark City sports precinct",
+      "url": "https://bcda.gov.ph",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-001",
+        "ASEAN-PBC-2026-002",
+        "ASEAN-PBC-2026-004"
+      ]
+    },
+    {
+      "portal_id": "PH-PHILGEPS-NOTICES",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "authority": "Philippine Government Electronic Procurement System (PhilGEPS)",
+      "role": "National public procurement solicitation and award notice ledger",
+      "url": "https://notices.philgeps.gov.ph",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-001",
+        "ASEAN-PBC-2026-002"
+      ]
+    },
+    {
+      "portal_id": "PH-PSC-MAIN",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "authority": "Philippine Sports Commission (PSC)",
+      "role": "Designated public sports operator and BCDA-PSC JTWG counterparty",
+      "url": "https://psc.gov.ph",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-001"
+      ]
+    },
+    {
+      "portal_id": "PH-PPP-CENTER",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "authority": "Public-Private Partnership (PPP) Center of the Philippines",
+      "role": "Statutory host of RA 11966 (PPP Code) and April 2024 IRR",
+      "url": "https://ppp.gov.ph",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-003"
+      ]
+    },
+    {
+      "portal_id": "PH-OFFICIAL-GAZETTE",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "authority": "Official Gazette of the Republic of the Philippines",
+      "role": "Primary statutory gazette hosting RA 11966",
+      "url": "https://www.officialgazette.gov.ph",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-003"
+      ]
+    },
+    {
+      "portal_id": "SG-GEBIZ",
+      "jurisdiction": "Singapore",
+      "iso3": "SGP",
+      "authority": "Singapore Government Electronic Business (GeBIZ)",
+      "role": "Public procurement portal for statutory board Sport Singapore (SportSG)",
+      "url": "https://www.gebiz.gov.sg/",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-005"
+      ]
+    },
+    {
+      "portal_id": "SG-SESAMI-TKG",
+      "jurisdiction": "Singapore",
+      "iso3": "SGP",
+      "authority": "The Kallang Group Pte. Ltd. (formerly KASM) via SESAMi World Connect 2.0",
+      "role": "Login-gated private corporate e-procurement portal creating post-handover legal-entity portal split",
+      "url": "https://swc.sesami.online/login",
+      "access_model": "login_gated_corporate",
+      "linked_cards": [
+        "ASEAN-PBC-2026-005"
+      ]
+    },
+    {
+      "portal_id": "SG-SPORTSG",
+      "jurisdiction": "Singapore",
+      "iso3": "SGP",
+      "authority": "Sport Singapore (SportSG)",
+      "role": "Statutory board resuming custody of Singapore Sports Hub precinct",
+      "url": "https://www.sportsingapore.gov.sg",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-005"
+      ]
+    },
+    {
+      "portal_id": "SG-SSO-SINGA2021",
+      "jurisdiction": "Singapore",
+      "iso3": "SGP",
+      "authority": "Singapore Statutes Online (Attorney-General's Chambers)",
+      "role": "Statutory baseline for SINGA 2021 (Act 15 of 2021) Section 11(4) capital-borrowing boundary",
+      "url": "https://sso.agc.gov.sg/Acts-Supp/15-2021/Published/20210802?DocDate=20210802",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-005"
+      ]
+    },
+    {
+      "portal_id": "ID-JDIH-KEMENKEU",
+      "jurisdiction": "Indonesia",
+      "iso3": "IDN",
+      "authority": "Ministry of Finance of the Republic of Indonesia (JDIH Kemenkeu)",
+      "role": "Official regulatory database hosting PMK No. 89/2023 sovereign guarantee framework",
+      "url": "https://jdih.kemenkeu.go.id",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-006"
+      ]
+    },
+    {
+      "portal_id": "VN-VNEPS",
+      "jurisdiction": "Vietnam",
+      "iso3": "VNM",
+      "authority": "Vietnam National E-Procurement System (Ministry of Planning and Investment)",
+      "role": "National procurement portal tracked for Fall 2027 urban rail O&M coding",
+      "url": "https://muasamcong.mpi.gov.vn",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-007"
+      ]
+    }
+  ]
+}

@@ -7,7 +7,7 @@ evidentiary_tier: "Verified public procurement record (2019-2026; contracts, ten
 tier_code: "Tier 1"
 custody_state: "Declared-Unbound"
 observation_window: "2026-12"
-last_verified_date: "2026-12-23"
+last_verified_date: "2026-12-31"
 maintainer: "Amen Jevoson (Independent Researcher, ORCID: 0009-0004-3188-8230)"
 license: "CC-BY-4.0"
 ---
@@ -24,7 +24,7 @@ license: "CC-BY-4.0"
 | `observation_window` | 2026-12 |
 | `linked_ledger_ids` | `NCC-2026-12`, `ASEAN-PHL-01` |
 | `errata_verification_status` | Tier 1 non-binding status verified from December 2026 BCDA public record; open for documented updates whenever any signed legal or procurement instrument is published. |
-| `last_verified_date` | `2026-12-23` |
+| `last_verified_date` | `2026-12-31` |
 
 ## Executive Summary
 
@@ -77,7 +77,7 @@ Public agencies, Supreme Audit Institutions, procurement portal administrators, 
 ## Reproducible Citation
 
 **APA**:
-> Jevoson, A. (2026). ASEAN-PBC-2026-004: Co-Located Pax Silica Industrial Hub at New Clark City (1,620-Hectare Semiconductor and Advanced-Manufacturing Hub) [Record card]. *ASEAN Post-Build Custody & Silence Register*. ORCID: 0009-0004-3188-8230. Last verified 2026-12-23.
+> Jevoson, A. (2026). ASEAN-PBC-2026-004: Co-Located Pax Silica Industrial Hub at New Clark City (1,620-Hectare Semiconductor and Advanced-Manufacturing Hub) [Record card]. *ASEAN Post-Build Custody & Silence Register*. ORCID: 0009-0004-3188-8230. Last verified 2026-12-31.
 
 **BibTeX**:
 ```bibtex
@@ -86,7 +86,7 @@ Public agencies, Supreme Audit Institutions, procurement portal administrators, 
   title        = {ASEAN-PBC-2026-004: Co-Located Pax Silica Industrial Hub at New Clark City (1,620-Hectare Semiconductor and Advanced-Manufacturing Hub)},
   howpublished = {ASEAN Post-Build Custody \& Silence Register},
   year         = {2026},
-  note         = {ORCID: 0009-0004-3188-8230; Last verified: 2026-12-23; License: CC-BY-4.0}
+  note         = {ORCID: 0009-0004-3188-8230; Last verified: 2026-12-31; License: CC-BY-4.0}
 }
 ```
 

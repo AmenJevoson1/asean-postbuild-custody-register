@@ -7,7 +7,7 @@ evidentiary_tier: "Verified public procurement record (2019-2026; contracts, ten
 tier_code: "Tier 1"
 custody_state: "Statutory-Baseline"
 observation_window: "2023-12-05 / 2024-04-06 onward"
-last_verified_date: "2026-12-23"
+last_verified_date: "2026-12-31"
 maintainer: "Amen Jevoson (Independent Researcher, ORCID: 0009-0004-3188-8230)"
 license: "CC-BY-4.0"
 ---
@@ -24,7 +24,7 @@ license: "CC-BY-4.0"
 | `observation_window` | 2023-12-05 / 2024-04-06 onward |
 | `linked_ledger_ids` | `NCC-2023`, `NCC-2024`, `ASEAN-PHL-01` |
 | `errata_verification_status` | Statutory enactment (Dec 5, 2023) and IRR effective date (Apr 6, 2024) verified from official gazette and PPP Center releases; open for legal citation updates or subsequent IRR amendments. |
-| `last_verified_date` | `2026-12-23` |
+| `last_verified_date` | `2026-12-31` |
 
 ## Executive Summary
 
@@ -78,7 +78,7 @@ Public agencies, Supreme Audit Institutions, procurement portal administrators, 
 ## Reproducible Citation
 
 **APA**:
-> Jevoson, A. (2026). ASEAN-PBC-2026-003: Republic Act No. 11966 (PPP Code of the Philippines) and Implementing Rules and Regulations (Private-PPP Perimeter vs. Public-to-Public Boundary) [Record card]. *ASEAN Post-Build Custody & Silence Register*. ORCID: 0009-0004-3188-8230. Last verified 2026-12-23.
+> Jevoson, A. (2026). ASEAN-PBC-2026-003: Republic Act No. 11966 (PPP Code of the Philippines) and Implementing Rules and Regulations (Private-PPP Perimeter vs. Public-to-Public Boundary) [Record card]. *ASEAN Post-Build Custody & Silence Register*. ORCID: 0009-0004-3188-8230. Last verified 2026-12-31.
 
 **BibTeX**:
 ```bibtex
@@ -87,7 +87,7 @@ Public agencies, Supreme Audit Institutions, procurement portal administrators, 
   title        = {ASEAN-PBC-2026-003: Republic Act No. 11966 (PPP Code of the Philippines) and Implementing Rules and Regulations (Private-PPP Perimeter vs. Public-to-Public Boundary)},
   howpublished = {ASEAN Post-Build Custody \& Silence Register},
   year         = {2026},
-  note         = {ORCID: 0009-0004-3188-8230; Last verified: 2026-12-23; License: CC-BY-4.0}
+  note         = {ORCID: 0009-0004-3188-8230; Last verified: 2026-12-31; License: CC-BY-4.0}
 }
 ```
 

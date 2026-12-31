@@ -4,7 +4,7 @@
 
 - **Maintainer**: Amen Jevoson (Independent Researcher; ORCID: [0009-0004-3188-8230](https://orcid.org/0009-0004-3188-8230))
 - **Live Observatory Interface**: `docs/index.html` (GitHub Pages ready: `https://amenjevoson1.github.io/asean-postbuild-custody-register/`)
-- **Last Verified Date**: `2026-12-23`
+- **Last Verified Date**: `2026-12-31`
 - **Licensing**: Dual license (`CC-BY-4.0` for register cards, datasets, and documentation; `Apache-2.0` for static web interface and validation scripts)
 - **Software Heritage Archival (ISO/IEC 18670)**: `[swh:1:snp:014918fed670b3300d95791e63d53c49fd8f9e33_VIA_ARCHIVE_SOFTWAREHERITAGE_ORG]`
 
@@ -30,11 +30,11 @@ Standard procurement logs discard empty operating years as missing data. This re
 
 ### Dual-Metric DSR Baseline (New Clark City Tier 1 Panel, 2019-2026)
 
-Across the five verified annual O&M windows for the New Clark City Athletics Stadium and Aquatics Center (`2021`, `2023`, `2024`, `2025`, `2026`; `N_verified = 5`), calendar years `2020` (uncoded post-Games transition) and `2022` (uncoded continuous-contract rollover under the 2021 18-month maintenance contract) stay excluded rather than interpolated:
+Across the four verified annual O&M windows for the New Clark City Athletics Stadium and Aquatics Center (`2021`, `2023`, `2025`, `2026`; `N_verified = 4`), calendar years `2020` (uncoded post-Games transition), `2022` (uncoded continuous-contract rollover under the 2021 18-month maintenance contract), and `2024` (uncoded interim window pending primary completed-award verification) stay excluded rather than interpolated:
 
-- **Conservative Portal-Activity DSR (`DSR_conservative`)**: `2 / 4 = 0.50` (40.0%, covering `Portal-Silent` years `2023` and `2025`).
-- **Strict Completed-Award DSR (`DSR_strict`)**: `3 / 5 = 0.60` (60.0%, covering `2023`, `2025`, and `2026`, where public filings show strictly a 15-month maintenance tender in 2026 rather than a completed contract award).
-- **Unclosed-Custody Ratio**: `5 / 5 = 1.00` (100.0%, zero `Audited-Closed` windows).
+- **Conservative Portal-Activity DSR (`DSR_conservative`)**: `2 / 4 = 0.50` (50.0%, covering `Portal-Silent` years `2023` and `2025`).
+- **Strict Completed-Award DSR (`DSR_strict`)**: `2 / 4 = 0.50` (50.0%, covering `Portal-Silent` years `2023` and `2025`; primary BCDA Notice of Award, Contract, and Notice to Proceed filings verify a 15-month interim maintenance contract under `BG2026-236`, awarded April 27, 2026 to `SAA SKY BUILDERS ONE PERSON CORPORATION` for May 15, 2026 to August 14, 2027, leaving permanent custody `Interim-Unclosed`).
+- **Unclosed-Custody Ratio**: `4 / 4 = 1.00` (100.0%, zero `Audited-Closed` windows).
 
 ---
 
@@ -113,3 +113,13 @@ python3 tests/validate_register.py
 Cite this register using `CITATION.cff`:
 
 > Jevoson, A. (2026). *ASEAN Post-Build Custody & Silence Register* [Open-verification dataset and static observatory]. Independent Researcher. ORCID: 0009-0004-3188-8230. Licenses: CC-BY-4.0 (data and documentation) and Apache-2.0 (software).
+
+## 6. Persistent Archives and Companion Outputs (6 DOIs)
+
+- **ASEAN Post-Build Custody Register (Release 1.0.0)**: `https://doi.org/10.5281/zenodo.25680059`
+- **Clean-Ledger Trilemma Replication (Release 1.0.0)**: `https://doi.org/10.5281/zenodo.25680084`
+- **OC4IDS Post-Build Custody Extension (Release 1.0.0)**: `https://doi.org/10.5281/zenodo.25680106` (RFC `#529`: `https://github.com/open-contracting/infrastructure/issues/529`)
+- **Post-Completion Procurement Perimeters Technical Note (UNCITRAL A/CN.9/1257)**: `https://doi.org/10.5281/zenodo.25789514`
+- **Bilateral Moral Hazard Working Paper (ICBHE)**: `https://doi.org/10.5281/zenodo.25789516`
+- **Pre-Registered 2027 Forecast and Coding Protocol (OSF)**: `https://doi.org/10.17605/OSF.IO/5P6QV`
+- **Public Revision Log**: See [`ERRATA.md`](ERRATA.md).

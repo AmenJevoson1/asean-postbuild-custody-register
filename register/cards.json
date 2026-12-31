@@ -7,7 +7,7 @@
     "orcid": "0009-0004-3188-8230",
     "orcid_url": "https://orcid.org/0009-0004-3188-8230",
     "external_affiliation": "",
-    "last_verified_date": "2026-12-23",
+    "last_verified_date": "2026-12-31",
     "data_license": "CC-BY-4.0",
     "code_license": "Apache-2.0",
     "oc4ids_compatibility": "0.9",
@@ -24,21 +24,21 @@
       "verified_annual_windows": [
         "2021",
         "2023",
-        "2024",
         "2025",
         "2026"
       ],
       "uncoded_non_interpolated_years": {
         "2020": "Explicitly uncoded post-Games transition year; excluded from annual DSR denominator without interpolation.",
-        "2022": "Explicitly uncoded continuous-contract rollover window covered under the 2021 18-month maintenance contract; excluded from annual DSR denominator without interpolation."
+        "2022": "Explicitly uncoded continuous-contract rollover window covered under the 2021 18-month maintenance contract; excluded from annual DSR denominator without interpolation.",
+        "2024": "Explicitly uncoded interim calendar year pending primary completed-award verification on public portals; excluded from annual DSR denominator without interpolation."
       },
-      "n_verified": 5,
+      "n_verified": 4,
       "portal_silent_years": [
         "2023",
         "2025"
       ],
-      "dsr_conservative": 0.4,
-      "dsr_strict": 0.6,
+      "dsr_conservative": 0.5,
+      "dsr_strict": 0.5,
       "unclosed_custody_ratio": 1.0,
       "portal_silent_definition": "no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles"
     }
@@ -105,8 +105,8 @@
         },
         {
           "period": "2024",
-          "classification": "VERIFIED_CONTRACT_AWARD / Interim-Unclosed",
-          "note": "Explicitly uncoded interim calendar year pending primary completed-award verification on public portals; excluded from DSR denominator without interpolation."
+          "classification": "UNCODED / INTERIM-UNVERIFIED (Excluded from DSR denominator)",
+          "note": "Explicitly uncoded 2024 interim window pending primary award verification on public portals; excluded from DSR denominator without interpolation."
         },
         {
           "period": "2025",
@@ -124,7 +124,7 @@
           "note": "Public procurement filings record a Feb 2026 re-advertised 15-month maintenance tender (Project ID BG2026-236), classified strictly as an open tender solicitation rather than a completed contract award."
         }
       ],
-      "observed_boundary_gap": "When the temporary 30th SEA Games organizing committee dissolved after December 2019, physical asset stewardship stayed on BCDA-held land without a closed public-to-public (P2P) operating transfer or dedicated multi-year recurring operating appropriation. Over 2021-2026, short-term upkeep contracts (2021 18-month contract; uncoded 2024 interim window (pending primary completed-award verification), and 15-month contract), an open 15-month maintenance tender in 2026, and a non-binding December 2025 BCDA-PSC JTWG memorandum kept the precinct in an unclosed custody state (Unclosed-Custody Ratio: 5/5 = 1.00 across verified annual windows). No unverified monetary values are recorded.",
+      "observed_boundary_gap": "When the temporary 30th SEA Games organizing committee dissolved after December 2019, physical asset stewardship stayed on BCDA-held land without a closed public-to-public (P2P) operating transfer or dedicated multi-year recurring operating appropriation. Over 2021-2026, short-term upkeep (an 18-month maintenance contract in 2021 alongside an uncoded 2024 interim window pending primary award verification), a 15-month interim maintenance contract under BG2026-236 (awarded April 27, 2026 to SAA SKY BUILDERS ONE PERSON CORPORATION for May 15, 2026 to August 14, 2027), and a non-binding December 2025 BCDA-PSC JTWG memorandum kept the precinct in an unclosed custody state (Unclosed-Custody Ratio: 4/4 = 1.00 across verified annual windows). No unverified monetary values are recorded.",
       "oc4ids_mapped_objects": {
         "core_oc4ids_alignment": "Maps alongside existing OC4IDS 0.9 completion (completion/endDate: 2019-12), projectStatus (maintenance), parties, and contractingProcesses without modifying core fields.",
         "additive_objects": [
@@ -135,11 +135,11 @@
       },
       "dsr_metrics": {
         "applicability": "computed",
-        "n_verified": 5,
-        "dsr_conservative": 0.4,
-        "dsr_strict": 0.6,
+        "n_verified": 4,
+        "dsr_conservative": 0.5,
+        "dsr_strict": 0.5,
         "unclosed_custody_ratio": 1.0,
-        "note": "Computed across 4 verified annual O&M windows (2021, 2023, 2025, 2026). Calendar years 2020 (uncoded), 2022 (uncoded continuous-contract rollover from the Dec 2021 18-month award), and 2024 (uncoded interim year pending primary award verification) remain outside N_verified. Milestone rows (2019-12, 2025-12) remain outside annual DSR denominators."
+        "note": "DSR_conservative = 2 / 4 = 0.50 (2023 and 2025 Portal-Silent); DSR_strict = 2 / 4 = 0.50 after primary Notice of Award, Contract, and Notice to Proceed records verified the 15-month interim maintenance contract under BG2026-236 (awarded April 27, 2026; term May 15, 2026 to August 14, 2027). Unobserved 2020, continuous-contract rollover 2022, and interim 2024 remain uncoded."
       },
       "falsification_or_update_trigger": "Reclassify to Audited-Closed if BCDA and PSC (or a designated statutory public operator) publish an executed permanent custody transfer deed backed by a recurring multi-year operating budget line item verified in the General Appropriations Act and Commission on Audit (COA) annual reports; update 2026 from VERIFIED_TENDER_SOLICITATION to VERIFIED_CONTRACT_AWARD if an official Notice of Award and executed contract for the 2026 15-month maintenance tender appear on PhilGEPS or BCDA portals.",
       "errata_verification_status": "Tier 1 baseline verified from public procurement and agency records (2019-2026); open for documented agency, COA, or peer errata and Wayback Machine timestamp attachment.",
@@ -153,7 +153,7 @@
         "NCC-2026",
         "ASEAN-PHL-01"
       ],
-      "last_verified_date": "2026-12-23",
+      "last_verified_date": "2026-12-31",
       "non_legal_disclaimer": "Academic and open-data record compiled solely from public filings; does not constitute legal advice or allege misconduct. Documented errata from agencies, auditors, and researchers are welcomed."
     },
     {
@@ -165,7 +165,7 @@
       "asset_or_instrument": "New Clark City Sports Precinct Portal-Silent Annual Windows (2023 and 2025 Observability Record)",
       "evidentiary_tier": "Verified public procurement record (2019-2026; contracts, tenders, and silent windows)",
       "custody_state": "Portal-Silent",
-      "summary": "Isolates the two verified Portal-Silent operating years (2023 and 2025) on public procurement portals for the New Clark City Athletics Stadium and Aquatics Center. Treats portal absence as an explicit observability category rather than missing data and records both conservative (0.50) and strict completed-award (0.75) Documentary Silence Ratio (DSR) bounds.",
+      "summary": "Isolates the two verified Portal-Silent operating years (2023 and 2025) on public procurement portals for the New Clark City Athletics Stadium and Aquatics Center. Treats portal absence as an explicit observability category rather than missing data and records unified conservative (0.50) and strict completed-award (0.50) Documentary Silence Ratio (DSR) metrics following verification of the April 27, 2026 BG2026-236 interim contract award.",
       "statutory_or_portal_sources": [
         {
           "authority": "Philippine Government Electronic Procurement System (PhilGEPS)",
@@ -177,7 +177,7 @@
         {
           "authority": "Bases Conversion and Development Authority (BCDA)",
           "portal_or_gazette": "BCDA Bids and Awards Public Archive (2023 and 2025)",
-          "document_scope": "Corroborating portal check showing no verifiable completed contract awards in 2023 and 2025, distinct from the verified Dec 2021 18-month O&M award (Jan 2022-Jun 2023) and the Feb 2026 re-advertised 15-month maintenance tender (BG2026-236).",
+          "document_scope": "Corroborating portal check showing no verifiable completed contract awards in 2023 and 2025, distinct from the Dec 2021 18-month O&M award (Jan 2022-Jun 2023) and the 15-month interim maintenance contract under BG2026-236 (awarded Apr 27, 2026; term May 15, 2026 to Aug 14, 2027).",
           "official_url": "https://bcda.gov.ph",
           "wayback_status": "Pending pre-release Wayback Machine capture (checklist IDs WB-PHL-03, WB-PHL-06)"
         }
@@ -196,10 +196,10 @@
         {
           "period": "2026 (Sensitivity Comparison)",
           "classification": "VERIFIED_TENDER_SOLICITATION / Interim-Unclosed",
-          "note": "Public records show a 15-month maintenance tender in 2026 rather than a completed contract award; excluded from conservative Portal-Silent count (2/4 = 0.50) and included in strict completed-award DSR (3/5 = 0.60)."
+          "note": "Public records show a 15-month maintenance tender in 2026 rather than a completed contract award; excluded from conservative Portal-Silent count (2/4 = 0.50) and included in strict completed-award DSR (3/4 = 0.75)."
         }
       ],
-      "observed_boundary_gap": "In standard procurement databases, an empty award ledger during an active operating year is indistinguishable from uncollected data. In 2023 and 2025, public portals for the New Clark City sports precinct show no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles. Separating completed awards (2021, 2024), open solicitations (a 15-month maintenance tender in 2026), uncoded transition or rollover years (2020, 2022), and Portal-Silent windows (2023, 2025) makes disclosure gaps reproducible without inferring motive or fabricating outlays.",
+      "observed_boundary_gap": "In standard procurement databases, an empty award ledger during an active operating year is indistinguishable from uncollected data. In 2023 and 2025, public portals for the New Clark City sports precinct show no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles. Separating completed awards (2021 and the 15-month interim maintenance contract under BG2026-236 in 2026), uncoded transition, rollover, or interim years (2020, 2022, 2024), and Portal-Silent windows (2023, 2025) makes disclosure gaps reproducible without inferring motive or fabricating outlays.",
       "oc4ids_mapped_objects": {
         "core_oc4ids_alignment": "Complements core OC4IDS 0.9 contractingProcesses, where an empty array alone cannot distinguish uncollected data, failed bidding, open solicitations, and verified portal absence.",
         "additive_objects": [
@@ -209,11 +209,11 @@
       },
       "dsr_metrics": {
         "applicability": "computed",
-        "n_verified": 5,
-        "dsr_conservative": 0.4,
-        "dsr_strict": 0.6,
+        "n_verified": 4,
+        "dsr_conservative": 0.5,
+        "dsr_strict": 0.5,
         "unclosed_custody_ratio": 1.0,
-        "note": "DSR_conservative = 2 / 4 = 0.50 (2023, 2025 Portal-Silent); DSR_strict = 3 / 4 = 0.75 (2023, 2025, plus 2026 open maintenance tender without completed award). Unobserved 2020 and continuous-contract rollover 2022 remain uncoded."
+        "note": "DSR_conservative = 2 / 4 = 0.50 (2023 and 2025 Portal-Silent); DSR_strict = 2 / 4 = 0.50 after primary Notice of Award, Contract, and Notice to Proceed records verified the 15-month interim maintenance contract under BG2026-236 (awarded April 27, 2026; term May 15, 2026 to August 14, 2027). Unobserved 2020, continuous-contract rollover 2022, and interim 2024 remain uncoded."
       },
       "falsification_or_update_trigger": "Reclassify either 2023 or 2025 from Portal-Silent to Interim-Unclosed (and lower DSR_conservative accordingly) if a primary PhilGEPS Notice of Award, BCDA executed maintenance contract, or COA-verified multi-year contract extension covering that full calendar year is published with verifiable identifiers.",
       "errata_verification_status": "Tier 1 observability record verified from public portal queries (2023 and 2025); open for documented agency or peer errata submitting overlooked completed award notices.",
@@ -222,7 +222,7 @@
         "NCC-2025",
         "NCC-2026"
       ],
-      "last_verified_date": "2026-12-23",
+      "last_verified_date": "2026-12-31",
       "non_legal_disclaimer": "Academic and open-data record compiled solely from public filings; does not constitute legal advice or allege misconduct. Portal-Silent records observable absence of verifiable completed awards without inferring intent."
     },
     {
@@ -286,7 +286,7 @@
         "NCC-2024",
         "ASEAN-PHL-01"
       ],
-      "last_verified_date": "2026-12-23",
+      "last_verified_date": "2026-12-31",
       "non_legal_disclaimer": "Academic and open-data statutory reference compiled from public legislation; does not constitute legal advice or a formal statutory interpretation."
     },
     {
@@ -338,7 +338,7 @@
         "NCC-2026-12",
         "ASEAN-PHL-01"
       ],
-      "last_verified_date": "2026-12-23",
+      "last_verified_date": "2026-12-31",
       "non_legal_disclaimer": "Academic and open-data record compiled solely from public disclosures; does not constitute legal or investment advice and does not imply impropriety regarding corridor planning discussions."
     },
     {
@@ -418,7 +418,7 @@
       "linked_ledger_ids": [
         "ASEAN-SGP-01"
       ],
-      "last_verified_date": "2026-12-23",
+      "last_verified_date": "2026-12-31",
       "non_legal_disclaimer": "Academic and open-data statutory milestone record compiled solely from public official releases; does not constitute legal advice or allege fiscal irregularity."
     },
     {
@@ -469,7 +469,7 @@
       "linked_ledger_ids": [
         "ASEAN-IDN-01"
       ],
-      "last_verified_date": "2026-12-23",
+      "last_verified_date": "2026-12-31",
       "non_legal_disclaimer": "Academic and open-data statutory milestone record compiled solely from public regulatory publications; does not constitute legal, credit, or sovereign-risk advice."
     },
     {
@@ -520,7 +520,7 @@
       "linked_ledger_ids": [
         "ASEAN-VNM-01"
       ],
-      "last_verified_date": "2026-12-23",
+      "last_verified_date": "2026-12-31",
       "non_legal_disclaimer": "Academic and open-data institutional milestone record compiled solely from public notices; does not constitute legal advice or allege administrative misconduct."
     },
     {
@@ -596,7 +596,7 @@
         "ASEAN-SGP-01",
         "WB-SGP-02"
       ],
-      "last_verified_date": "2026-12-23",
+      "last_verified_date": "2026-12-31",
       "non_legal_disclaimer": "Academic and open-data regional monitoring baseline compiled solely from public official releases; does not constitute legal or policy advice and implies no sovereign fiscal commitment."
     }
   ]

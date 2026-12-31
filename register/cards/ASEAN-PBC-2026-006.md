@@ -7,7 +7,7 @@ evidentiary_tier: "Documented statutory milestone only (tender-level coding in F
 tier_code: "Tier 2"
 custody_state: "Statutory-Baseline"
 observation_window: "2023 statutory instrument onward"
-last_verified_date: "2026-12-23"
+last_verified_date: "2026-12-31"
 maintainer: "Amen Jevoson (Independent Researcher, ORCID: 0009-0004-3188-8230)"
 license: "CC-BY-4.0"
 ---
@@ -24,7 +24,7 @@ license: "CC-BY-4.0"
 | `observation_window` | 2023 statutory instrument onward |
 | `linked_ledger_ids` | `ASEAN-IDN-01` |
 | `errata_verification_status` | Tier 2 statutory milestone verified from Ministry of Finance regulatory publication (PMK No. 89/2023); tender-level coding pending Fall 2027. Welcomes documented regulatory or audit errata. |
-| `last_verified_date` | `2026-12-23` |
+| `last_verified_date` | `2026-12-31` |
 
 ## Executive Summary
 
@@ -77,7 +77,7 @@ Public agencies, Supreme Audit Institutions, procurement portal administrators, 
 ## Reproducible Citation
 
 **APA**:
-> Jevoson, A. (2026). ASEAN-PBC-2026-006: Jakarta-Bandung High-Speed Rail Sovereign Guarantee Routing under Ministry of Finance Regulation PMK No. 89/2023 via PT KAI [Record card]. *ASEAN Post-Build Custody & Silence Register*. ORCID: 0009-0004-3188-8230. Last verified 2026-12-23.
+> Jevoson, A. (2026). ASEAN-PBC-2026-006: Jakarta-Bandung High-Speed Rail Sovereign Guarantee Routing under Ministry of Finance Regulation PMK No. 89/2023 via PT KAI [Record card]. *ASEAN Post-Build Custody & Silence Register*. ORCID: 0009-0004-3188-8230. Last verified 2026-12-31.
 
 **BibTeX**:
 ```bibtex
@@ -86,7 +86,7 @@ Public agencies, Supreme Audit Institutions, procurement portal administrators, 
   title        = {ASEAN-PBC-2026-006: Jakarta-Bandung High-Speed Rail Sovereign Guarantee Routing under Ministry of Finance Regulation PMK No. 89/2023 via PT KAI},
   howpublished = {ASEAN Post-Build Custody \& Silence Register},
   year         = {2026},
-  note         = {ORCID: 0009-0004-3188-8230; Last verified: 2026-12-23; License: CC-BY-4.0}
+  note         = {ORCID: 0009-0004-3188-8230; Last verified: 2026-12-31; License: CC-BY-4.0}
 }
 ```
 

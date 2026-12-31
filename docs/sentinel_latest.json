@@ -1,0 +1,219 @@
+{
+  "sentinel_version": "1.0.0",
+  "generated_at_utc": "2026-12-29T11:56:31Z",
+  "mode": "dry_run",
+  "summary": {
+    "total_portals": 11,
+    "status_counts": {
+      "dry_run_scheduled": 10,
+      "dry_run_login_gated": 1
+    },
+    "portal_migrated_ids": [],
+    "login_gated_corporate_ids": [
+      "SG-SESAMI-TKG"
+    ]
+  },
+  "portals": [
+    {
+      "portal_id": "PH-BCDA-MAIN",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "authority": "Bases Conversion and Development Authority (BCDA)",
+      "url": "https://bcda.gov.ph",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-001",
+        "ASEAN-PBC-2026-002",
+        "ASEAN-PBC-2026-004"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://bcda.gov.ph",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://bcda.gov.ph",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "PH-PHILGEPS-NOTICES",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "authority": "Philippine Government Electronic Procurement System (PhilGEPS)",
+      "url": "https://notices.philgeps.gov.ph",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-001",
+        "ASEAN-PBC-2026-002"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://notices.philgeps.gov.ph",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://notices.philgeps.gov.ph",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "PH-PSC-MAIN",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "authority": "Philippine Sports Commission (PSC)",
+      "url": "https://psc.gov.ph",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-001"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://psc.gov.ph",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://psc.gov.ph",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "PH-PPP-CENTER",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "authority": "Public-Private Partnership (PPP) Center of the Philippines",
+      "url": "https://ppp.gov.ph",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-003"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://ppp.gov.ph",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://ppp.gov.ph",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "PH-OFFICIAL-GAZETTE",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "authority": "Official Gazette of the Republic of the Philippines",
+      "url": "https://www.officialgazette.gov.ph",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-003"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://www.officialgazette.gov.ph",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://www.officialgazette.gov.ph",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "SG-GEBIZ",
+      "jurisdiction": "Singapore",
+      "iso3": "SGP",
+      "authority": "Singapore Government Electronic Business (GeBIZ)",
+      "url": "https://www.gebiz.gov.sg/",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-005"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://www.gebiz.gov.sg/",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://www.gebiz.gov.sg/",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "SG-SESAMI-TKG",
+      "jurisdiction": "Singapore",
+      "iso3": "SGP",
+      "authority": "The Kallang Group Pte. Ltd. (formerly KASM) via SESAMi World Connect 2.0",
+      "url": "https://swc.sesami.online/login",
+      "access_model": "login_gated_corporate",
+      "linked_cards": [
+        "ASEAN-PBC-2026-005"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://swc.sesami.online/login",
+      "status": "dry_run_login_gated",
+      "http_code": null,
+      "final_url": "https://swc.sesami.online/login",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "SG-SPORTSG",
+      "jurisdiction": "Singapore",
+      "iso3": "SGP",
+      "authority": "Sport Singapore (SportSG)",
+      "url": "https://www.sportsingapore.gov.sg",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-005"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://www.sportsingapore.gov.sg",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://www.sportsingapore.gov.sg",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "SG-SSO-SINGA2021",
+      "jurisdiction": "Singapore",
+      "iso3": "SGP",
+      "authority": "Singapore Statutes Online (Attorney-General's Chambers)",
+      "url": "https://sso.agc.gov.sg/Acts-Supp/15-2021/Published/20210802?DocDate=20210802",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-005"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://sso.agc.gov.sg/Acts-Supp/15-2021/Published/20210802?DocDate=20210802",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://sso.agc.gov.sg/Acts-Supp/15-2021/Published/20210802?DocDate=20210802",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "ID-JDIH-KEMENKEU",
+      "jurisdiction": "Indonesia",
+      "iso3": "IDN",
+      "authority": "Ministry of Finance of the Republic of Indonesia (JDIH Kemenkeu)",
+      "url": "https://jdih.kemenkeu.go.id",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-006"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://jdih.kemenkeu.go.id",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://jdih.kemenkeu.go.id",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "VN-VNEPS",
+      "jurisdiction": "Vietnam",
+      "iso3": "VNM",
+      "authority": "Vietnam National E-Procurement System (Ministry of Planning and Investment)",
+      "url": "https://muasamcong.mpi.gov.vn",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-007"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://muasamcong.mpi.gov.vn",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://muasamcong.mpi.gov.vn",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    }
+  ]
+}

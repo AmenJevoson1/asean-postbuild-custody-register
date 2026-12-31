@@ -7,7 +7,7 @@ evidentiary_tier: "Documented statutory milestone only (tender-level coding in F
 tier_code: "Tier 2"
 custody_state: "Statutory-Baseline"
 observation_window: "Multi-year post-completion handover milestones (through 2026)"
-last_verified_date: "2026-12-23"
+last_verified_date: "2026-12-31"
 maintainer: "Amen Jevoson (Independent Researcher, ORCID: 0009-0004-3188-8230)"
 license: "CC-BY-4.0"
 ---
@@ -24,7 +24,7 @@ license: "CC-BY-4.0"
 | `observation_window` | Multi-year post-completion handover milestones (through 2026) |
 | `linked_ledger_ids` | `ASEAN-VNM-01` |
 | `errata_verification_status` | Tier 2 institutional milestone verified from public municipal and transport notices; tender-level coding pending Fall 2027. Welcomes documented public-record errata. |
-| `last_verified_date` | `2026-12-23` |
+| `last_verified_date` | `2026-12-31` |
 
 ## Executive Summary
 
@@ -77,7 +77,7 @@ Public agencies, Supreme Audit Institutions, procurement portal administrators, 
 ## Reproducible Citation
 
 **APA**:
-> Jevoson, A. (2026). ASEAN-PBC-2026-007: Hanoi and Ho Chi Minh City Urban Rail Systems (Handover Delays, Municipal Operating Subsidies, and TOD Pilots) [Record card]. *ASEAN Post-Build Custody & Silence Register*. ORCID: 0009-0004-3188-8230. Last verified 2026-12-23.
+> Jevoson, A. (2026). ASEAN-PBC-2026-007: Hanoi and Ho Chi Minh City Urban Rail Systems (Handover Delays, Municipal Operating Subsidies, and TOD Pilots) [Record card]. *ASEAN Post-Build Custody & Silence Register*. ORCID: 0009-0004-3188-8230. Last verified 2026-12-31.
 
 **BibTeX**:
 ```bibtex
@@ -86,7 +86,7 @@ Public agencies, Supreme Audit Institutions, procurement portal administrators, 
   title        = {ASEAN-PBC-2026-007: Hanoi and Ho Chi Minh City Urban Rail Systems (Handover Delays, Municipal Operating Subsidies, and TOD Pilots)},
   howpublished = {ASEAN Post-Build Custody \& Silence Register},
   year         = {2026},
-  note         = {ORCID: 0009-0004-3188-8230; Last verified: 2026-12-23; License: CC-BY-4.0}
+  note         = {ORCID: 0009-0004-3188-8230; Last verified: 2026-12-31; License: CC-BY-4.0}
 }
 ```
 

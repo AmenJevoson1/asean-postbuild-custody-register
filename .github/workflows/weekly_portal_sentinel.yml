@@ -1,0 +1,44 @@
+name: Weekly ASEAN 11-Portal Custody Sentinel
+
+on:
+  schedule:
+    - cron: "0 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  portal-heartbeat:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Set up Node.js 20 for register JS syntax verification
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Execute zero-privilege 11-portal sentinel check
+        run: python3 sentinel/check_portals.py --timeout 15
+
+      - name: Validate register schema, parity, and publication gates
+        run: python3 tests/validate_register.py
+
+      - name: Commit updated portal heartbeat snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sentinel/latest_snapshot.json sentinel/history.jsonl docs/sentinel_latest.json
+          if git diff --cached --quiet; then
+            echo "No portal snapshot changes to commit."
+          else
+            git commit -m "chore(sentinel): weekly 11-portal status and anti-link-rot snapshot [skip ci]"
+            git push
+          fi

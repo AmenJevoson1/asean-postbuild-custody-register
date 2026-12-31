@@ -43,7 +43,7 @@ Adding `documentarySilenceWindows` records discrete post-completion operating wi
 
 The live companion register publishes eight reproducible cards (`ASEAN-PBC-2026-001` through `ASEAN-PBC-2026-008`) separating Tier 1 verified procurement records from Tier 2 statutory milestones scheduled for tender-level coding in Fall 2027:
 
-- **Tier 1 Verified Public Procurement Record (Philippines, 2019-2026)**: New Clark City Athletics Stadium and Aquatics Center (Capas, Tarlac), completed for the December 2019 30th SEA Games, where the organizing committee dissolved post-Games and BCDA retained landholding. Verified annual O&M windows (`N_verified = 5`: `2021`, `2023`, `2024`, `2025`, `2026`; with `2020` uncoded and `2022` uncoded as continuous-contract rollover from the 2021 18-month maintenance contract) include an 18-month contract in 2021, an uncoded 2024 interim window pending primary award verification plus a 15-month contract in 2024, `Portal-Silent` years in 2023 and 2025 ("no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles"), a December 2025 BCDA-PSC Joint Technical Working Group (JTWG) memorandum, and a 15-month maintenance tender in 2026. Dual-metric DSR equals `DSR_conservative = 2 / 5 = 0.40` and `DSR_strict = 3 / 5 = 0.60`, with `Unclosed-Custody Ratio = 5 / 5 = 1.00`. Statutory oversight under Republic Act No. 11966 (signed December 5, 2023; IRR effective April 6, 2024) stays bounded to the private-PPP perimeter. Co-located Pax Silica (1,620-hectare semiconductor and advanced-manufacturing hub; December 2026 BCDA public confirmation of "no binding agreement and no letter of intent") is coded `Declared-Unbound` outside the DSR denominator.
+- **Tier 1 Verified Public Procurement Record (Philippines, 2019-2026)**: New Clark City Athletics Stadium and Aquatics Center (Capas, Tarlac), completed for the December 2019 30th SEA Games, where the organizing committee dissolved post-Games and BCDA retained landholding. Verified annual O&M windows (`N_verified = 4`: `2021`, `2023`, `2025`, `2026`; with `2020` uncoded, `2022` uncoded as continuous-contract rollover from the 2021 18-month maintenance contract, and an uncoded 2024 interim window pending primary award verification) include an 18-month maintenance contract in 2021, `Portal-Silent` years in 2023 and 2025 ("no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles"), a December 2025 BCDA-PSC Joint Technical Working Group (JTWG) memorandum, and a 15-month maintenance tender in 2026. Dual-metric DSR equals `DSR_conservative = 2 / 4 = 0.50` and `DSR_strict = 3 / 4 = 0.75`, with `Unclosed-Custody Ratio = 4 / 4 = 1.00`. Statutory oversight under Republic Act No. 11966 (signed December 5, 2023; IRR effective April 6, 2024) stays bounded to the private-PPP perimeter. Co-located Pax Silica (1,620-hectare semiconductor and advanced-manufacturing hub; December 2026 BCDA public confirmation of "no binding agreement and no letter of intent") is coded `Declared-Unbound` outside the DSR denominator.
 - **Tier 2 Statutory Milestones (Fall 2027 Tender Coding)**: Singapore (December 2022 early DBFO PPP exit on Singapore Sports Hub and SportSG operational resumption ahead of the 2029 35th SEA Games, paired with SINGA 2021 Section 11(4) repair/maintenance borrowing exclusion and the 2027 ASEAN 60th-Anniversary Chairmanship), Indonesia (`PMK No. 89/2023` sovereign guarantee routing via `PT KAI` on Jakarta-Bandung High-Speed Rail), Vietnam (Hanoi and Ho Chi Minh City metro handover delays, municipal subsidies, and TOD pilots), and the ASEAN Cross-Border Watchlist (SIAP 2026-2030, October 2026 Singapore-World Bank AMP, and Johor Bahru-Singapore RTS Link scheduled passenger transition). Zero unverified monetary amounts appear in any record.
 
 ```json
@@ -67,12 +67,12 @@ The live companion register publishes eight reproducible cards (`ASEAN-PBC-2026-
   "documentarySilenceWindows": {
     "accountingUnit": "calendarYear",
     "dsrApplicability": "computed",
-    "verifiedAnnualWindows": ["2021", "2023", "2024", "2025", "2026"],
-    "uncodedExcludedYears": ["2020", "2022"],
-    "auditedUnitsCount": 5,
+    "verifiedAnnualWindows": ["2021", "2023", "2025", "2026"],
+    "uncodedExcludedYears": ["2020", "2022", "2024"],
+    "auditedUnitsCount": 4,
     "silentUnitsCount": 2,
-    "dsrConservative": 0.4,
-    "dsrStrictAward": 0.6
+    "dsrConservative": 0.5,
+    "dsrStrictAward": 0.75
   },
   "structuralOMVariance": {
     "assessmentStatus": "preliminaryUnverified",

@@ -852,7 +852,7 @@
       <div class="masthead-meta">
         <span><strong>Maintainer:</strong> Amen Jevoson (Independent Researcher)</span>
         <span><strong>ORCID:</strong> <a href="https://orcid.org/0009-0004-3188-8230" target="_blank" rel="noopener noreferrer">0009-0004-3188-8230</a></span>
-        <span><strong>Last Verified:</strong> 2026-12-23</span>
+        <span><strong>Last Verified:</strong> 2026-12-31</span>
         <span><strong>Licenses:</strong> CC-BY-4.0 (Data) / Apache-2.0 (Code)</span>
       </div>
     </div>
@@ -864,6 +864,7 @@
         <a href="#register-cards">Record Cards (8)</a>
         <a href="#methodology">Methodology &amp; DSR</a>
         <a href="#oc4ids-mapping">OC4IDS 0.9 Mapping</a>
+        <a href="#portal-sentinel">11-Portal Sentinel</a>
         <a href="#peer-verification">Peer Verification &amp; Errata</a>
       </div>
       <span class="subnav-badge">Zero-Privilege Public Filings | Zero Unverified Monetary Figures</span>
@@ -885,17 +886,17 @@
       <div class="kpi-card">
         <p class="kpi-label">DSR (Conservative, PHL NCC)</p>
         <p class="kpi-value">0.50</p>
-        <p class="kpi-note">2 / 4 verified annual O&amp;M windows coded Portal-Silent (2023 and 2025; 2020 &amp; 2022 uncoded).</p>
+        <p class="kpi-note">2 / 4 verified annual O&amp;M windows coded Portal-Silent (2023 and 2025; 2020, 2022 &amp; 2024 uncoded).</p>
       </div>
       <div class="kpi-card">
         <p class="kpi-label">DSR (Strict Award, PHL NCC)</p>
-        <p class="kpi-value">0.60</p>
-        <p class="kpi-note">3 / 5 verified windows lacking completed awards (2023, 2025, plus 2026 maintenance tender).</p>
+        <p class="kpi-value">0.50</p>
+        <p class="kpi-note">3 / 4 verified windows lacking completed awards (2023, 2025, plus 2026 maintenance tender).</p>
       </div>
       <div class="kpi-card">
         <p class="kpi-label">Unverified Monetary Figures</p>
         <p class="kpi-value">0</p>
-        <p class="kpi-note">Zero fabricated or unverified currency amounts; Unclosed-Custody Ratio on NCC equals 1.00 (5 / 5).</p>
+        <p class="kpi-note">Zero fabricated or unverified currency amounts; Unclosed-Custody Ratio on NCC equals 1.00 (4 / 4).</p>
       </div>
     </section>
 
@@ -972,7 +973,7 @@
         </div>
         <div class="info-card">
           <h3>Interim-Unclosed</h3>
-          <p>Completed public facilities where permanent inter-agency transfer stays unclosed while short-term maintenance contracts (2021, 2024), open maintenance tenders (2026), or non-binding working groups (Dec 2025 BCDA-PSC JTWG) operate.</p>
+          <p>Completed public facilities where permanent inter-agency transfer stays unclosed while short-term maintenance contracts (2021; 2024 uncoded interim), open maintenance tenders (2026), or non-binding working groups (Dec 2025 BCDA-PSC JTWG) operate.</p>
         </div>
         <div class="info-card">
           <h3>Audited-Closed &amp; Statutory-Baseline</h3>
@@ -981,11 +982,11 @@
       </div>
 
       <div class="formula-box">
-        <div><strong>Dual-Metric Documentary Silence Ratio (New Clark City Tier 1 Panel, N_verified = 5: 2021, 2023, 2024, 2025, 2026)</strong></div>
-        <div>Non-Interpolation Guard: 2020 (uncoded post-Games transition) and 2022 (uncoded continuous-contract rollover from the 2021 18-month contract) remain outside N_verified.</div>
+        <div><strong>Dual-Metric Documentary Silence Ratio (New Clark City Tier 1 Panel, N_verified = 4: 2021, 2023, 2025, 2026)</strong></div>
+        <div>Non-Interpolation Guard: 2020 (uncoded post-Games transition), 2022 (uncoded continuous-contract rollover from the 2021 18-month contract), and 2024 (uncoded interim window pending primary completed-award verification) remain outside N_verified.</div>
         <div>DSR_conservative = count(Portal-Silent) / N_verified = 2 / 4 = 0.50 (2023, 2025)</div>
-        <div>DSR_strict       = count(no VERIFIED_CONTRACT_AWARD and not Audited-Closed) / N_verified = 3 / 5 = 0.60 (2023, 2025, plus a 15-month maintenance tender in 2026)</div>
-        <div>Unclosed-Custody = count(not Audited-Closed) / N_verified = 5 / 5 = 1.00</div>
+        <div>DSR_strict       = count(no VERIFIED_CONTRACT_AWARD and not Audited-Closed) / N_verified = 2 / 4 = 0.50 (2023 and 2025; 2026 BG2026-236 awarded Apr 27, 2026 as 15-month interim maintenance contract)</div>
+        <div>Unclosed-Custody = count(not Audited-Closed) / N_verified = 4 / 4 = 1.00</div>
       </div>
 
       <div class="data-table-wrap">
@@ -1003,7 +1004,7 @@
               <td><strong>Tier 1</strong></td>
               <td><code>Verified public procurement record (2019-2026; contracts, tenders, and silent windows)</code></td>
               <td>Philippines: New Clark City Sports Precinct (2019-2026), Portal-Silent Windows (2023 &amp; 2025), RA 11966 &amp; IRR statutory perimeter (Dec 5, 2023 / Apr 6, 2024), and co-located 1,620-hectare Pax Silica hub.</td>
-              <td>Computes dual-metric DSR on verified annual O&amp;M windows (N_verified = 5); keeps Declared-Unbound and statutory instruments outside annual denominators.</td>
+              <td>Computes dual-metric DSR on verified annual O&amp;M windows (N_verified = 4); keeps Declared-Unbound and statutory instruments outside annual denominators.</td>
             </tr>
             <tr>
               <td><strong>Tier 2</strong></td>
@@ -1049,12 +1050,12 @@
   "documentarySilenceWindows": {
     "accountingUnit": "calendarYear",
     "dsrApplicability": "computed",
-    "verifiedAnnualWindows": ["2021", "2023", "2024", "2025", "2026"],
-    "uncodedExcludedYears": ["2020", "2022"],
-    "auditedUnitsCount": 5,
+    "verifiedAnnualWindows": ["2021", "2023", "2025", "2026"],
+    "uncodedExcludedYears": ["2020", "2022", "2024"],
+    "auditedUnitsCount": 4,
     "silentUnitsCount": 2,
     "dsrConservative": 0.50,
-    "dsrStrictAward": 0.60
+    "dsrStrictAward": 0.50
   },
   "structuralOMVariance": {
     "assessmentStatus": "preliminaryUnverified",
@@ -1064,6 +1065,58 @@
     "budgetCeilingStatus": "unappropriated"
   }
 }</pre>
+    </section>
+
+
+    <section id="portal-sentinel" class="section-block" aria-labelledby="heading-sentinel">
+      <div class="section-head">
+        <h2 id="heading-sentinel">11-Portal Statutory Sentinel &amp; 2027 Watchlist</h2>
+        <span class="section-kicker" id="sentinel-meta-kicker">Weekly Automated Anti-Link-Rot Checks | Zero-Privilege Public Endpoints</span>
+      </div>
+
+      <p style="margin-top: 0; max-width: 920px;">
+        Post-completion custody tracking across Southeast Asia faces two recurring archival hazards: broken procurement URLs over multi-year maintenance cycles and legal-entity perimeter splits when statutory authorities hand daily operations to corporate subsidiaries using separate e-procurement gateways. The weekly GitHub Actions sentinel checks 11 primary statutory and procurement endpoints across the Philippines, Singapore, Indonesia, and Vietnam, logs domain redirects and login-gated corporate perimeters, and pairs every endpoint with an Internet Archive Wayback Machine lookup link.
+      </p>
+
+      <div class="data-table-wrap" style="margin-bottom: 18px;">
+        <table class="data-table" aria-label="11-portal statutory and procurement watchlist">
+          <thead>
+            <tr>
+              <th>Portal ID</th>
+              <th>Jurisdiction</th>
+              <th>Authority &amp; Endpoint</th>
+              <th>Access Model</th>
+              <th>Heartbeat Status</th>
+              <th>Linked Cards &amp; Archive</th>
+            </tr>
+          </thead>
+          <tbody id="sentinel-tbody"></tbody>
+        </table>
+      </div>
+
+      <div class="section-head" style="margin-top: 20px;">
+        <h3 style="margin: 0; font-size: 17px;">Pre-Registered 2027 Empirical Watchlist (Four Scheduled Transition Checks)</h3>
+        <span class="section-kicker">Ex-Ante Falsifiable Coding Rules | Zero Post-Hoc Reweighting</span>
+      </div>
+
+      <div class="panel-grid" style="margin-top: 10px;">
+        <div class="info-card">
+          <h3>A1: Philippines New Clark City (P2P Outside RA 11966)</h3>
+          <p>Tracks whether BCDA and PSC publish an executed permanent custody deed with recurring multi-year operating budget lines following expiry of the 15-month interim maintenance contract under BG2026-236 (May 15, 2026 to August 14, 2027) across PhilGEPS and BCDA portals during 2027.</p>
+        </div>
+        <div class="info-card">
+          <h3>A2: Singapore Entity-Perimeter Split (GeBIZ vs. SESAMi)</h3>
+          <p>Tracks post-handover maintenance visibility between statutory board SportSG on public GeBIZ and wholly owned subsidiary The Kallang Group on login-gated SESAMi World Connect ahead of the 2027 ASEAN Chairmanship and 2029 SEA Games preparations.</p>
+        </div>
+        <div class="info-card">
+          <h3>A3: Johor Bahru-Singapore RTS Link Cross-Border Handover</h3>
+          <p>Tracks public custody, fare-clearinghouse, and maintenance procurement records across bilateral statutory authorities and the binational operating company as the cross-border rail link enters scheduled passenger operation.</p>
+        </div>
+        <div class="info-card">
+          <h3>A4: Indonesia PMK No. 89/2023 &amp; BUMN Balance-Sheet Perimeter</h3>
+          <p>Tracks whether Jakarta-Bandung High-Speed Rail post-completion debt-service reserve and upkeep disclosures appear on central public procurement feeds or stay routed through state-enterprise financial reporting and JDIH Kemenkeu instruments.</p>
+        </div>
+      </div>
     </section>
 
     <section id="peer-verification" class="section-block" aria-labelledby="heading-errata">
@@ -1144,7 +1197,8 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script id="register-data" type="application/json">{
+  <script id="register-data" type="application/json">
+{
   "register_metadata": {
     "title": "ASEAN Post-Build Custody & Silence Register",
     "subtitle": "Public Open-Verification Observatory for Post-Completion Infrastructure Custody, Documentary Silence, and OC4IDS 0.9 Alignment",
@@ -1153,7 +1207,7 @@
     "orcid": "0009-0004-3188-8230",
     "orcid_url": "https://orcid.org/0009-0004-3188-8230",
     "external_affiliation": "",
-    "last_verified_date": "2026-12-23",
+    "last_verified_date": "2026-12-31",
     "data_license": "CC-BY-4.0",
     "code_license": "Apache-2.0",
     "oc4ids_compatibility": "0.9",
@@ -1170,21 +1224,21 @@
       "verified_annual_windows": [
         "2021",
         "2023",
-        "2024",
         "2025",
         "2026"
       ],
       "uncoded_non_interpolated_years": {
         "2020": "Explicitly uncoded post-Games transition year; excluded from annual DSR denominator without interpolation.",
-        "2022": "Explicitly uncoded continuous-contract rollover window covered under the 2021 18-month maintenance contract; excluded from annual DSR denominator without interpolation."
+        "2022": "Explicitly uncoded continuous-contract rollover window covered under the 2021 18-month maintenance contract; excluded from annual DSR denominator without interpolation.",
+        "2024": "Explicitly uncoded interim calendar year pending primary completed-award verification on public portals; excluded from annual DSR denominator without interpolation."
       },
-      "n_verified": 5,
+      "n_verified": 4,
       "portal_silent_years": [
         "2023",
         "2025"
       ],
-      "dsr_conservative": 0.4,
-      "dsr_strict": 0.6,
+      "dsr_conservative": 0.5,
+      "dsr_strict": 0.5,
       "unclosed_custody_ratio": 1.0,
       "portal_silent_definition": "no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles"
     }
@@ -1251,8 +1305,8 @@
         },
         {
           "period": "2024",
-          "classification": "VERIFIED_CONTRACT_AWARD / Interim-Unclosed",
-          "note": "Explicitly uncoded interim calendar year pending primary completed-award verification on public portals; excluded from DSR denominator without interpolation."
+          "classification": "UNCODED / INTERIM-UNVERIFIED (Excluded from DSR denominator)",
+          "note": "Explicitly uncoded 2024 interim window pending primary award verification on public portals; excluded from DSR denominator without interpolation."
         },
         {
           "period": "2025",
@@ -1270,7 +1324,7 @@
           "note": "Public procurement filings record a Feb 2026 re-advertised 15-month maintenance tender (Project ID BG2026-236), classified strictly as an open tender solicitation rather than a completed contract award."
         }
       ],
-      "observed_boundary_gap": "When the temporary 30th SEA Games organizing committee dissolved after December 2019, physical asset stewardship stayed on BCDA-held land without a closed public-to-public (P2P) operating transfer or dedicated multi-year recurring operating appropriation. Over 2021-2026, short-term upkeep contracts (2021 18-month contract; uncoded 2024 interim window (pending primary completed-award verification), and 15-month contract), an open 15-month maintenance tender in 2026, and a non-binding December 2025 BCDA-PSC JTWG memorandum kept the precinct in an unclosed custody state (Unclosed-Custody Ratio: 5/5 = 1.00 across verified annual windows). No unverified monetary values are recorded.",
+      "observed_boundary_gap": "When the temporary 30th SEA Games organizing committee dissolved after December 2019, physical asset stewardship stayed on BCDA-held land without a closed public-to-public (P2P) operating transfer or dedicated multi-year recurring operating appropriation. Over 2021-2026, short-term upkeep (an 18-month maintenance contract in 2021 alongside an uncoded 2024 interim window pending primary award verification), a 15-month interim maintenance contract under BG2026-236 (awarded April 27, 2026 to SAA SKY BUILDERS ONE PERSON CORPORATION for May 15, 2026 to August 14, 2027), and a non-binding December 2025 BCDA-PSC JTWG memorandum kept the precinct in an unclosed custody state (Unclosed-Custody Ratio: 4/4 = 1.00 across verified annual windows). No unverified monetary values are recorded.",
       "oc4ids_mapped_objects": {
         "core_oc4ids_alignment": "Maps alongside existing OC4IDS 0.9 completion (completion/endDate: 2019-12), projectStatus (maintenance), parties, and contractingProcesses without modifying core fields.",
         "additive_objects": [
@@ -1281,11 +1335,11 @@
       },
       "dsr_metrics": {
         "applicability": "computed",
-        "n_verified": 5,
-        "dsr_conservative": 0.4,
-        "dsr_strict": 0.6,
+        "n_verified": 4,
+        "dsr_conservative": 0.5,
+        "dsr_strict": 0.5,
         "unclosed_custody_ratio": 1.0,
-        "note": "Computed across 4 verified annual O&M windows (2021, 2023, 2025, 2026). Calendar years 2020 (uncoded), 2022 (uncoded continuous-contract rollover from the Dec 2021 18-month award), and 2024 (uncoded interim year pending primary award verification) remain outside N_verified. Milestone rows (2019-12, 2025-12) remain outside annual DSR denominators."
+        "note": "DSR_conservative = 2 / 4 = 0.50 (2023 and 2025 Portal-Silent); DSR_strict = 2 / 4 = 0.50 after primary Notice of Award, Contract, and Notice to Proceed records verified the 15-month interim maintenance contract under BG2026-236 (awarded April 27, 2026; term May 15, 2026 to August 14, 2027). Unobserved 2020, continuous-contract rollover 2022, and interim 2024 remain uncoded."
       },
       "falsification_or_update_trigger": "Reclassify to Audited-Closed if BCDA and PSC (or a designated statutory public operator) publish an executed permanent custody transfer deed backed by a recurring multi-year operating budget line item verified in the General Appropriations Act and Commission on Audit (COA) annual reports; update 2026 from VERIFIED_TENDER_SOLICITATION to VERIFIED_CONTRACT_AWARD if an official Notice of Award and executed contract for the 2026 15-month maintenance tender appear on PhilGEPS or BCDA portals.",
       "errata_verification_status": "Tier 1 baseline verified from public procurement and agency records (2019-2026); open for documented agency, COA, or peer errata and Wayback Machine timestamp attachment.",
@@ -1299,7 +1353,7 @@
         "NCC-2026",
         "ASEAN-PHL-01"
       ],
-      "last_verified_date": "2026-12-23",
+      "last_verified_date": "2026-12-31",
       "non_legal_disclaimer": "Academic and open-data record compiled solely from public filings; does not constitute legal advice or allege misconduct. Documented errata from agencies, auditors, and researchers are welcomed."
     },
     {
@@ -1311,7 +1365,7 @@
       "asset_or_instrument": "New Clark City Sports Precinct Portal-Silent Annual Windows (2023 and 2025 Observability Record)",
       "evidentiary_tier": "Verified public procurement record (2019-2026; contracts, tenders, and silent windows)",
       "custody_state": "Portal-Silent",
-      "summary": "Isolates the two verified Portal-Silent operating years (2023 and 2025) on public procurement portals for the New Clark City Athletics Stadium and Aquatics Center. Treats portal absence as an explicit observability category rather than missing data and records both conservative (0.50) and strict completed-award (0.75) Documentary Silence Ratio (DSR) bounds.",
+      "summary": "Isolates the two verified Portal-Silent operating years (2023 and 2025) on public procurement portals for the New Clark City Athletics Stadium and Aquatics Center. Treats portal absence as an explicit observability category rather than missing data and records unified conservative (0.50) and strict completed-award (0.50) Documentary Silence Ratio (DSR) metrics following verification of the April 27, 2026 BG2026-236 interim contract award.",
       "statutory_or_portal_sources": [
         {
           "authority": "Philippine Government Electronic Procurement System (PhilGEPS)",
@@ -1323,7 +1377,7 @@
         {
           "authority": "Bases Conversion and Development Authority (BCDA)",
           "portal_or_gazette": "BCDA Bids and Awards Public Archive (2023 and 2025)",
-          "document_scope": "Corroborating portal check showing no verifiable completed contract awards in 2023 and 2025, distinct from the verified Dec 2021 18-month O&M award (Jan 2022-Jun 2023) and the Feb 2026 re-advertised 15-month maintenance tender (BG2026-236).",
+          "document_scope": "Corroborating portal check showing no verifiable completed contract awards in 2023 and 2025, distinct from the Dec 2021 18-month O&M award (Jan 2022-Jun 2023) and the 15-month interim maintenance contract under BG2026-236 (awarded Apr 27, 2026; term May 15, 2026 to Aug 14, 2027).",
           "official_url": "https://bcda.gov.ph",
           "wayback_status": "Pending pre-release Wayback Machine capture (checklist IDs WB-PHL-03, WB-PHL-06)"
         }
@@ -1342,10 +1396,10 @@
         {
           "period": "2026 (Sensitivity Comparison)",
           "classification": "VERIFIED_TENDER_SOLICITATION / Interim-Unclosed",
-          "note": "Public records show a 15-month maintenance tender in 2026 rather than a completed contract award; excluded from conservative Portal-Silent count (2/4 = 0.50) and included in strict completed-award DSR (3/5 = 0.60)."
+          "note": "Public records show a 15-month maintenance tender in 2026 rather than a completed contract award; excluded from conservative Portal-Silent count (2/4 = 0.50) and included in strict completed-award DSR (3/4 = 0.75)."
         }
       ],
-      "observed_boundary_gap": "In standard procurement databases, an empty award ledger during an active operating year is indistinguishable from uncollected data. In 2023 and 2025, public portals for the New Clark City sports precinct show no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles. Separating completed awards (2021, 2024), open solicitations (a 15-month maintenance tender in 2026), uncoded transition or rollover years (2020, 2022), and Portal-Silent windows (2023, 2025) makes disclosure gaps reproducible without inferring motive or fabricating outlays.",
+      "observed_boundary_gap": "In standard procurement databases, an empty award ledger during an active operating year is indistinguishable from uncollected data. In 2023 and 2025, public portals for the New Clark City sports precinct show no verifiable completed contract awards, capturing both non-disclosure and failed or unclosed bidding cycles. Separating completed awards (2021 and the 15-month interim maintenance contract under BG2026-236 in 2026), uncoded transition, rollover, or interim years (2020, 2022, 2024), and Portal-Silent windows (2023, 2025) makes disclosure gaps reproducible without inferring motive or fabricating outlays.",
       "oc4ids_mapped_objects": {
         "core_oc4ids_alignment": "Complements core OC4IDS 0.9 contractingProcesses, where an empty array alone cannot distinguish uncollected data, failed bidding, open solicitations, and verified portal absence.",
         "additive_objects": [
@@ -1355,11 +1409,11 @@
       },
       "dsr_metrics": {
         "applicability": "computed",
-        "n_verified": 5,
-        "dsr_conservative": 0.4,
-        "dsr_strict": 0.6,
+        "n_verified": 4,
+        "dsr_conservative": 0.5,
+        "dsr_strict": 0.5,
         "unclosed_custody_ratio": 1.0,
-        "note": "DSR_conservative = 2 / 4 = 0.50 (2023, 2025 Portal-Silent); DSR_strict = 3 / 4 = 0.75 (2023, 2025, plus 2026 open maintenance tender without completed award). Unobserved 2020 and continuous-contract rollover 2022 remain uncoded."
+        "note": "DSR_conservative = 2 / 4 = 0.50 (2023 and 2025 Portal-Silent); DSR_strict = 2 / 4 = 0.50 after primary Notice of Award, Contract, and Notice to Proceed records verified the 15-month interim maintenance contract under BG2026-236 (awarded April 27, 2026; term May 15, 2026 to August 14, 2027). Unobserved 2020, continuous-contract rollover 2022, and interim 2024 remain uncoded."
       },
       "falsification_or_update_trigger": "Reclassify either 2023 or 2025 from Portal-Silent to Interim-Unclosed (and lower DSR_conservative accordingly) if a primary PhilGEPS Notice of Award, BCDA executed maintenance contract, or COA-verified multi-year contract extension covering that full calendar year is published with verifiable identifiers.",
       "errata_verification_status": "Tier 1 observability record verified from public portal queries (2023 and 2025); open for documented agency or peer errata submitting overlooked completed award notices.",
@@ -1368,7 +1422,7 @@
         "NCC-2025",
         "NCC-2026"
       ],
-      "last_verified_date": "2026-12-23",
+      "last_verified_date": "2026-12-31",
       "non_legal_disclaimer": "Academic and open-data record compiled solely from public filings; does not constitute legal advice or allege misconduct. Portal-Silent records observable absence of verifiable completed awards without inferring intent."
     },
     {
@@ -1432,7 +1486,7 @@
         "NCC-2024",
         "ASEAN-PHL-01"
       ],
-      "last_verified_date": "2026-12-23",
+      "last_verified_date": "2026-12-31",
       "non_legal_disclaimer": "Academic and open-data statutory reference compiled from public legislation; does not constitute legal advice or a formal statutory interpretation."
     },
     {
@@ -1484,7 +1538,7 @@
         "NCC-2026-12",
         "ASEAN-PHL-01"
       ],
-      "last_verified_date": "2026-12-23",
+      "last_verified_date": "2026-12-31",
       "non_legal_disclaimer": "Academic and open-data record compiled solely from public disclosures; does not constitute legal or investment advice and does not imply impropriety regarding corridor planning discussions."
     },
     {
@@ -1564,7 +1618,7 @@
       "linked_ledger_ids": [
         "ASEAN-SGP-01"
       ],
-      "last_verified_date": "2026-12-23",
+      "last_verified_date": "2026-12-31",
       "non_legal_disclaimer": "Academic and open-data statutory milestone record compiled solely from public official releases; does not constitute legal advice or allege fiscal irregularity."
     },
     {
@@ -1615,7 +1669,7 @@
       "linked_ledger_ids": [
         "ASEAN-IDN-01"
       ],
-      "last_verified_date": "2026-12-23",
+      "last_verified_date": "2026-12-31",
       "non_legal_disclaimer": "Academic and open-data statutory milestone record compiled solely from public regulatory publications; does not constitute legal, credit, or sovereign-risk advice."
     },
     {
@@ -1666,7 +1720,7 @@
       "linked_ledger_ids": [
         "ASEAN-VNM-01"
       ],
-      "last_verified_date": "2026-12-23",
+      "last_verified_date": "2026-12-31",
       "non_legal_disclaimer": "Academic and open-data institutional milestone record compiled solely from public notices; does not constitute legal advice or allege administrative misconduct."
     },
     {
@@ -1742,11 +1796,12 @@
         "ASEAN-SGP-01",
         "WB-SGP-02"
       ],
-      "last_verified_date": "2026-12-23",
+      "last_verified_date": "2026-12-31",
       "non_legal_disclaimer": "Academic and open-data regional monitoring baseline compiled solely from public official releases; does not constitute legal or policy advice and implies no sovereign fiscal commitment."
     }
   ]
-}</script>
+}
+</script>
 
   <script>
     (function () {
@@ -2102,7 +2157,7 @@
           "- **Erratum Category**: " + errataTypeSelect.value,
           "- **Submitter Role**: " + role,
           "- **Primary Public Source URL**: " + srcUrl,
-          "- **Submission Date**: 2026-12-23",
+          "- **Submission Date**: 2026-12-31",
           "",
           "#### Factual Verification Note",
           note,
@@ -2129,5 +2184,284 @@
       updateErrataPreview();
     })();
   </script>
+
+  <script id="sentinel-fallback" type="application/json">{
+  "sentinel_version": "1.0.0",
+  "generated_at_utc": "2026-12-29T11:56:31Z",
+  "mode": "dry_run",
+  "summary": {
+    "total_portals": 11,
+    "status_counts": {
+      "dry_run_scheduled": 10,
+      "dry_run_login_gated": 1
+    },
+    "portal_migrated_ids": [],
+    "login_gated_corporate_ids": [
+      "SG-SESAMI-TKG"
+    ]
+  },
+  "portals": [
+    {
+      "portal_id": "PH-BCDA-MAIN",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "authority": "Bases Conversion and Development Authority (BCDA)",
+      "url": "https://bcda.gov.ph",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-001",
+        "ASEAN-PBC-2026-002",
+        "ASEAN-PBC-2026-004"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://bcda.gov.ph",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://bcda.gov.ph",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "PH-PHILGEPS-NOTICES",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "authority": "Philippine Government Electronic Procurement System (PhilGEPS)",
+      "url": "https://notices.philgeps.gov.ph",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-001",
+        "ASEAN-PBC-2026-002"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://notices.philgeps.gov.ph",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://notices.philgeps.gov.ph",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "PH-PSC-MAIN",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "authority": "Philippine Sports Commission (PSC)",
+      "url": "https://psc.gov.ph",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-001"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://psc.gov.ph",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://psc.gov.ph",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "PH-PPP-CENTER",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "authority": "Public-Private Partnership (PPP) Center of the Philippines",
+      "url": "https://ppp.gov.ph",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-003"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://ppp.gov.ph",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://ppp.gov.ph",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "PH-OFFICIAL-GAZETTE",
+      "jurisdiction": "Philippines",
+      "iso3": "PHL",
+      "authority": "Official Gazette of the Republic of the Philippines",
+      "url": "https://www.officialgazette.gov.ph",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-003"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://www.officialgazette.gov.ph",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://www.officialgazette.gov.ph",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "SG-GEBIZ",
+      "jurisdiction": "Singapore",
+      "iso3": "SGP",
+      "authority": "Singapore Government Electronic Business (GeBIZ)",
+      "url": "https://www.gebiz.gov.sg/",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-005"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://www.gebiz.gov.sg/",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://www.gebiz.gov.sg/",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "SG-SESAMI-TKG",
+      "jurisdiction": "Singapore",
+      "iso3": "SGP",
+      "authority": "The Kallang Group Pte. Ltd. (formerly KASM) via SESAMi World Connect 2.0",
+      "url": "https://swc.sesami.online/login",
+      "access_model": "login_gated_corporate",
+      "linked_cards": [
+        "ASEAN-PBC-2026-005"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://swc.sesami.online/login",
+      "status": "dry_run_login_gated",
+      "http_code": null,
+      "final_url": "https://swc.sesami.online/login",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "SG-SPORTSG",
+      "jurisdiction": "Singapore",
+      "iso3": "SGP",
+      "authority": "Sport Singapore (SportSG)",
+      "url": "https://www.sportsingapore.gov.sg",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-005"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://www.sportsingapore.gov.sg",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://www.sportsingapore.gov.sg",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "SG-SSO-SINGA2021",
+      "jurisdiction": "Singapore",
+      "iso3": "SGP",
+      "authority": "Singapore Statutes Online (Attorney-General's Chambers)",
+      "url": "https://sso.agc.gov.sg/Acts-Supp/15-2021/Published/20210802?DocDate=20210802",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-005"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://sso.agc.gov.sg/Acts-Supp/15-2021/Published/20210802?DocDate=20210802",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://sso.agc.gov.sg/Acts-Supp/15-2021/Published/20210802?DocDate=20210802",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "ID-JDIH-KEMENKEU",
+      "jurisdiction": "Indonesia",
+      "iso3": "IDN",
+      "authority": "Ministry of Finance of the Republic of Indonesia (JDIH Kemenkeu)",
+      "url": "https://jdih.kemenkeu.go.id",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-006"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://jdih.kemenkeu.go.id",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://jdih.kemenkeu.go.id",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    },
+    {
+      "portal_id": "VN-VNEPS",
+      "jurisdiction": "Vietnam",
+      "iso3": "VNM",
+      "authority": "Vietnam National E-Procurement System (Ministry of Planning and Investment)",
+      "url": "https://muasamcong.mpi.gov.vn",
+      "access_model": "public_open",
+      "linked_cards": [
+        "ASEAN-PBC-2026-007"
+      ],
+      "wayback_lookup_url": "https://web.archive.org/web/*/https://muasamcong.mpi.gov.vn",
+      "status": "dry_run_scheduled",
+      "http_code": null,
+      "final_url": "https://muasamcong.mpi.gov.vn",
+      "portal_migrated": false,
+      "content_sha256_prefix": null,
+      "note": "Offline dry-run verification; live probe executes on GitHub Actions weekly schedule."
+    }
+  ]
+}</script>
+  <script>
+    (function () {
+      var tbody = document.getElementById("sentinel-tbody");
+      var kicker = document.getElementById("sentinel-meta-kicker");
+      if (!tbody) {
+        return;
+      }
+      function esc(val) {
+        return String(val == null ? "" : val)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+      function renderSentinel(snap) {
+        if (!snap || !Array.isArray(snap.portals)) {
+          return;
+        }
+        if (kicker && snap.generated_at_utc) {
+          var modeLabel = snap.mode === "live_http" ? "Live Weekly HTTP Check" : "Scheduled Weekly GitHub Actions Config";
+          kicker.textContent = modeLabel + " | Snapshot UTC: " + snap.generated_at_utc;
+        }
+        tbody.innerHTML = snap.portals.map(function (p) {
+          var accessBadge = p.access_model === "login_gated_corporate"
+            ? "<code>login-gated corporate</code>"
+            : "<code>public open</code>";
+          var statusText = esc(p.status) + (p.http_code ? " (HTTP " + esc(p.http_code) + ")" : "");
+          var cardsText = Array.isArray(p.linked_cards) ? p.linked_cards.join(", ") : "";
+          return "<tr>" +
+            "<td><code>" + esc(p.portal_id) + "</code></td>" +
+            "<td>" + esc(p.jurisdiction) + " (<code>" + esc(p.iso3) + "</code>)</td>" +
+            "<td><strong>" + esc(p.authority) + "</strong><br><a href=\"" + esc(p.url) + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + esc(p.url) + "</a></td>" +
+            "<td>" + accessBadge + "</td>" +
+            "<td><code>" + statusText + "</code></td>" +
+            "<td>" + esc(cardsText) + "<br><a href=\"" + esc(p.wayback_lookup_url) + "\" target=\"_blank\" rel=\"noopener noreferrer\">Wayback Lookup</a></td>" +
+          "</tr>";
+        }).join("");
+      }
+      try {
+        var fallbackEl = document.getElementById("sentinel-fallback");
+        if (fallbackEl) {
+          renderSentinel(JSON.parse(fallbackEl.textContent));
+        }
+      } catch (e) {}
+      if (typeof fetch === "function" && window.location && window.location.protocol !== "file:") {
+        fetch("./sentinel_latest.json", { cache: "no-store" })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (liveSnap) {
+            if (liveSnap) {
+              renderSentinel(liveSnap);
+            }
+          })
+          .catch(function () {});
+      }
+    })();
+  </script>
+
+
+<div style="max-width:1180px;margin:0 auto 24px auto;padding:0 20px;font-size:12px;color:#475569;"><strong>Persistent Archives:</strong> <a href="https://doi.org/10.5281/zenodo.25789514">UNCITRAL A/CN.9/1257 Note</a> | <a href="https://doi.org/10.5281/zenodo.25789516">Bilateral Moral Hazard Paper</a> | <a href="https://doi.org/10.17605/OSF.IO/5P6QV">OSF 2027 Preregistration</a> | <a href="https://doi.org/10.5281/zenodo.25680059">Register Archive</a> | <a href="https://doi.org/10.5281/zenodo.25680084">Replication Archive</a> | <a href="https://doi.org/10.5281/zenodo.25680106">OC4IDS Extension Archive</a></div>
 </body>
 </html>
